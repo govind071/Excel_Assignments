@@ -1,0 +1,1001 @@
+s_no,order_id,order_date,delivery_date,delivery_days,order_status,customer_id,customer_name,contact_no,city,product_id,product,category,order_qty,unit_price,total_amount,discount_amount,gst_rate,tax_amount,shipping_cost,net_amount,payment_mode,payment_status,transaction_id,customer_rating,remark
+1,ORD00001,1/5/2020,1/2/2020,3,Cancelled,CUST625,Sneha Patil,9391108692,Nagpur,PROD239,Headphones,Gadgets,6,14890,,,18,,100,,Debit Card,Paid,TXN627318,,Good product
+2,ORD00002,1/7/2020,1/5/2020,2,Processing,CUST352,Pooja Nair,9325034880,Hyderabad,PROD581,Keyboard,Accessories,10,8839,,,18,,100,,Credit Card,Paid,TXN785471,,Average
+3,ORD00003,1/11/2020,1/1/2020,10,Shipped,CUST743,Neha Gupta,9517840075,Jaipur,PROD921,Printer,Gadgets,12,23459,,,18,,100,,Debit Card,Failed,TXN411709,,Good product
+4,ORD00004,1/13/2020,1/5/2020,8,Delivered,CUST118,Rohan Mehta,9377268184,Kolkata,PROD166,Printer,Gadgets,3,44505,,,18,,150,,Debit Card,Paid,TXN669414,2,On time
+5,ORD00005,1/14/2020,1/6/2020,8,Shipped,CUST657,Priya Verma,9752437404,Nagpur,PROD315,Laptop,Office,2,18668,,,18,,150,,Cash,Paid,TXN380258,,Average
+6,ORD00006,1/15/2020,1/6/2020,9,Shipped,CUST603,Rohan Mehta,9207650041,Mumbai,PROD698,Camera,Gadgets,15,6107,,,18,,150,,Net Banking,Paid,TXN724930,,Excellent service
+7,ORD00007,1/21/2020,1/16/2020,5,Processing,CUST872,Rohan Mehta,9941022167,Delhi,PROD313,Mouse,Office,13,42007,,,18,,0,,UPI,Pending,TXN609236,,
+8,ORD00008,1/24/2020,1/14/2020,10,Shipped,CUST480,Neha Gupta,9398681098,Kolkata,PROD328,Mobile,Gadgets,14,15718,,,18,,100,,Cash,Pending,TXN722284,,Good product
+9,ORD00009,1/24/2020,1/17/2020,7,Processing,CUST766,Karan Malhotra,9931772493,Ahmedabad,PROD993,Keyboard,Office,8,39184,,,18,,150,,Credit Card,Failed,TXN216463,,Average
+10,ORD00010,1/26/2020,1/24/2020,2,Shipped,CUST681,Anjali Deshmukh,9526727544,Kolkata,PROD407,Laptop,Electronics,10,34760,,,18,,0,,UPI,Paid,TXN363313,,Good product
+11,ORD00011,1/27/2020,1/23/2020,4,Processing,CUST217,Anjali Deshmukh,9369587010,Delhi,PROD102,Headphones,Electronics,17,20971,,,18,,100,,Cash,Failed,TXN425434,,Good product
+12,ORD00012,1/27/2020,1/23/2020,4,Delivered,CUST850,Anjali Deshmukh,9140223871,Bangalore,PROD639,Headphones,Office,20,33532,,,18,,150,,Cash,Paid,TXN890845,2,Good product
+13,ORD00013,1/29/2020,1/20/2020,9,Delivered,CUST137,Rahul Singh,9226500807,Bangalore,PROD376,Mobile,Office,9,21721,,,18,,0,,UPI,Paid,TXN369969,3,Good product
+14,ORD00014,1/29/2020,1/26/2020,3,Cancelled,CUST577,Sneha Patil,9833819660,Ahmedabad,PROD497,Speaker,Electronics,1,30397,,,18,,100,,Net Banking,Paid,TXN198994,,Excellent service
+15,ORD00015,2/2/2020,1/30/2020,3,Processing,CUST425,Rohan Mehta,9815985368,Hyderabad,PROD823,Camera,Accessories,13,43658,,,18,,100,,Debit Card,Failed,TXN832308,,Average
+16,ORD00016,2/4/2020,1/28/2020,7,Processing,CUST506,Rahul Singh,9500252354,Nagpur,PROD793,Camera,Electronics,19,27406,,,18,,0,,Debit Card,Pending,TXN186416,,On time
+17,ORD00017,2/5/2020,2/1/2020,4,Delivered,CUST551,Pooja Nair,9448507304,Jaipur,PROD584,Printer,Office,18,46001,,,18,,0,,Debit Card,Paid,TXN877066,4,Excellent service
+18,ORD00018,2/8/2020,2/5/2020,3,Cancelled,CUST460,Anjali Deshmukh,9480818945,Chennai,PROD857,Laptop,Gadgets,9,15944,,,18,,0,,Cash,Pending,TXN326596,,Delayed
+19,ORD00019,2/8/2020,2/5/2020,3,Cancelled,CUST981,Pooja Nair,9868950941,Nagpur,PROD148,Tablet,Gadgets,7,15871,,,18,,150,,Net Banking,Failed,TXN186750,,On time
+20,ORD00020,2/12/2020,2/7/2020,5,Delivered,CUST634,Neha Gupta,9836111060,Jaipur,PROD324,Keyboard,Accessories,16,4009,,,18,,150,,Cash,Paid,TXN230283,3,Average
+21,ORD00021,2/14/2020,2/4/2020,10,Delivered,CUST297,Karan Malhotra,9199816437,Pune,PROD765,Speaker,Gadgets,14,42524,,,18,,0,,UPI,Paid,TXN394944,4,On time
+22,ORD00022,2/15/2020,2/11/2020,4,Delivered,CUST645,Rahul Singh,9108481633,Mumbai,PROD664,Keyboard,Office,3,27025,,,18,,50,,Credit Card,Paid,TXN978763,1,Delayed
+23,ORD00023,2/17/2020,2/8/2020,9,Delivered,CUST592,Rahul Singh,9671541015,Delhi,PROD358,Laptop,Accessories,11,39994,,,18,,50,,Credit Card,Paid,TXN766012,4,On time
+24,ORD00024,2/17/2020,2/13/2020,4,Shipped,CUST972,Anjali Deshmukh,9669055458,Bangalore,PROD903,Tablet,Office,15,23381,,,18,,150,,Debit Card,Pending,TXN114502,,Delayed
+25,ORD00025,2/18/2020,2/11/2020,7,Cancelled,CUST278,Anjali Deshmukh,9293741201,Bangalore,PROD389,Camera,Accessories,6,15751,,,18,,50,,Debit Card,Paid,TXN589472,,
+26,ORD00026,2/19/2020,2/9/2020,10,Shipped,CUST784,Anjali Deshmukh,9297642846,Ahmedabad,PROD620,Speaker,Accessories,15,49811,,,18,,150,,Debit Card,Failed,TXN558823,,Good product
+27,ORD00027,2/20/2020,2/12/2020,8,Processing,CUST635,Vikram Joshi,9457933873,Jaipur,PROD209,Printer,Accessories,5,32047,,,18,,150,,Credit Card,Pending,TXN710235,,
+28,ORD00028,2/27/2020,2/19/2020,8,Cancelled,CUST399,Priya Verma,9445287076,Delhi,PROD195,Camera,Gadgets,16,46236,,,18,,150,,UPI,Failed,TXN697489,,
+29,ORD00029,2/28/2020,2/26/2020,2,Delivered,CUST580,Priya Verma,9336499298,Hyderabad,PROD234,Headphones,Gadgets,17,40591,,,18,,0,,UPI,Paid,TXN553967,3,On time
+30,ORD00030,2/29/2020,2/21/2020,8,Delivered,CUST808,Rahul Singh,9908856603,Pune,PROD673,Laptop,Accessories,13,699,,,18,,100,,Net Banking,Paid,TXN713630,1,Excellent service
+31,ORD00031,3/2/2020,2/21/2020,10,Shipped,CUST479,Pooja Nair,9359601204,Pune,PROD341,Mobile,Electronics,11,23410,,,18,,100,,Net Banking,Pending,TXN786998,,Delayed
+32,ORD00032,3/2/2020,2/23/2020,8,Delivered,CUST825,Rohan Mehta,9882017638,Kolkata,PROD908,Laptop,Accessories,2,26461,,,18,,100,,Debit Card,Paid,TXN349766,4,Delayed
+33,ORD00033,3/5/2020,3/3/2020,2,Shipped,CUST841,Neha Gupta,9537342170,Mumbai,PROD677,Camera,Gadgets,16,44649,,,18,,150,,Debit Card,Paid,TXN821421,,Delayed
+34,ORD00034,3/8/2020,3/6/2020,2,Delivered,CUST895,Priya Verma,9571275280,Chennai,PROD555,Speaker,Accessories,3,3439,,,18,,0,,Net Banking,Paid,TXN753771,3,Good product
+35,ORD00035,3/8/2020,2/27/2020,10,Processing,CUST364,Rahul Singh,9817750057,Nagpur,PROD627,Speaker,Electronics,15,1602,,,18,,0,,Cash,Paid,TXN902673,,Average
+36,ORD00036,3/9/2020,2/28/2020,10,Processing,CUST375,Pooja Nair,9368265166,Delhi,PROD848,Keyboard,Office,16,45246,,,18,,100,,UPI,Paid,TXN969806,,Average
+37,ORD00037,3/9/2020,2/28/2020,10,Delivered,CUST460,Rahul Singh,9218692343,Jaipur,PROD211,Monitor,Electronics,7,41076,,,18,,0,,Net Banking,Paid,TXN584337,5,Average
+38,ORD00038,3/12/2020,3/6/2020,6,Cancelled,CUST844,Vikram Joshi,9132309959,Mumbai,PROD685,Printer,Accessories,12,22964,,,18,,100,,Cash,Pending,TXN755752,,Good product
+39,ORD00039,3/12/2020,3/8/2020,4,Cancelled,CUST926,Priya Verma,9834353910,Chennai,PROD795,Printer,Electronics,12,32145,,,18,,150,,Credit Card,Paid,TXN273295,,On time
+40,ORD00040,3/18/2020,3/10/2020,8,Processing,CUST158,Rahul Singh,9517320475,Delhi,PROD434,Laptop,Electronics,13,10472,,,18,,50,,Debit Card,Pending,TXN412362,,Excellent service
+41,ORD00041,3/19/2020,3/9/2020,10,Delivered,CUST562,Rahul Singh,9793456547,Mumbai,PROD699,Mouse,Accessories,5,47222,,,18,,100,,Debit Card,Paid,TXN421101,4,Excellent service
+42,ORD00042,3/22/2020,3/17/2020,5,Shipped,CUST370,Pooja Nair,9501434807,Mumbai,PROD991,Speaker,Accessories,17,18161,,,18,,0,,Credit Card,Pending,TXN472777,,On time
+43,ORD00043,3/24/2020,3/17/2020,7,Delivered,CUST819,Vikram Joshi,9174196947,Mumbai,PROD207,Monitor,Office,12,2909,,,18,,150,,Credit Card,Paid,TXN733906,4,Average
+44,ORD00044,3/29/2020,3/24/2020,5,Cancelled,CUST785,Pooja Nair,9503160623,Chennai,PROD677,Mobile,Electronics,4,34060,,,18,,100,,UPI,Paid,TXN596596,,Good product
+45,ORD00045,3/31/2020,3/26/2020,5,Delivered,CUST914,Neha Gupta,9832263791,Chennai,PROD873,Tablet,Accessories,14,41792,,,18,,100,,Cash,Paid,TXN108974,3,Delayed
+46,ORD00046,4/1/2020,3/27/2020,5,Cancelled,CUST346,Vikram Joshi,9155228555,Ahmedabad,PROD648,Keyboard,Electronics,20,33605,,,18,,100,,UPI,Paid,TXN283770,,On time
+47,ORD00047,4/3/2020,3/31/2020,3,Cancelled,CUST416,Neha Gupta,9605790584,Kolkata,PROD686,Printer,Accessories,13,41358,,,18,,50,,UPI,Pending,TXN870411,,Average
+48,ORD00048,4/8/2020,3/29/2020,10,Shipped,CUST402,Karan Malhotra,9735371222,Delhi,PROD340,Mobile,Gadgets,19,14174,,,18,,50,,Cash,Paid,TXN206768,,Excellent service
+49,ORD00049,4/9/2020,4/7/2020,2,Shipped,CUST361,Neha Gupta,9957740365,Hyderabad,PROD722,Keyboard,Office,14,30461,,,18,,50,,UPI,Failed,TXN348692,,Average
+50,ORD00050,4/10/2020,4/3/2020,7,Shipped,CUST377,Amit Sharma,9260969919,Pune,PROD892,Mobile,Accessories,5,14565,,,18,,150,,Net Banking,Failed,TXN391761,,Delayed
+51,ORD00051,4/12/2020,4/5/2020,7,Cancelled,CUST936,Amit Sharma,9674905851,Mumbai,PROD404,Mobile,Gadgets,10,22627,,,18,,150,,Debit Card,Failed,TXN334384,,Good product
+52,ORD00052,4/13/2020,4/6/2020,7,Processing,CUST646,Neha Gupta,9679686380,Bangalore,PROD816,Headphones,Electronics,14,4589,,,18,,150,,UPI,Paid,TXN589716,,Good product
+53,ORD00053,4/18/2020,4/12/2020,6,Cancelled,CUST688,Vikram Joshi,9695770396,Jaipur,PROD774,Mobile,Electronics,5,15007,,,18,,50,,Net Banking,Pending,TXN358451,,
+54,ORD00054,4/21/2020,4/13/2020,8,Processing,CUST956,Rahul Singh,9224993141,Mumbai,PROD364,Headphones,Office,9,38373,,,18,,150,,UPI,Pending,TXN884694,,Delayed
+55,ORD00055,4/22/2020,4/20/2020,2,Cancelled,CUST490,Neha Gupta,9369596342,Jaipur,PROD574,Monitor,Accessories,13,15242,,,18,,100,,Debit Card,Pending,TXN426599,,Average
+56,ORD00056,4/23/2020,4/18/2020,5,Shipped,CUST514,Rohan Mehta,9102150620,Hyderabad,PROD967,Mobile,Accessories,9,10814,,,18,,50,,Debit Card,Pending,TXN331469,,On time
+57,ORD00057,4/25/2020,4/18/2020,7,Cancelled,CUST510,Sneha Patil,9159429394,Delhi,PROD227,Headphones,Accessories,7,33548,,,18,,50,,Credit Card,Pending,TXN350416,,
+58,ORD00058,4/26/2020,4/21/2020,5,Shipped,CUST958,Rohan Mehta,9499934804,Pune,PROD708,Monitor,Accessories,8,30171,,,18,,150,,UPI,Failed,TXN439625,,
+59,ORD00059,5/11/2020,5/1/2020,10,Cancelled,CUST530,Rohan Mehta,9403615250,Jaipur,PROD968,Printer,Gadgets,3,18300,,,18,,150,,Credit Card,Failed,TXN333277,,Delayed
+60,ORD00060,5/12/2020,5/3/2020,9,Cancelled,CUST199,Pooja Nair,9743713963,Bangalore,PROD922,Headphones,Electronics,2,40087,,,18,,100,,Net Banking,Failed,TXN469016,,Average
+61,ORD00061,5/13/2020,5/5/2020,8,Processing,CUST344,Rahul Singh,9385809762,Pune,PROD280,Monitor,Accessories,14,9785,,,18,,0,,UPI,Pending,TXN426674,,Delayed
+62,ORD00062,5/16/2020,5/9/2020,7,Delivered,CUST501,Neha Gupta,9606380101,Hyderabad,PROD188,Laptop,Gadgets,11,31118,,,18,,0,,Debit Card,Paid,TXN723029,4,On time
+63,ORD00063,5/18/2020,5/12/2020,6,Shipped,CUST738,Amit Sharma,9395458180,Chennai,PROD429,Printer,Electronics,6,878,,,18,,100,,Credit Card,Pending,TXN385235,,On time
+64,ORD00064,5/18/2020,5/10/2020,8,Cancelled,CUST500,Rahul Singh,9656451205,Hyderabad,PROD477,Mobile,Accessories,19,9210,,,18,,0,,UPI,Pending,TXN468406,,Delayed
+65,ORD00065,5/22/2020,5/18/2020,4,Cancelled,CUST921,Karan Malhotra,9590288002,Jaipur,PROD282,Keyboard,Office,15,30449,,,18,,0,,Cash,Pending,TXN514578,,Excellent service
+66,ORD00066,5/23/2020,5/21/2020,2,Delivered,CUST204,Sneha Patil,9152149292,Kolkata,PROD407,Tablet,Gadgets,9,38272,,,18,,50,,Cash,Paid,TXN105891,1,Good product
+67,ORD00067,5/24/2020,5/14/2020,10,Cancelled,CUST300,Rahul Singh,9988073297,Chennai,PROD245,Keyboard,Electronics,9,10166,,,18,,0,,Net Banking,Failed,TXN904860,,On time
+68,ORD00068,5/24/2020,5/22/2020,2,Cancelled,CUST815,Neha Gupta,9490378446,Nagpur,PROD474,Camera,Electronics,12,11499,,,18,,100,,Cash,Failed,TXN536900,,Good product
+69,ORD00069,5/26/2020,5/22/2020,4,Shipped,CUST225,Neha Gupta,9439578900,Pune,PROD850,Tablet,Office,15,30950,,,18,,50,,Credit Card,Failed,TXN335106,,Delayed
+70,ORD00070,5/27/2020,5/22/2020,5,Cancelled,CUST458,Priya Verma,9541654710,Ahmedabad,PROD571,Tablet,Accessories,19,37688,,,18,,100,,Debit Card,Pending,TXN172485,,Average
+71,ORD00071,5/29/2020,5/24/2020,5,Delivered,CUST185,Karan Malhotra,9988361989,Bangalore,PROD906,Keyboard,Gadgets,19,27683,,,18,,150,,Credit Card,Paid,TXN966693,4,
+72,ORD00072,6/1/2020,5/24/2020,8,Delivered,CUST118,Vikram Joshi,9425732234,Ahmedabad,PROD620,Headphones,Electronics,7,33618,,,18,,150,,Debit Card,Paid,TXN995464,1,Good product
+73,ORD00073,6/1/2020,5/22/2020,10,Delivered,CUST639,Rohan Mehta,9124635946,Ahmedabad,PROD905,Monitor,Accessories,19,44350,,,18,,0,,Net Banking,Paid,TXN259975,1,On time
+74,ORD00074,6/7/2020,5/30/2020,8,Cancelled,CUST758,Priya Verma,9110538844,Kolkata,PROD174,Keyboard,Office,13,37824,,,18,,100,,Credit Card,Failed,TXN328029,,Delayed
+75,ORD00075,6/8/2020,6/1/2020,7,Cancelled,CUST499,Anjali Deshmukh,9887585050,Nagpur,PROD552,Mouse,Electronics,9,44167,,,18,,150,,Cash,Paid,TXN756444,,Excellent service
+76,ORD00076,6/9/2020,6/6/2020,3,Cancelled,CUST963,Anjali Deshmukh,9102219746,Ahmedabad,PROD708,Tablet,Office,7,31796,,,18,,100,,UPI,Paid,TXN550698,,Delayed
+77,ORD00077,6/13/2020,6/10/2020,3,Shipped,CUST278,Priya Verma,9788241713,Ahmedabad,PROD531,Laptop,Office,7,5359,,,18,,0,,UPI,Pending,TXN521195,,On time
+78,ORD00078,6/15/2020,6/6/2020,9,Processing,CUST528,Priya Verma,9362881685,Delhi,PROD832,Camera,Office,10,10250,,,18,,0,,Credit Card,Pending,TXN503446,,Delayed
+79,ORD00079,6/20/2020,6/15/2020,5,Delivered,CUST145,Anjali Deshmukh,9903434990,Nagpur,PROD826,Keyboard,Electronics,17,10828,,,18,,0,,Net Banking,Paid,TXN343619,3,
+80,ORD00080,6/21/2020,6/13/2020,8,Shipped,CUST296,Vikram Joshi,9855228795,Delhi,PROD836,Printer,Electronics,14,15766,,,18,,50,,Debit Card,Pending,TXN244753,,Average
+81,ORD00081,6/28/2020,6/20/2020,8,Shipped,CUST938,Amit Sharma,9723326228,Mumbai,PROD807,Headphones,Accessories,20,41646,,,18,,50,,UPI,Pending,TXN488459,,Average
+82,ORD00082,6/30/2020,6/28/2020,2,Shipped,CUST507,Pooja Nair,9290741339,Hyderabad,PROD444,Mouse,Office,4,568,,,18,,100,,Cash,Pending,TXN122656,,Good product
+83,ORD00083,7/7/2020,7/4/2020,3,Delivered,CUST345,Neha Gupta,9307771790,Chennai,PROD800,Headphones,Accessories,14,36964,,,18,,50,,UPI,Paid,TXN798956,1,Average
+84,ORD00084,7/10/2020,7/7/2020,3,Delivered,CUST258,Vikram Joshi,9161671135,Hyderabad,PROD362,Printer,Gadgets,20,25085,,,18,,150,,Net Banking,Paid,TXN649636,4,Delayed
+85,ORD00085,7/10/2020,7/5/2020,5,Processing,CUST493,Karan Malhotra,9141107144,Mumbai,PROD397,Printer,Electronics,3,12384,,,18,,100,,UPI,Paid,TXN896427,,Good product
+86,ORD00086,7/11/2020,7/1/2020,10,Delivered,CUST835,Anjali Deshmukh,9523803769,Ahmedabad,PROD593,Camera,Accessories,8,6611,,,18,,50,,Debit Card,Paid,TXN273851,2,Excellent service
+87,ORD00087,7/12/2020,7/4/2020,8,Cancelled,CUST217,Karan Malhotra,9716819733,Kolkata,PROD865,Keyboard,Electronics,19,5125,,,18,,0,,Credit Card,Failed,TXN850295,,Good product
+88,ORD00088,7/16/2020,7/9/2020,7,Delivered,CUST907,Rohan Mehta,9651656126,Mumbai,PROD117,Keyboard,Office,13,1306,,,18,,150,,Net Banking,Paid,TXN995461,2,
+89,ORD00089,7/17/2020,7/8/2020,9,Delivered,CUST755,Rahul Singh,9295436794,Ahmedabad,PROD252,Speaker,Gadgets,7,35888,,,18,,150,,Net Banking,Paid,TXN847074,5,On time
+90,ORD00090,7/17/2020,7/12/2020,5,Shipped,CUST799,Rahul Singh,9830032707,Delhi,PROD253,Monitor,Gadgets,5,39932,,,18,,50,,UPI,Failed,TXN840969,,
+91,ORD00091,7/19/2020,7/15/2020,4,Delivered,CUST394,Vikram Joshi,9187820601,Jaipur,PROD314,Tablet,Electronics,6,33064,,,18,,0,,Cash,Paid,TXN845866,5,Excellent service
+92,ORD00092,7/20/2020,7/18/2020,2,Processing,CUST623,Karan Malhotra,9339867794,Jaipur,PROD581,Headphones,Gadgets,9,40446,,,18,,0,,Cash,Pending,TXN247470,,On time
+93,ORD00093,7/21/2020,7/14/2020,7,Shipped,CUST717,Sneha Patil,9674314789,Hyderabad,PROD290,Keyboard,Accessories,14,22463,,,18,,100,,UPI,Pending,TXN964742,,Delayed
+94,ORD00094,7/26/2020,7/23/2020,3,Cancelled,CUST254,Karan Malhotra,9836877955,Bangalore,PROD741,Headphones,Accessories,11,23190,,,18,,0,,Net Banking,Failed,TXN666957,,On time
+95,ORD00095,7/26/2020,7/18/2020,8,Delivered,CUST390,Pooja Nair,9701679163,Kolkata,PROD451,Printer,Office,10,17385,,,18,,150,,Debit Card,Paid,TXN342318,1,Good product
+96,ORD00096,7/27/2020,7/23/2020,4,Cancelled,CUST426,Pooja Nair,9357860241,Delhi,PROD429,Keyboard,Office,1,10844,,,18,,50,,Cash,Failed,TXN671174,,On time
+97,ORD00097,8/3/2020,7/27/2020,7,Processing,CUST494,Karan Malhotra,9283421530,Nagpur,PROD363,Mobile,Electronics,12,12477,,,18,,150,,UPI,Paid,TXN497292,,On time
+98,ORD00098,8/4/2020,7/29/2020,6,Cancelled,CUST778,Priya Verma,9133532221,Delhi,PROD893,Monitor,Gadgets,12,41185,,,18,,150,,Net Banking,Pending,TXN571309,,Average
+99,ORD00099,8/5/2020,8/1/2020,4,Delivered,CUST900,Neha Gupta,9519362791,Chennai,PROD167,Mobile,Accessories,5,13866,,,18,,50,,UPI,Paid,TXN497070,3,Good product
+100,ORD00100,8/5/2020,7/26/2020,10,Cancelled,CUST910,Rohan Mehta,9752195291,Chennai,PROD773,Tablet,Gadgets,17,24893,,,18,,50,,Cash,Pending,TXN631054,,On time
+101,ORD00101,8/8/2020,8/6/2020,2,Delivered,CUST750,Pooja Nair,9262526169,Chennai,PROD878,Headphones,Office,15,19892,,,18,,100,,UPI,Paid,TXN780375,3,Delayed
+102,ORD00102,8/11/2020,8/6/2020,5,Delivered,CUST328,Anjali Deshmukh,9168080116,Delhi,PROD212,Tablet,Accessories,9,6007,,,18,,150,,Net Banking,Paid,TXN154799,1,Delayed
+103,ORD00103,8/13/2020,8/4/2020,9,Processing,CUST120,Rohan Mehta,9505594746,Kolkata,PROD715,Tablet,Office,12,27030,,,18,,0,,Debit Card,Paid,TXN335279,,Good product
+104,ORD00104,8/16/2020,8/10/2020,6,Cancelled,CUST699,Anjali Deshmukh,9305724652,Nagpur,PROD204,Mobile,Electronics,16,36757,,,18,,100,,Cash,Failed,TXN544270,,Excellent service
+105,ORD00105,8/18/2020,8/9/2020,9,Shipped,CUST456,Pooja Nair,9607870609,Kolkata,PROD212,Camera,Accessories,16,7708,,,18,,50,,Credit Card,Pending,TXN639260,,Average
+106,ORD00106,8/18/2020,8/15/2020,3,Cancelled,CUST750,Vikram Joshi,9254154178,Nagpur,PROD304,Monitor,Electronics,3,18947,,,18,,0,,UPI,Pending,TXN722385,,Average
+107,ORD00107,8/18/2020,8/16/2020,2,Cancelled,CUST198,Pooja Nair,9333779925,Ahmedabad,PROD869,Camera,Office,10,37762,,,18,,50,,Debit Card,Failed,TXN831173,,Excellent service
+108,ORD00108,8/19/2020,8/9/2020,10,Delivered,CUST193,Sneha Patil,9337286102,Bangalore,PROD850,Speaker,Accessories,11,28673,,,18,,150,,UPI,Paid,TXN964091,5,Delayed
+109,ORD00109,8/21/2020,8/18/2020,3,Shipped,CUST321,Sneha Patil,9432864013,Mumbai,PROD133,Headphones,Gadgets,17,43085,,,18,,100,,Cash,Failed,TXN848925,,Delayed
+110,ORD00110,8/22/2020,8/14/2020,8,Delivered,CUST659,Anjali Deshmukh,9454257401,Delhi,PROD121,Mouse,Electronics,10,48593,,,18,,50,,Debit Card,Paid,TXN386853,4,Excellent service
+111,ORD00111,8/22/2020,8/14/2020,8,Processing,CUST526,Anjali Deshmukh,9176812397,Delhi,PROD866,Keyboard,Electronics,7,35375,,,18,,100,,UPI,Paid,TXN994379,,Delayed
+112,ORD00112,8/24/2020,8/15/2020,9,Processing,CUST303,Neha Gupta,9825915356,Ahmedabad,PROD142,Headphones,Gadgets,7,10403,,,18,,0,,Debit Card,Paid,TXN455813,,Excellent service
+113,ORD00113,8/25/2020,8/22/2020,3,Processing,CUST704,Pooja Nair,9425792051,Kolkata,PROD271,Headphones,Office,14,8514,,,18,,150,,Cash,Pending,TXN236766,,Average
+114,ORD00114,8/27/2020,8/21/2020,6,Processing,CUST315,Anjali Deshmukh,9576256971,Ahmedabad,PROD529,Monitor,Accessories,16,42824,,,18,,100,,Net Banking,Paid,TXN213059,,Average
+115,ORD00115,8/29/2020,8/22/2020,7,Shipped,CUST344,Karan Malhotra,9456695004,Ahmedabad,PROD429,Mobile,Electronics,17,42752,,,18,,0,,UPI,Failed,TXN814055,,Average
+116,ORD00116,8/30/2020,8/21/2020,9,Shipped,CUST397,Neha Gupta,9304208709,Delhi,PROD247,Headphones,Electronics,18,37317,,,18,,100,,Debit Card,Paid,TXN410227,,Excellent service
+117,ORD00117,9/1/2020,8/26/2020,6,Shipped,CUST128,Sneha Patil,9899130682,Pune,PROD230,Monitor,Electronics,2,22951,,,18,,50,,Credit Card,Paid,TXN109606,,Delayed
+118,ORD00118,9/2/2020,8/26/2020,7,Cancelled,CUST334,Neha Gupta,9994551278,Mumbai,PROD981,Tablet,Accessories,20,36386,,,18,,150,,Credit Card,Paid,TXN158194,,Delayed
+119,ORD00119,9/4/2020,8/26/2020,9,Processing,CUST682,Karan Malhotra,9600564123,Hyderabad,PROD145,Headphones,Accessories,19,38802,,,18,,100,,Debit Card,Failed,TXN294655,,
+120,ORD00120,9/13/2020,9/7/2020,6,Delivered,CUST991,Priya Verma,9112092762,Hyderabad,PROD678,Laptop,Electronics,18,583,,,18,,50,,Cash,Paid,TXN720204,1,Delayed
+121,ORD00121,9/14/2020,9/11/2020,3,Processing,CUST258,Amit Sharma,9754514415,Jaipur,PROD679,Speaker,Gadgets,10,8440,,,18,,100,,Credit Card,Pending,TXN804465,,
+122,ORD00122,9/16/2020,9/11/2020,5,Processing,CUST300,Amit Sharma,9249144790,Chennai,PROD490,Headphones,Office,15,2864,,,18,,100,,Cash,Paid,TXN422375,,Excellent service
+123,ORD00123,9/19/2020,9/12/2020,7,Delivered,CUST191,Priya Verma,9497009959,Nagpur,PROD249,Laptop,Gadgets,3,43847,,,18,,50,,Cash,Paid,TXN324570,4,Good product
+124,ORD00124,9/22/2020,9/14/2020,8,Shipped,CUST832,Rohan Mehta,9738373183,Hyderabad,PROD521,Headphones,Electronics,20,5868,,,18,,100,,Debit Card,Pending,TXN959147,,Good product
+125,ORD00125,9/26/2020,9/20/2020,6,Delivered,CUST239,Anjali Deshmukh,9375183994,Chennai,PROD562,Camera,Gadgets,14,29652,,,18,,100,,Debit Card,Paid,TXN791262,3,On time
+126,ORD00126,9/27/2020,9/22/2020,5,Shipped,CUST729,Sneha Patil,9150356949,Mumbai,PROD749,Mouse,Office,5,8185,,,18,,150,,Net Banking,Pending,TXN545301,,
+127,ORD00127,9/28/2020,9/26/2020,2,Shipped,CUST289,Rahul Singh,9508247241,Bangalore,PROD352,Monitor,Gadgets,3,15798,,,18,,100,,UPI,Pending,TXN942311,,Average
+128,ORD00128,9/29/2020,9/21/2020,8,Delivered,CUST432,Pooja Nair,9491104042,Pune,PROD477,Laptop,Office,5,18226,,,18,,150,,Cash,Paid,TXN827788,1,Good product
+129,ORD00129,9/30/2020,9/22/2020,8,Delivered,CUST627,Amit Sharma,9936322509,Pune,PROD212,Laptop,Electronics,14,7519,,,18,,150,,Credit Card,Paid,TXN369591,5,Excellent service
+130,ORD00130,10/5/2020,9/27/2020,8,Cancelled,CUST451,Karan Malhotra,9538566571,Ahmedabad,PROD200,Keyboard,Accessories,18,31878,,,18,,50,,Debit Card,Failed,TXN737477,,Delayed
+131,ORD00131,10/6/2020,10/1/2020,5,Processing,CUST362,Neha Gupta,9792115302,Mumbai,PROD831,Headphones,Electronics,8,16910,,,18,,50,,Net Banking,Paid,TXN153014,,On time
+132,ORD00132,10/9/2020,10/6/2020,3,Delivered,CUST884,Anjali Deshmukh,9694812655,Nagpur,PROD249,Keyboard,Office,5,6890,,,18,,50,,Net Banking,Paid,TXN376534,5,Delayed
+133,ORD00133,10/11/2020,10/2/2020,9,Processing,CUST902,Sneha Patil,9364442433,Nagpur,PROD540,Tablet,Electronics,2,4756,,,18,,50,,Cash,Paid,TXN544980,,Good product
+134,ORD00134,10/12/2020,10/3/2020,9,Delivered,CUST252,Priya Verma,9664089297,Delhi,PROD289,Laptop,Office,20,17361,,,18,,0,,UPI,Paid,TXN833192,3,On time
+135,ORD00135,10/13/2020,10/9/2020,4,Cancelled,CUST772,Amit Sharma,9292743341,Jaipur,PROD650,Laptop,Electronics,18,45778,,,18,,150,,UPI,Paid,TXN294168,,Delayed
+136,ORD00136,10/19/2020,10/12/2020,7,Processing,CUST353,Amit Sharma,9925316039,Delhi,PROD562,Speaker,Electronics,20,19462,,,18,,150,,Cash,Failed,TXN639992,,Good product
+137,ORD00137,10/20/2020,10/13/2020,7,Cancelled,CUST747,Priya Verma,9943215266,Mumbai,PROD702,Printer,Office,11,14472,,,18,,0,,Debit Card,Failed,TXN798723,,On time
+138,ORD00138,10/25/2020,10/18/2020,7,Shipped,CUST428,Rohan Mehta,9804531240,Chennai,PROD457,Mouse,Electronics,9,29849,,,18,,150,,Net Banking,Paid,TXN408756,,On time
+139,ORD00139,10/26/2020,10/24/2020,2,Cancelled,CUST994,Rohan Mehta,9831938792,Ahmedabad,PROD475,Speaker,Electronics,1,26191,,,18,,0,,Net Banking,Paid,TXN441117,,Delayed
+140,ORD00140,10/27/2020,10/21/2020,6,Delivered,CUST290,Neha Gupta,9169372349,Mumbai,PROD825,Monitor,Office,20,42413,,,18,,100,,UPI,Paid,TXN234370,4,On time
+141,ORD00141,10/28/2020,10/22/2020,6,Cancelled,CUST174,Neha Gupta,9173269787,Hyderabad,PROD958,Printer,Office,14,24665,,,18,,50,,UPI,Paid,TXN667482,,Delayed
+142,ORD00142,11/7/2020,10/31/2020,7,Shipped,CUST901,Rohan Mehta,9701209905,Delhi,PROD559,Mouse,Electronics,4,16887,,,18,,50,,Net Banking,Pending,TXN896669,,
+143,ORD00143,11/9/2020,11/2/2020,7,Cancelled,CUST654,Anjali Deshmukh,9488386860,Hyderabad,PROD803,Keyboard,Office,3,8372,,,18,,100,,UPI,Pending,TXN761822,,Average
+144,ORD00144,11/16/2020,11/9/2020,7,Processing,CUST374,Vikram Joshi,9568974394,Nagpur,PROD778,Headphones,Office,15,19689,,,18,,50,,Net Banking,Failed,TXN685205,,
+145,ORD00145,11/18/2020,11/12/2020,6,Cancelled,CUST346,Anjali Deshmukh,9657752621,Hyderabad,PROD330,Headphones,Electronics,7,22005,,,18,,150,,Debit Card,Paid,TXN188865,,On time
+146,ORD00146,11/19/2020,11/17/2020,2,Processing,CUST770,Neha Gupta,9370851767,Nagpur,PROD876,Tablet,Office,12,34216,,,18,,50,,Credit Card,Failed,TXN370562,,Excellent service
+147,ORD00147,11/19/2020,11/12/2020,7,Cancelled,CUST644,Priya Verma,9686282375,Bangalore,PROD717,Tablet,Office,18,11258,,,18,,100,,Net Banking,Paid,TXN804684,,On time
+148,ORD00148,11/20/2020,11/11/2020,9,Processing,CUST800,Neha Gupta,9767476000,Hyderabad,PROD719,Monitor,Electronics,12,40387,,,18,,0,,Net Banking,Paid,TXN260882,,Average
+149,ORD00149,11/24/2020,11/16/2020,8,Delivered,CUST637,Anjali Deshmukh,9113602340,Jaipur,PROD411,Mobile,Office,4,43012,,,18,,150,,Credit Card,Paid,TXN351639,2,
+150,ORD00150,11/24/2020,11/22/2020,2,Delivered,CUST759,Priya Verma,9718538919,Nagpur,PROD249,Keyboard,Office,17,37350,,,18,,50,,Credit Card,Paid,TXN687490,4,Average
+151,ORD00151,12/1/2020,11/25/2020,6,Shipped,CUST798,Anjali Deshmukh,9479423023,Ahmedabad,PROD241,Mobile,Electronics,16,20907,,,18,,50,,Net Banking,Pending,TXN277470,,Delayed
+152,ORD00152,12/2/2020,11/28/2020,4,Cancelled,CUST361,Sneha Patil,9583112854,Mumbai,PROD939,Headphones,Gadgets,13,38846,,,18,,100,,UPI,Failed,TXN587560,,On time
+153,ORD00153,12/3/2020,11/29/2020,4,Delivered,CUST545,Karan Malhotra,9866144004,Kolkata,PROD255,Speaker,Accessories,2,45871,,,18,,150,,Net Banking,Paid,TXN859886,5,Excellent service
+154,ORD00154,12/3/2020,11/23/2020,10,Processing,CUST442,Rohan Mehta,9669358223,Hyderabad,PROD778,Monitor,Gadgets,16,38648,,,18,,100,,Net Banking,Paid,TXN147816,,On time
+155,ORD00155,12/5/2020,12/1/2020,4,Delivered,CUST863,Amit Sharma,9240369595,Chennai,PROD988,Speaker,Gadgets,15,20186,,,18,,150,,Credit Card,Paid,TXN663416,3,Delayed
+156,ORD00156,12/6/2020,12/3/2020,3,Delivered,CUST380,Neha Gupta,9850667829,Delhi,PROD619,Mouse,Office,3,15995,,,18,,0,,Net Banking,Paid,TXN461882,4,Delayed
+157,ORD00157,12/14/2020,12/11/2020,3,Delivered,CUST989,Amit Sharma,9313632521,Ahmedabad,PROD586,Keyboard,Electronics,16,9322,,,18,,50,,UPI,Paid,TXN839881,3,Delayed
+158,ORD00158,12/24/2020,12/21/2020,3,Cancelled,CUST775,Sneha Patil,9299131324,Bangalore,PROD235,Mobile,Electronics,8,3186,,,18,,100,,Cash,Failed,TXN580275,,On time
+159,ORD00159,12/27/2020,12/21/2020,6,Delivered,CUST614,Anjali Deshmukh,9877570039,Mumbai,PROD873,Laptop,Office,8,5446,,,18,,50,,UPI,Paid,TXN217448,2,Delayed
+160,ORD00160,12/29/2020,12/19/2020,10,Shipped,CUST294,Rahul Singh,9828129433,Kolkata,PROD337,Mobile,Electronics,9,3090,,,18,,100,,Net Banking,Failed,TXN982878,,Excellent service
+161,ORD00161,12/29/2020,12/24/2020,5,Processing,CUST558,Rohan Mehta,9239751860,Nagpur,PROD799,Mouse,Gadgets,11,13730,,,18,,100,,Credit Card,Paid,TXN493220,,On time
+162,ORD00162,12/29/2020,12/21/2020,8,Cancelled,CUST516,Vikram Joshi,9755655598,Nagpur,PROD387,Laptop,Accessories,5,48398,,,18,,0,,UPI,Failed,TXN291987,,Average
+163,ORD00163,12/30/2020,12/20/2020,10,Delivered,CUST922,Vikram Joshi,9536651014,Kolkata,PROD984,Mobile,Electronics,20,48663,,,18,,150,,Credit Card,Paid,TXN416736,2,On time
+164,ORD00164,1/2/2021,12/31/2020,2,Processing,CUST580,Amit Sharma,9590308521,Hyderabad,PROD405,Speaker,Office,5,16061,,,18,,0,,Net Banking,Paid,TXN985986,,Delayed
+165,ORD00165,1/2/2021,12/24/2020,9,Shipped,CUST280,Rohan Mehta,9351534257,Bangalore,PROD902,Laptop,Gadgets,3,41499,,,18,,150,,UPI,Pending,TXN134112,,Average
+166,ORD00166,1/3/2021,12/28/2020,6,Delivered,CUST185,Rahul Singh,9680265828,Kolkata,PROD506,Camera,Gadgets,6,15915,,,18,,0,,Net Banking,Paid,TXN938897,2,Average
+167,ORD00167,1/5/2021,1/1/2021,4,Processing,CUST424,Pooja Nair,9982320082,Ahmedabad,PROD492,Monitor,Accessories,8,7184,,,18,,150,,Debit Card,Paid,TXN479262,,Delayed
+168,ORD00168,1/6/2021,12/29/2020,8,Cancelled,CUST371,Neha Gupta,9855573034,Delhi,PROD787,Keyboard,Office,14,40825,,,18,,0,,Credit Card,Failed,TXN306504,,On time
+169,ORD00169,1/13/2021,1/3/2021,10,Shipped,CUST384,Vikram Joshi,9552092992,Chennai,PROD921,Keyboard,Gadgets,13,31401,,,18,,100,,Credit Card,Failed,TXN462131,,
+170,ORD00170,1/14/2021,1/8/2021,6,Delivered,CUST808,Neha Gupta,9116987271,Chennai,PROD758,Laptop,Office,15,29856,,,18,,150,,Net Banking,Paid,TXN141017,5,On time
+171,ORD00171,1/20/2021,1/11/2021,9,Processing,CUST267,Priya Verma,9302580605,Chennai,PROD308,Mobile,Office,12,43868,,,18,,100,,Credit Card,Pending,TXN197205,,On time
+172,ORD00172,1/22/2021,1/13/2021,9,Shipped,CUST145,Neha Gupta,9625458993,Jaipur,PROD285,Mobile,Accessories,19,18595,,,18,,50,,Cash,Paid,TXN778616,,Average
+173,ORD00173,1/24/2021,1/14/2021,10,Cancelled,CUST214,Anjali Deshmukh,9605954454,Hyderabad,PROD222,Headphones,Office,7,14112,,,18,,0,,Credit Card,Failed,TXN734498,,Average
+174,ORD00174,1/24/2021,1/17/2021,7,Shipped,CUST305,Sneha Patil,9841778150,Kolkata,PROD237,Tablet,Electronics,10,23602,,,18,,0,,Cash,Paid,TXN927990,,Excellent service
+175,ORD00175,1/25/2021,1/21/2021,4,Cancelled,CUST212,Pooja Nair,9682512759,Delhi,PROD845,Monitor,Office,7,43811,,,18,,0,,Credit Card,Failed,TXN402708,,Excellent service
+176,ORD00176,1/25/2021,1/15/2021,10,Cancelled,CUST690,Amit Sharma,9542141367,Delhi,PROD499,Laptop,Accessories,7,36321,,,18,,100,,Credit Card,Paid,TXN132414,,
+177,ORD00177,1/28/2021,1/22/2021,6,Cancelled,CUST302,Neha Gupta,9775596811,Nagpur,PROD139,Printer,Office,15,46367,,,18,,100,,Net Banking,Failed,TXN694227,,Average
+178,ORD00178,1/31/2021,1/24/2021,7,Shipped,CUST388,Karan Malhotra,9574509879,Kolkata,PROD842,Printer,Electronics,19,4626,,,18,,50,,Debit Card,Failed,TXN547185,,Good product
+179,ORD00179,2/1/2021,1/24/2021,8,Shipped,CUST177,Vikram Joshi,9418852415,Nagpur,PROD972,Tablet,Accessories,11,7832,,,18,,150,,UPI,Failed,TXN364546,,Delayed
+180,ORD00180,2/3/2021,1/24/2021,10,Cancelled,CUST441,Sneha Patil,9197962555,Bangalore,PROD485,Headphones,Accessories,5,39389,,,18,,50,,Cash,Failed,TXN899932,,Delayed
+181,ORD00181,2/4/2021,1/31/2021,4,Shipped,CUST557,Anjali Deshmukh,9363509145,Delhi,PROD337,Camera,Gadgets,11,39312,,,18,,150,,Debit Card,Pending,TXN912951,,Excellent service
+182,ORD00182,2/6/2021,1/31/2021,6,Shipped,CUST148,Sneha Patil,9130278749,Delhi,PROD196,Mouse,Office,17,20206,,,18,,100,,UPI,Pending,TXN560420,,Good product
+183,ORD00183,2/9/2021,2/3/2021,6,Processing,CUST409,Anjali Deshmukh,9985081025,Bangalore,PROD442,Mobile,Accessories,1,15586,,,18,,150,,UPI,Failed,TXN139652,,Average
+184,ORD00184,2/10/2021,2/1/2021,9,Delivered,CUST255,Rahul Singh,9544574207,Chennai,PROD399,Laptop,Gadgets,3,33351,,,18,,150,,Debit Card,Paid,TXN979852,5,Good product
+185,ORD00185,2/10/2021,1/31/2021,10,Processing,CUST227,Sneha Patil,9176704034,Nagpur,PROD260,Laptop,Gadgets,6,48693,,,18,,50,,Cash,Paid,TXN541038,,Good product
+186,ORD00186,2/12/2021,2/5/2021,7,Processing,CUST815,Amit Sharma,9493770396,Nagpur,PROD527,Printer,Office,17,4732,,,18,,100,,Debit Card,Paid,TXN268074,,Average
+187,ORD00187,2/17/2021,2/12/2021,5,Delivered,CUST135,Vikram Joshi,9837729590,Kolkata,PROD326,Keyboard,Office,13,20121,,,18,,0,,UPI,Paid,TXN808719,3,Average
+188,ORD00188,2/23/2021,2/20/2021,3,Cancelled,CUST982,Karan Malhotra,9254819590,Mumbai,PROD850,Camera,Electronics,13,39249,,,18,,100,,Debit Card,Pending,TXN567819,,On time
+189,ORD00189,3/2/2021,2/25/2021,5,Shipped,CUST410,Priya Verma,9848184836,Delhi,PROD110,Tablet,Electronics,5,35689,,,18,,150,,Cash,Paid,TXN431141,,Delayed
+190,ORD00190,3/2/2021,2/26/2021,4,Processing,CUST483,Pooja Nair,9887408376,Ahmedabad,PROD212,Speaker,Accessories,2,25542,,,18,,100,,UPI,Paid,TXN579808,,Good product
+191,ORD00191,3/4/2021,2/22/2021,10,Shipped,CUST397,Rohan Mehta,9855331665,Pune,PROD986,Headphones,Electronics,17,38526,,,18,,150,,UPI,Failed,TXN573352,,Average
+192,ORD00192,3/4/2021,2/28/2021,4,Shipped,CUST245,Rohan Mehta,9943890209,Ahmedabad,PROD876,Mouse,Gadgets,2,11663,,,18,,150,,UPI,Pending,TXN893743,,On time
+193,ORD00193,3/9/2021,3/5/2021,4,Delivered,CUST406,Anjali Deshmukh,9262455869,Jaipur,PROD375,Monitor,Accessories,3,44974,,,18,,0,,Credit Card,Paid,TXN729578,5,On time
+194,ORD00194,3/13/2021,3/4/2021,9,Cancelled,CUST988,Rohan Mehta,9746296639,Nagpur,PROD666,Printer,Electronics,12,16455,,,18,,150,,Debit Card,Paid,TXN399493,,
+195,ORD00195,3/13/2021,3/6/2021,7,Processing,CUST164,Pooja Nair,9956104087,Ahmedabad,PROD995,Tablet,Electronics,10,20640,,,18,,50,,Credit Card,Paid,TXN383781,,Average
+196,ORD00196,3/17/2021,3/15/2021,2,Shipped,CUST221,Vikram Joshi,9433515249,Nagpur,PROD912,Printer,Gadgets,8,16903,,,18,,100,,Debit Card,Paid,TXN613645,,Delayed
+197,ORD00197,3/19/2021,3/9/2021,10,Shipped,CUST366,Rahul Singh,9939750572,Nagpur,PROD109,Speaker,Gadgets,5,7482,,,18,,150,,Debit Card,Paid,TXN386655,,Excellent service
+198,ORD00198,3/23/2021,3/13/2021,10,Cancelled,CUST769,Rohan Mehta,9431456877,Delhi,PROD692,Headphones,Gadgets,9,6063,,,18,,50,,Credit Card,Pending,TXN572204,,On time
+199,ORD00199,3/29/2021,3/24/2021,5,Shipped,CUST239,Rohan Mehta,9384775139,Jaipur,PROD631,Monitor,Office,6,22428,,,18,,100,,Credit Card,Failed,TXN430966,,Delayed
+200,ORD00200,3/29/2021,3/26/2021,3,Cancelled,CUST460,Anjali Deshmukh,9618635777,Pune,PROD295,Mouse,Accessories,7,34034,,,18,,150,,Debit Card,Paid,TXN401704,,Excellent service
+201,ORD00201,3/29/2021,3/24/2021,5,Processing,CUST314,Neha Gupta,9798194817,Hyderabad,PROD344,Mobile,Office,15,20761,,,18,,100,,Debit Card,Failed,TXN336994,,
+202,ORD00202,3/30/2021,3/26/2021,4,Processing,CUST345,Amit Sharma,9851932310,Mumbai,PROD285,Camera,Accessories,16,23672,,,18,,0,,Net Banking,Failed,TXN200420,,Excellent service
+203,ORD00203,4/2/2021,3/28/2021,5,Processing,CUST119,Rohan Mehta,9298705428,Mumbai,PROD346,Monitor,Office,9,17946,,,18,,150,,Net Banking,Paid,TXN491195,,Excellent service
+204,ORD00204,4/9/2021,4/5/2021,4,Shipped,CUST231,Rahul Singh,9836866325,Chennai,PROD459,Tablet,Gadgets,10,28156,,,18,,0,,Net Banking,Paid,TXN794479,,Delayed
+205,ORD00205,4/15/2021,4/11/2021,4,Processing,CUST836,Rohan Mehta,9609890183,Hyderabad,PROD860,Headphones,Electronics,11,10497,,,18,,100,,Net Banking,Pending,TXN184855,,Good product
+206,ORD00206,4/17/2021,4/8/2021,9,Cancelled,CUST588,Sneha Patil,9975819054,Hyderabad,PROD899,Mouse,Electronics,17,22561,,,18,,50,,UPI,Pending,TXN102461,,Average
+207,ORD00207,4/18/2021,4/9/2021,9,Cancelled,CUST708,Neha Gupta,9204880568,Chennai,PROD584,Mobile,Electronics,15,30109,,,18,,50,,Debit Card,Pending,TXN314198,,
+208,ORD00208,4/21/2021,4/19/2021,2,Shipped,CUST480,Neha Gupta,9583086633,Nagpur,PROD224,Printer,Electronics,14,24404,,,18,,0,,Debit Card,Failed,TXN864261,,Delayed
+209,ORD00209,4/23/2021,4/19/2021,4,Cancelled,CUST790,Amit Sharma,9323460593,Chennai,PROD958,Tablet,Gadgets,19,38041,,,18,,100,,Debit Card,Pending,TXN351223,,Good product
+210,ORD00210,4/25/2021,4/17/2021,8,Shipped,CUST685,Sneha Patil,9676266329,Chennai,PROD844,Printer,Office,10,24097,,,18,,0,,UPI,Pending,TXN874938,,Excellent service
+211,ORD00211,4/26/2021,4/22/2021,4,Shipped,CUST335,Sneha Patil,9531649416,Mumbai,PROD719,Keyboard,Gadgets,11,4854,,,18,,50,,Credit Card,Paid,TXN814723,,On time
+212,ORD00212,5/2/2021,4/27/2021,5,Shipped,CUST422,Neha Gupta,9856627500,Chennai,PROD933,Monitor,Office,5,37510,,,18,,100,,Net Banking,Paid,TXN844415,,Delayed
+213,ORD00213,5/9/2021,4/29/2021,10,Processing,CUST411,Karan Malhotra,9390480596,Chennai,PROD999,Laptop,Accessories,14,29287,,,18,,150,,UPI,Failed,TXN922042,,Delayed
+214,ORD00214,5/12/2021,5/9/2021,3,Delivered,CUST677,Sneha Patil,9800002943,Delhi,PROD339,Keyboard,Accessories,6,27121,,,18,,50,,Credit Card,Paid,TXN931988,3,Average
+215,ORD00215,5/14/2021,5/9/2021,5,Delivered,CUST289,Rohan Mehta,9717111426,Nagpur,PROD921,Monitor,Office,8,42432,,,18,,100,,Credit Card,Paid,TXN158951,5,Delayed
+216,ORD00216,5/17/2021,5/8/2021,9,Cancelled,CUST679,Sneha Patil,9465406450,Mumbai,PROD852,Mouse,Office,12,15556,,,18,,100,,Net Banking,Pending,TXN321977,,Delayed
+217,ORD00217,5/21/2021,5/16/2021,5,Cancelled,CUST164,Karan Malhotra,9210452472,Bangalore,PROD737,Printer,Accessories,19,3288,,,18,,100,,Debit Card,Paid,TXN622849,,Excellent service
+218,ORD00218,5/21/2021,5/14/2021,7,Shipped,CUST392,Anjali Deshmukh,9613065299,Nagpur,PROD830,Mouse,Office,11,23556,,,18,,150,,Debit Card,Failed,TXN473599,,Good product
+219,ORD00219,5/26/2021,5/23/2021,3,Shipped,CUST611,Anjali Deshmukh,9739423108,Delhi,PROD772,Headphones,Electronics,3,10671,,,18,,0,,UPI,Paid,TXN588301,,On time
+220,ORD00220,5/27/2021,5/22/2021,5,Processing,CUST949,Vikram Joshi,9381260031,Ahmedabad,PROD533,Speaker,Accessories,13,42635,,,18,,0,,Net Banking,Pending,TXN340804,,On time
+221,ORD00221,5/28/2021,5/22/2021,6,Shipped,CUST555,Rahul Singh,9996776183,Hyderabad,PROD662,Camera,Gadgets,20,5109,,,18,,50,,Debit Card,Failed,TXN520958,,Excellent service
+222,ORD00222,5/30/2021,5/23/2021,7,Delivered,CUST710,Anjali Deshmukh,9539023274,Chennai,PROD818,Monitor,Electronics,5,11388,,,18,,100,,UPI,Paid,TXN610715,4,Excellent service
+223,ORD00223,5/31/2021,5/21/2021,10,Processing,CUST576,Anjali Deshmukh,9509070399,Jaipur,PROD961,Printer,Office,8,12591,,,18,,0,,Cash,Failed,TXN255546,,Average
+224,ORD00224,6/4/2021,5/31/2021,4,Delivered,CUST193,Priya Verma,9983584723,Delhi,PROD934,Headphones,Office,17,6586,,,18,,150,,Cash,Paid,TXN970628,1,On time
+225,ORD00225,6/6/2021,5/27/2021,10,Cancelled,CUST516,Rohan Mehta,9685997009,Ahmedabad,PROD889,Printer,Accessories,1,11377,,,18,,0,,Cash,Paid,TXN629846,,Excellent service
+226,ORD00226,6/7/2021,6/1/2021,6,Processing,CUST606,Neha Gupta,9569939499,Hyderabad,PROD847,Speaker,Electronics,17,23150,,,18,,0,,UPI,Failed,TXN414523,,Delayed
+227,ORD00227,6/7/2021,6/5/2021,2,Shipped,CUST312,Rohan Mehta,9302336950,Hyderabad,PROD646,Headphones,Accessories,1,31494,,,18,,100,,Debit Card,Pending,TXN154934,,Delayed
+228,ORD00228,6/9/2021,6/1/2021,8,Shipped,CUST357,Rohan Mehta,9950394524,Chennai,PROD852,Mouse,Gadgets,13,6723,,,18,,0,,Credit Card,Failed,TXN587926,,Average
+229,ORD00229,6/13/2021,6/3/2021,10,Cancelled,CUST955,Priya Verma,9460325031,Chennai,PROD239,Laptop,Accessories,7,3685,,,18,,150,,Cash,Failed,TXN303934,,On time
+230,ORD00230,6/17/2021,6/14/2021,3,Shipped,CUST312,Amit Sharma,9700509016,Nagpur,PROD217,Headphones,Electronics,13,6228,,,18,,50,,Net Banking,Paid,TXN118490,,On time
+231,ORD00231,6/18/2021,6/12/2021,6,Shipped,CUST764,Priya Verma,9105261080,Delhi,PROD134,Mobile,Accessories,3,8003,,,18,,50,,Net Banking,Failed,TXN423276,,Excellent service
+232,ORD00232,6/18/2021,6/12/2021,6,Shipped,CUST555,Anjali Deshmukh,9779923726,Hyderabad,PROD174,Mouse,Electronics,12,34508,,,18,,50,,Debit Card,Paid,TXN752113,,Excellent service
+233,ORD00233,6/19/2021,6/13/2021,6,Cancelled,CUST668,Priya Verma,9239456419,Mumbai,PROD508,Keyboard,Gadgets,8,22744,,,18,,50,,Cash,Paid,TXN203661,,On time
+234,ORD00234,6/19/2021,6/13/2021,6,Processing,CUST416,Rahul Singh,9926161805,Chennai,PROD486,Speaker,Electronics,13,8674,,,18,,50,,Debit Card,Pending,TXN572224,,On time
+235,ORD00235,6/22/2021,6/19/2021,3,Shipped,CUST253,Amit Sharma,9454411930,Delhi,PROD255,Laptop,Office,13,16329,,,18,,50,,Debit Card,Pending,TXN673637,,On time
+236,ORD00236,7/2/2021,6/28/2021,4,Processing,CUST895,Amit Sharma,9324404250,Hyderabad,PROD427,Headphones,Accessories,7,8936,,,18,,50,,Debit Card,Paid,TXN351669,,Delayed
+237,ORD00237,7/5/2021,7/3/2021,2,Delivered,CUST393,Vikram Joshi,9106662872,Hyderabad,PROD973,Keyboard,Office,17,4992,,,18,,0,,Debit Card,Paid,TXN262506,3,Delayed
+238,ORD00238,7/7/2021,7/5/2021,2,Processing,CUST869,Vikram Joshi,9664097606,Hyderabad,PROD429,Tablet,Gadgets,1,42799,,,18,,0,,Net Banking,Paid,TXN747427,,Good product
+239,ORD00239,7/10/2021,7/2/2021,8,Cancelled,CUST541,Priya Verma,9923300869,Delhi,PROD389,Monitor,Gadgets,8,997,,,18,,100,,Net Banking,Paid,TXN581974,,On time
+240,ORD00240,7/14/2021,7/5/2021,9,Cancelled,CUST401,Anjali Deshmukh,9308969412,Chennai,PROD598,Mobile,Electronics,4,15833,,,18,,150,,Cash,Failed,TXN221201,,Excellent service
+241,ORD00241,7/17/2021,7/15/2021,2,Shipped,CUST312,Rahul Singh,9811582674,Chennai,PROD837,Mobile,Electronics,5,36568,,,18,,0,,UPI,Paid,TXN873778,,Average
+242,ORD00242,7/23/2021,7/20/2021,3,Shipped,CUST933,Amit Sharma,9386104472,Jaipur,PROD416,Laptop,Office,9,2838,,,18,,150,,Credit Card,Paid,TXN127279,,Delayed
+243,ORD00243,7/24/2021,7/22/2021,2,Shipped,CUST739,Amit Sharma,9427790650,Bangalore,PROD626,Tablet,Office,1,36088,,,18,,150,,Cash,Paid,TXN445581,,Excellent service
+244,ORD00244,7/25/2021,7/20/2021,5,Delivered,CUST518,Vikram Joshi,9540420345,Hyderabad,PROD706,Printer,Accessories,9,41625,,,18,,50,,Credit Card,Paid,TXN140789,3,
+245,ORD00245,7/26/2021,7/23/2021,3,Processing,CUST803,Anjali Deshmukh,9356778131,Jaipur,PROD541,Laptop,Accessories,5,39665,,,18,,50,,Credit Card,Failed,TXN485555,,On time
+246,ORD00246,7/28/2021,7/21/2021,7,Delivered,CUST769,Rohan Mehta,9987414330,Ahmedabad,PROD969,Tablet,Gadgets,16,10387,,,18,,100,,Credit Card,Paid,TXN191754,3,Excellent service
+247,ORD00247,7/30/2021,7/23/2021,7,Cancelled,CUST257,Sneha Patil,9360210545,Pune,PROD702,Monitor,Electronics,6,26906,,,18,,0,,Cash,Pending,TXN227564,,
+248,ORD00248,8/2/2021,7/24/2021,9,Delivered,CUST960,Sneha Patil,9211485052,Chennai,PROD657,Printer,Gadgets,13,48820,,,18,,150,,Debit Card,Paid,TXN542806,2,Excellent service
+249,ORD00249,8/5/2021,8/2/2021,3,Delivered,CUST997,Rahul Singh,9432095949,Ahmedabad,PROD315,Printer,Gadgets,3,11163,,,18,,50,,Net Banking,Paid,TXN535386,1,On time
+250,ORD00250,8/5/2021,8/1/2021,4,Cancelled,CUST729,Vikram Joshi,9254453576,Jaipur,PROD332,Monitor,Office,7,22544,,,18,,50,,Cash,Paid,TXN452183,,Average
+251,ORD00251,8/6/2021,8/1/2021,5,Shipped,CUST154,Pooja Nair,9831459558,Bangalore,PROD300,Laptop,Accessories,8,14993,,,18,,100,,Cash,Paid,TXN539717,,Average
+252,ORD00252,8/7/2021,8/5/2021,2,Processing,CUST417,Karan Malhotra,9185342519,Chennai,PROD753,Speaker,Accessories,14,41766,,,18,,100,,UPI,Pending,TXN154654,,Good product
+253,ORD00253,8/10/2021,8/5/2021,5,Processing,CUST139,Vikram Joshi,9173268236,Ahmedabad,PROD124,Mouse,Office,18,21135,,,18,,150,,Debit Card,Paid,TXN479274,,Excellent service
+254,ORD00254,8/11/2021,8/2/2021,9,Cancelled,CUST625,Pooja Nair,9380093198,Ahmedabad,PROD791,Monitor,Electronics,19,27789,,,18,,100,,Cash,Pending,TXN835812,,On time
+255,ORD00255,8/12/2021,8/7/2021,5,Delivered,CUST128,Pooja Nair,9589555827,Bangalore,PROD176,Printer,Office,19,37489,,,18,,100,,Cash,Paid,TXN677738,2,
+256,ORD00256,8/15/2021,8/13/2021,2,Delivered,CUST455,Anjali Deshmukh,9703604600,Jaipur,PROD787,Mouse,Accessories,5,35880,,,18,,0,,Cash,Paid,TXN347518,1,Good product
+257,ORD00257,8/23/2021,8/14/2021,9,Processing,CUST487,Neha Gupta,9426079835,Delhi,PROD973,Tablet,Office,18,40171,,,18,,0,,Net Banking,Failed,TXN413881,,Good product
+258,ORD00258,8/24/2021,8/22/2021,2,Cancelled,CUST237,Rohan Mehta,9221940597,Ahmedabad,PROD497,Tablet,Electronics,8,26971,,,18,,150,,UPI,Pending,TXN408418,,Delayed
+259,ORD00259,8/25/2021,8/18/2021,7,Cancelled,CUST773,Pooja Nair,9110191194,Jaipur,PROD767,Printer,Electronics,9,2349,,,18,,0,,UPI,Pending,TXN882155,,
+260,ORD00260,8/26/2021,8/18/2021,8,Delivered,CUST985,Sneha Patil,9154555006,Kolkata,PROD874,Laptop,Electronics,8,35246,,,18,,0,,Debit Card,Paid,TXN116846,4,On time
+261,ORD00261,8/31/2021,8/29/2021,2,Processing,CUST588,Rahul Singh,9626703581,Jaipur,PROD741,Mouse,Office,17,11137,,,18,,100,,UPI,Paid,TXN769129,,Delayed
+262,ORD00262,9/9/2021,9/3/2021,6,Processing,CUST843,Vikram Joshi,9662306242,Delhi,PROD721,Speaker,Accessories,12,3054,,,18,,0,,Credit Card,Pending,TXN533217,,Good product
+263,ORD00263,9/11/2021,9/9/2021,2,Cancelled,CUST168,Amit Sharma,9139297119,Delhi,PROD100,Keyboard,Accessories,10,25113,,,18,,150,,Credit Card,Failed,TXN235423,,Delayed
+264,ORD00264,9/11/2021,9/4/2021,7,Processing,CUST739,Amit Sharma,9118980582,Delhi,PROD759,Monitor,Electronics,9,42258,,,18,,0,,UPI,Pending,TXN467242,,Good product
+265,ORD00265,9/14/2021,9/4/2021,10,Cancelled,CUST957,Anjali Deshmukh,9980637158,Chennai,PROD707,Laptop,Gadgets,13,11160,,,18,,100,,Debit Card,Pending,TXN224273,,Delayed
+266,ORD00266,9/20/2021,9/11/2021,9,Processing,CUST499,Rohan Mehta,9676118804,Bangalore,PROD512,Keyboard,Electronics,14,6643,,,18,,150,,UPI,Pending,TXN341229,,Good product
+267,ORD00267,9/22/2021,9/17/2021,5,Cancelled,CUST556,Neha Gupta,9210467327,Jaipur,PROD810,Tablet,Office,18,23010,,,18,,0,,UPI,Pending,TXN380039,,Average
+268,ORD00268,9/22/2021,9/12/2021,10,Processing,CUST394,Karan Malhotra,9356104755,Chennai,PROD897,Speaker,Electronics,1,49365,,,18,,50,,Debit Card,Pending,TXN550900,,Good product
+269,ORD00269,9/24/2021,9/21/2021,3,Shipped,CUST434,Rahul Singh,9391079670,Delhi,PROD886,Mouse,Office,13,42101,,,18,,50,,Net Banking,Paid,TXN788748,,On time
+270,ORD00270,9/26/2021,9/17/2021,9,Delivered,CUST420,Pooja Nair,9943164685,Bangalore,PROD932,Mouse,Office,16,9812,,,18,,150,,UPI,Paid,TXN460914,3,Good product
+271,ORD00271,9/28/2021,9/25/2021,3,Cancelled,CUST388,Amit Sharma,9404493108,Bangalore,PROD527,Laptop,Accessories,17,16320,,,18,,100,,Debit Card,Failed,TXN483564,,Good product
+272,ORD00272,9/30/2021,9/23/2021,7,Cancelled,CUST402,Rahul Singh,9776823784,Kolkata,PROD645,Laptop,Electronics,11,42310,,,18,,150,,UPI,Pending,TXN538644,,On time
+273,ORD00273,10/1/2021,9/22/2021,9,Shipped,CUST152,Priya Verma,9752808760,Mumbai,PROD133,Printer,Gadgets,10,48508,,,18,,50,,Debit Card,Pending,TXN615215,,Average
+274,ORD00274,10/4/2021,10/2/2021,2,Shipped,CUST140,Vikram Joshi,9781750728,Pune,PROD331,Printer,Gadgets,3,40347,,,18,,0,,UPI,Pending,TXN823662,,Delayed
+275,ORD00275,10/6/2021,9/30/2021,6,Shipped,CUST339,Vikram Joshi,9776230057,Nagpur,PROD879,Camera,Gadgets,9,38205,,,18,,100,,Debit Card,Failed,TXN143777,,Good product
+276,ORD00276,10/6/2021,9/27/2021,9,Cancelled,CUST591,Priya Verma,9106751079,Bangalore,PROD952,Speaker,Accessories,15,14075,,,18,,100,,Cash,Pending,TXN549345,,
+277,ORD00277,10/7/2021,10/4/2021,3,Delivered,CUST831,Rohan Mehta,9943400220,Jaipur,PROD196,Laptop,Electronics,12,33277,,,18,,50,,UPI,Paid,TXN399156,3,Excellent service
+278,ORD00278,10/10/2021,10/3/2021,7,Delivered,CUST901,Pooja Nair,9832449184,Chennai,PROD330,Mobile,Gadgets,18,34940,,,18,,50,,Cash,Paid,TXN912370,2,Good product
+279,ORD00279,10/17/2021,10/15/2021,2,Shipped,CUST520,Vikram Joshi,9310141127,Pune,PROD748,Tablet,Electronics,11,37674,,,18,,50,,Debit Card,Pending,TXN768479,,Excellent service
+280,ORD00280,10/18/2021,10/11/2021,7,Delivered,CUST533,Anjali Deshmukh,9629992362,Nagpur,PROD545,Keyboard,Electronics,15,41579,,,18,,150,,Credit Card,Paid,TXN876020,2,On time
+281,ORD00281,10/21/2021,10/14/2021,7,Cancelled,CUST149,Sneha Patil,9209974643,Jaipur,PROD275,Printer,Office,12,10227,,,18,,150,,Cash,Failed,TXN234247,,Delayed
+282,ORD00282,10/28/2021,10/20/2021,8,Shipped,CUST763,Priya Verma,9525512912,Mumbai,PROD871,Laptop,Electronics,16,9745,,,18,,0,,Net Banking,Paid,TXN532296,,Delayed
+283,ORD00283,10/28/2021,10/20/2021,8,Cancelled,CUST494,Sneha Patil,9896423893,Jaipur,PROD472,Laptop,Gadgets,4,33315,,,18,,150,,Credit Card,Pending,TXN591340,,Good product
+284,ORD00284,10/29/2021,10/19/2021,10,Cancelled,CUST177,Anjali Deshmukh,9806706030,Pune,PROD161,Speaker,Accessories,4,45150,,,18,,150,,Net Banking,Failed,TXN531320,,Average
+285,ORD00285,10/31/2021,10/23/2021,8,Cancelled,CUST289,Vikram Joshi,9433659263,Ahmedabad,PROD255,Mouse,Office,7,24775,,,18,,50,,Debit Card,Pending,TXN426956,,On time
+286,ORD00286,11/3/2021,10/27/2021,7,Shipped,CUST473,Vikram Joshi,9729755679,Nagpur,PROD417,Printer,Accessories,7,7960,,,18,,150,,Debit Card,Failed,TXN275962,,Average
+287,ORD00287,11/4/2021,10/29/2021,6,Delivered,CUST581,Rahul Singh,9305658338,Delhi,PROD236,Laptop,Gadgets,2,12094,,,18,,50,,Debit Card,Paid,TXN988888,1,Good product
+288,ORD00288,11/5/2021,10/27/2021,9,Processing,CUST708,Priya Verma,9787557690,Jaipur,PROD588,Mobile,Electronics,5,14786,,,18,,150,,UPI,Paid,TXN615555,,Good product
+289,ORD00289,11/7/2021,11/5/2021,2,Processing,CUST302,Rahul Singh,9214710160,Nagpur,PROD482,Headphones,Electronics,4,21091,,,18,,100,,Credit Card,Failed,TXN275935,,Average
+290,ORD00290,11/11/2021,11/3/2021,8,Shipped,CUST943,Rahul Singh,9429410054,Nagpur,PROD133,Headphones,Accessories,13,41228,,,18,,100,,Net Banking,Paid,TXN655688,,
+291,ORD00291,11/16/2021,11/12/2021,4,Shipped,CUST861,Neha Gupta,9546713364,Hyderabad,PROD884,Mouse,Office,4,3385,,,18,,100,,Net Banking,Paid,TXN203648,,Delayed
+292,ORD00292,11/19/2021,11/11/2021,8,Cancelled,CUST143,Karan Malhotra,9224395313,Chennai,PROD820,Printer,Gadgets,10,31907,,,18,,0,,Debit Card,Paid,TXN990895,,Delayed
+293,ORD00293,11/20/2021,11/18/2021,2,Delivered,CUST750,Rohan Mehta,9605861974,Bangalore,PROD922,Keyboard,Electronics,6,15995,,,18,,0,,Net Banking,Paid,TXN259786,5,On time
+294,ORD00294,11/20/2021,11/13/2021,7,Shipped,CUST301,Vikram Joshi,9150238852,Jaipur,PROD200,Mobile,Office,20,49498,,,18,,50,,Debit Card,Paid,TXN948620,,
+295,ORD00295,11/26/2021,11/21/2021,5,Shipped,CUST402,Rahul Singh,9835891999,Mumbai,PROD590,Keyboard,Electronics,19,39948,,,18,,50,,Debit Card,Pending,TXN987251,,On time
+296,ORD00296,11/30/2021,11/20/2021,10,Shipped,CUST652,Vikram Joshi,9200101612,Ahmedabad,PROD799,Speaker,Office,18,20246,,,18,,50,,Debit Card,Paid,TXN212996,,On time
+297,ORD00297,11/30/2021,11/27/2021,3,Shipped,CUST176,Pooja Nair,9494623925,Kolkata,PROD962,Mobile,Accessories,5,12403,,,18,,0,,Net Banking,Pending,TXN660463,,Excellent service
+298,ORD00298,12/6/2021,12/2/2021,4,Processing,CUST655,Priya Verma,9285988312,Jaipur,PROD959,Headphones,Accessories,18,39276,,,18,,100,,Debit Card,Failed,TXN875679,,
+299,ORD00299,12/7/2021,12/3/2021,4,Processing,CUST123,Neha Gupta,9229216428,Bangalore,PROD931,Mouse,Gadgets,4,24263,,,18,,100,,UPI,Pending,TXN603385,,Delayed
+300,ORD00300,12/9/2021,12/5/2021,4,Cancelled,CUST988,Sneha Patil,9344196573,Ahmedabad,PROD609,Tablet,Gadgets,3,16396,,,18,,100,,Debit Card,Failed,TXN764215,,Good product
+301,ORD00301,12/12/2021,12/6/2021,6,Shipped,CUST406,Karan Malhotra,9526245560,Jaipur,PROD120,Headphones,Office,10,45523,,,18,,0,,Debit Card,Failed,TXN423213,,On time
+302,ORD00302,12/14/2021,12/12/2021,2,Processing,CUST985,Priya Verma,9981390854,Jaipur,PROD198,Laptop,Gadgets,14,46841,,,18,,50,,Cash,Paid,TXN245232,,Excellent service
+303,ORD00303,12/15/2021,12/13/2021,2,Cancelled,CUST751,Neha Gupta,9177622310,Ahmedabad,PROD550,Mobile,Accessories,5,16937,,,18,,150,,Net Banking,Pending,TXN566645,,Average
+304,ORD00304,12/18/2021,12/12/2021,6,Processing,CUST787,Amit Sharma,9724685903,Ahmedabad,PROD651,Tablet,Gadgets,9,25450,,,18,,50,,Credit Card,Failed,TXN904016,,On time
+305,ORD00305,12/21/2021,12/19/2021,2,Cancelled,CUST839,Rahul Singh,9547905621,Ahmedabad,PROD226,Monitor,Gadgets,17,37245,,,18,,100,,Credit Card,Paid,TXN357974,,
+306,ORD00306,12/21/2021,12/15/2021,6,Delivered,CUST926,Pooja Nair,9347303467,Bangalore,PROD421,Headphones,Office,9,22177,,,18,,100,,Cash,Paid,TXN773969,4,
+307,ORD00307,12/25/2021,12/22/2021,3,Shipped,CUST237,Pooja Nair,9254692262,Nagpur,PROD429,Keyboard,Office,1,12154,,,18,,0,,Credit Card,Paid,TXN281155,,Good product
+308,ORD00308,12/26/2021,12/22/2021,4,Cancelled,CUST591,Rohan Mehta,9195683678,Pune,PROD515,Printer,Electronics,17,39691,,,18,,0,,Cash,Failed,TXN274418,,On time
+309,ORD00309,12/26/2021,12/18/2021,8,Cancelled,CUST434,Vikram Joshi,9174616687,Ahmedabad,PROD997,Camera,Electronics,1,40690,,,18,,150,,Cash,Paid,TXN145884,,Average
+310,ORD00310,12/28/2021,12/25/2021,3,Processing,CUST958,Sneha Patil,9691601996,Jaipur,PROD680,Headphones,Gadgets,19,20670,,,18,,50,,Debit Card,Pending,TXN687744,,Excellent service
+311,ORD00311,1/2/2022,12/31/2021,2,Delivered,CUST825,Anjali Deshmukh,9804658906,Nagpur,PROD111,Headphones,Office,3,42103,,,18,,0,,Debit Card,Paid,TXN710398,3,Average
+312,ORD00312,1/5/2022,12/26/2021,10,Processing,CUST698,Rahul Singh,9954088855,Hyderabad,PROD308,Mobile,Accessories,2,39989,,,18,,0,,Credit Card,Pending,TXN537534,,
+313,ORD00313,1/5/2022,1/3/2022,2,Shipped,CUST578,Rahul Singh,9222968348,Mumbai,PROD431,Speaker,Accessories,1,3584,,,18,,0,,Credit Card,Pending,TXN774198,,Delayed
+314,ORD00314,1/7/2022,12/28/2021,10,Cancelled,CUST354,Priya Verma,9771802138,Mumbai,PROD954,Tablet,Office,9,41076,,,18,,150,,Debit Card,Paid,TXN371941,,
+315,ORD00315,1/10/2022,1/2/2022,8,Cancelled,CUST429,Rohan Mehta,9543747810,Delhi,PROD224,Mobile,Electronics,8,47821,,,18,,50,,Credit Card,Pending,TXN634223,,Good product
+316,ORD00316,1/12/2022,1/2/2022,10,Processing,CUST505,Amit Sharma,9991094865,Chennai,PROD513,Printer,Office,11,9393,,,18,,50,,Net Banking,Pending,TXN930174,,Delayed
+317,ORD00317,1/14/2022,1/8/2022,6,Cancelled,CUST622,Pooja Nair,9317047684,Pune,PROD782,Monitor,Accessories,1,33535,,,18,,100,,Debit Card,Pending,TXN711019,,
+318,ORD00318,1/15/2022,1/7/2022,8,Shipped,CUST884,Pooja Nair,9289877859,Nagpur,PROD557,Speaker,Gadgets,6,18662,,,18,,0,,Debit Card,Paid,TXN843563,,Excellent service
+319,ORD00319,1/17/2022,1/9/2022,8,Delivered,CUST704,Rohan Mehta,9335020760,Hyderabad,PROD969,Monitor,Accessories,12,27269,,,18,,150,,Debit Card,Paid,TXN279639,2,Average
+320,ORD00320,1/18/2022,1/15/2022,3,Cancelled,CUST176,Priya Verma,9222412418,Delhi,PROD343,Printer,Accessories,2,15052,,,18,,100,,UPI,Failed,TXN746376,,Delayed
+321,ORD00321,1/21/2022,1/14/2022,7,Delivered,CUST160,Pooja Nair,9339143096,Bangalore,PROD815,Keyboard,Electronics,9,13628,,,18,,150,,Debit Card,Paid,TXN753120,5,
+322,ORD00322,1/24/2022,1/17/2022,7,Shipped,CUST376,Pooja Nair,9716512801,Hyderabad,PROD528,Laptop,Gadgets,3,9842,,,18,,0,,Cash,Failed,TXN543733,,
+323,ORD00323,1/27/2022,1/24/2022,3,Cancelled,CUST235,Priya Verma,9470206300,Pune,PROD712,Monitor,Gadgets,2,23613,,,18,,150,,Net Banking,Failed,TXN426106,,Delayed
+324,ORD00324,1/28/2022,1/20/2022,8,Cancelled,CUST943,Priya Verma,9308690566,Nagpur,PROD528,Printer,Electronics,12,1229,,,18,,50,,Credit Card,Failed,TXN961226,,Average
+325,ORD00325,2/3/2022,1/26/2022,8,Processing,CUST628,Anjali Deshmukh,9365495257,Hyderabad,PROD169,Keyboard,Gadgets,7,37895,,,18,,100,,Cash,Failed,TXN625275,,On time
+326,ORD00326,2/3/2022,2/1/2022,2,Processing,CUST391,Anjali Deshmukh,9512039081,Ahmedabad,PROD162,Headphones,Office,10,39440,,,18,,100,,Debit Card,Pending,TXN289582,,Average
+327,ORD00327,2/7/2022,1/28/2022,10,Processing,CUST204,Amit Sharma,9681364920,Kolkata,PROD413,Monitor,Accessories,8,45030,,,18,,0,,Cash,Failed,TXN414456,,Excellent service
+328,ORD00328,2/9/2022,2/5/2022,4,Cancelled,CUST594,Rahul Singh,9506426921,Jaipur,PROD298,Speaker,Accessories,15,4669,,,18,,100,,Credit Card,Paid,TXN523767,,Delayed
+329,ORD00329,2/9/2022,1/30/2022,10,Processing,CUST512,Vikram Joshi,9438747511,Pune,PROD336,Keyboard,Gadgets,8,40126,,,18,,100,,Credit Card,Paid,TXN495198,,
+330,ORD00330,2/10/2022,1/31/2022,10,Delivered,CUST986,Priya Verma,9374819143,Pune,PROD448,Monitor,Office,9,17076,,,18,,50,,Debit Card,Paid,TXN147855,1,Excellent service
+331,ORD00331,2/10/2022,2/7/2022,3,Processing,CUST554,Anjali Deshmukh,9346114642,Jaipur,PROD489,Speaker,Office,15,48823,,,18,,0,,UPI,Failed,TXN793888,,Good product
+332,ORD00332,2/18/2022,2/14/2022,4,Shipped,CUST934,Anjali Deshmukh,9861532666,Hyderabad,PROD984,Speaker,Gadgets,10,28372,,,18,,0,,Net Banking,Paid,TXN672375,,
+333,ORD00333,2/19/2022,2/16/2022,3,Cancelled,CUST882,Rohan Mehta,9377739246,Ahmedabad,PROD589,Camera,Accessories,8,4709,,,18,,150,,Credit Card,Pending,TXN282506,,Good product
+334,ORD00334,2/21/2022,2/17/2022,4,Processing,CUST300,Neha Gupta,9322042122,Chennai,PROD453,Keyboard,Gadgets,14,25182,,,18,,0,,UPI,Paid,TXN379315,,Average
+335,ORD00335,2/26/2022,2/17/2022,9,Processing,CUST706,Rohan Mehta,9148267708,Pune,PROD169,Laptop,Accessories,7,13240,,,18,,0,,Debit Card,Paid,TXN430815,,Average
+336,ORD00336,2/27/2022,2/22/2022,5,Processing,CUST413,Sneha Patil,9638064869,Hyderabad,PROD550,Keyboard,Office,13,3757,,,18,,150,,Cash,Pending,TXN364280,,Average
+337,ORD00337,2/27/2022,2/19/2022,8,Shipped,CUST433,Sneha Patil,9240594533,Chennai,PROD894,Speaker,Accessories,11,13202,,,18,,50,,Credit Card,Pending,TXN598022,,Delayed
+338,ORD00338,3/6/2022,3/4/2022,2,Processing,CUST980,Anjali Deshmukh,9162685311,Bangalore,PROD738,Mouse,Office,11,40132,,,18,,0,,Cash,Failed,TXN852382,,On time
+339,ORD00339,3/8/2022,3/3/2022,5,Processing,CUST413,Rohan Mehta,9345041125,Nagpur,PROD358,Keyboard,Gadgets,12,30621,,,18,,50,,UPI,Failed,TXN339923,,Excellent service
+340,ORD00340,3/12/2022,3/9/2022,3,Cancelled,CUST124,Pooja Nair,9926342170,Hyderabad,PROD401,Mouse,Office,9,7233,,,18,,50,,Cash,Paid,TXN605512,,
+341,ORD00341,3/12/2022,3/10/2022,2,Shipped,CUST688,Rohan Mehta,9535531326,Ahmedabad,PROD581,Speaker,Accessories,12,14404,,,18,,150,,Net Banking,Pending,TXN508876,,Excellent service
+342,ORD00342,3/15/2022,3/7/2022,8,Shipped,CUST187,Anjali Deshmukh,9851173358,Nagpur,PROD948,Keyboard,Accessories,2,1756,,,18,,150,,UPI,Pending,TXN400336,,Delayed
+343,ORD00343,3/16/2022,3/14/2022,2,Delivered,CUST710,Rohan Mehta,9726406549,Hyderabad,PROD981,Mobile,Gadgets,1,38098,,,18,,150,,UPI,Paid,TXN832690,4,Excellent service
+344,ORD00344,3/21/2022,3/12/2022,9,Delivered,CUST614,Neha Gupta,9549273225,Chennai,PROD864,Mouse,Gadgets,7,27018,,,18,,50,,Debit Card,Paid,TXN469075,3,Good product
+345,ORD00345,3/24/2022,3/21/2022,3,Cancelled,CUST584,Priya Verma,9962118757,Hyderabad,PROD741,Monitor,Electronics,17,19900,,,18,,50,,Cash,Paid,TXN694386,,Average
+346,ORD00346,3/24/2022,3/19/2022,5,Cancelled,CUST136,Karan Malhotra,9607001250,Bangalore,PROD284,Laptop,Office,3,32724,,,18,,50,,Credit Card,Failed,TXN595716,,Good product
+347,ORD00347,3/25/2022,3/18/2022,7,Shipped,CUST289,Neha Gupta,9589282537,Pune,PROD900,Mouse,Office,1,18318,,,18,,0,,Cash,Paid,TXN322818,,Average
+348,ORD00348,3/27/2022,3/25/2022,2,Shipped,CUST946,Amit Sharma,9113195888,Hyderabad,PROD735,Speaker,Gadgets,5,26742,,,18,,0,,Credit Card,Pending,TXN354935,,Delayed
+349,ORD00349,3/28/2022,3/18/2022,10,Delivered,CUST222,Pooja Nair,9292137037,Nagpur,PROD310,Headphones,Office,10,18500,,,18,,100,,Cash,Paid,TXN381915,3,Average
+350,ORD00350,3/29/2022,3/22/2022,7,Shipped,CUST450,Vikram Joshi,9482321714,Mumbai,PROD740,Tablet,Electronics,14,19465,,,18,,50,,Credit Card,Pending,TXN366943,,On time
+351,ORD00351,3/31/2022,3/26/2022,5,Shipped,CUST352,Anjali Deshmukh,9689096311,Delhi,PROD845,Keyboard,Gadgets,15,42831,,,18,,0,,Cash,Paid,TXN825956,,Delayed
+352,ORD00352,4/1/2022,3/22/2022,10,Delivered,CUST581,Rohan Mehta,9875044639,Mumbai,PROD973,Camera,Accessories,17,27758,,,18,,0,,Credit Card,Paid,TXN346675,2,Average
+353,ORD00353,4/2/2022,3/27/2022,6,Shipped,CUST554,Priya Verma,9390958658,Nagpur,PROD488,Keyboard,Office,8,17313,,,18,,150,,Credit Card,Failed,TXN268030,,Excellent service
+354,ORD00354,4/2/2022,3/28/2022,5,Cancelled,CUST546,Anjali Deshmukh,9576265293,Kolkata,PROD488,Headphones,Accessories,9,36761,,,18,,100,,Net Banking,Paid,TXN393025,,
+355,ORD00355,4/2/2022,3/29/2022,4,Shipped,CUST847,Neha Gupta,9448189436,Kolkata,PROD374,Laptop,Electronics,18,12304,,,18,,100,,Credit Card,Paid,TXN555366,,Excellent service
+356,ORD00356,4/2/2022,3/26/2022,7,Delivered,CUST480,Anjali Deshmukh,9753595270,Ahmedabad,PROD109,Printer,Electronics,17,826,,,18,,100,,Cash,Paid,TXN112370,3,Average
+357,ORD00357,4/10/2022,4/5/2022,5,Processing,CUST361,Neha Gupta,9431935599,Nagpur,PROD881,Mobile,Gadgets,4,13375,,,18,,150,,Cash,Failed,TXN666587,,Good product
+358,ORD00358,4/11/2022,4/3/2022,8,Processing,CUST500,Rohan Mehta,9781839818,Ahmedabad,PROD752,Headphones,Electronics,2,35179,,,18,,100,,Credit Card,Pending,TXN918245,,On time
+359,ORD00359,4/12/2022,4/3/2022,9,Cancelled,CUST743,Karan Malhotra,9197935554,Bangalore,PROD759,Laptop,Gadgets,11,41639,,,18,,150,,Net Banking,Pending,TXN861099,,On time
+360,ORD00360,4/13/2022,4/6/2022,7,Shipped,CUST194,Vikram Joshi,9455092195,Kolkata,PROD908,Tablet,Gadgets,13,47278,,,18,,0,,Cash,Failed,TXN363601,,Excellent service
+361,ORD00361,4/15/2022,4/13/2022,2,Shipped,CUST564,Neha Gupta,9628073595,Kolkata,PROD703,Laptop,Gadgets,14,21404,,,18,,100,,Credit Card,Pending,TXN777665,,Good product
+362,ORD00362,4/23/2022,4/16/2022,7,Delivered,CUST392,Neha Gupta,9770488933,Bangalore,PROD238,Laptop,Electronics,9,16078,,,18,,50,,UPI,Paid,TXN963254,3,On time
+363,ORD00363,4/28/2022,4/26/2022,2,Delivered,CUST729,Anjali Deshmukh,9115119022,Jaipur,PROD375,Camera,Accessories,7,39637,,,18,,0,,Credit Card,Paid,TXN690372,4,Excellent service
+364,ORD00364,4/30/2022,4/20/2022,10,Shipped,CUST720,Amit Sharma,9307833791,Mumbai,PROD339,Tablet,Office,6,39075,,,18,,100,,UPI,Pending,TXN732575,,Average
+365,ORD00365,5/4/2022,5/1/2022,3,Cancelled,CUST209,Amit Sharma,9347506832,Chennai,PROD804,Keyboard,Accessories,16,39842,,,18,,150,,Cash,Failed,TXN875240,,On time
+366,ORD00366,5/5/2022,5/2/2022,3,Processing,CUST853,Vikram Joshi,9163535782,Chennai,PROD982,Mobile,Accessories,8,43647,,,18,,0,,Credit Card,Paid,TXN869287,,On time
+367,ORD00367,5/10/2022,5/5/2022,5,Shipped,CUST665,Pooja Nair,9342118161,Bangalore,PROD782,Printer,Electronics,14,25913,,,18,,0,,Debit Card,Failed,TXN972584,,On time
+368,ORD00368,5/10/2022,5/3/2022,7,Shipped,CUST210,Anjali Deshmukh,9549361774,Ahmedabad,PROD685,Keyboard,Electronics,4,25607,,,18,,100,,UPI,Failed,TXN686320,,Good product
+369,ORD00369,5/10/2022,5/4/2022,6,Cancelled,CUST939,Amit Sharma,9927827680,Hyderabad,PROD324,Tablet,Office,10,31825,,,18,,50,,UPI,Pending,TXN827580,,
+370,ORD00370,5/11/2022,5/8/2022,3,Shipped,CUST211,Karan Malhotra,9406015390,Hyderabad,PROD776,Mobile,Accessories,18,34049,,,18,,100,,Credit Card,Pending,TXN268367,,
+371,ORD00371,5/17/2022,5/10/2022,7,Cancelled,CUST772,Amit Sharma,9831911184,Jaipur,PROD394,Printer,Electronics,16,11343,,,18,,100,,UPI,Paid,TXN799082,,
+372,ORD00372,5/23/2022,5/21/2022,2,Shipped,CUST506,Priya Verma,9995992849,Mumbai,PROD440,Mobile,Gadgets,13,45823,,,18,,50,,Cash,Pending,TXN956733,,
+373,ORD00373,5/31/2022,5/25/2022,6,Delivered,CUST377,Pooja Nair,9843640558,Hyderabad,PROD301,Laptop,Gadgets,10,18850,,,18,,50,,UPI,Paid,TXN787141,3,On time
+374,ORD00374,6/3/2022,5/30/2022,4,Shipped,CUST723,Karan Malhotra,9530302879,Hyderabad,PROD723,Keyboard,Accessories,7,46487,,,18,,100,,Net Banking,Paid,TXN925923,,Excellent service
+375,ORD00375,6/5/2022,5/28/2022,8,Cancelled,CUST678,Rahul Singh,9537001328,Nagpur,PROD344,Printer,Gadgets,15,34112,,,18,,100,,UPI,Pending,TXN131922,,Good product
+376,ORD00376,6/6/2022,6/4/2022,2,Cancelled,CUST738,Sneha Patil,9230969801,Hyderabad,PROD261,Keyboard,Accessories,11,44840,,,18,,0,,Debit Card,Paid,TXN449185,,Excellent service
+377,ORD00377,6/7/2022,6/3/2022,4,Shipped,CUST871,Rohan Mehta,9919625577,Chennai,PROD505,Speaker,Office,6,43661,,,18,,0,,Cash,Paid,TXN415602,,
+378,ORD00378,6/8/2022,6/6/2022,2,Shipped,CUST502,Neha Gupta,9888889301,Pune,PROD913,Printer,Gadgets,20,1923,,,18,,50,,Debit Card,Paid,TXN475728,,Average
+379,ORD00379,6/12/2022,6/10/2022,2,Processing,CUST278,Karan Malhotra,9458568757,Ahmedabad,PROD977,Laptop,Office,9,41191,,,18,,50,,Cash,Failed,TXN139032,,Average
+380,ORD00380,6/12/2022,6/3/2022,9,Shipped,CUST255,Rahul Singh,9768114476,Pune,PROD879,Headphones,Accessories,5,7335,,,18,,100,,Credit Card,Paid,TXN711876,,Average
+381,ORD00381,6/14/2022,6/12/2022,2,Processing,CUST433,Pooja Nair,9662371806,Bangalore,PROD251,Headphones,Accessories,15,49756,,,18,,0,,UPI,Paid,TXN302137,,Excellent service
+382,ORD00382,6/24/2022,6/15/2022,9,Processing,CUST946,Pooja Nair,9590138469,Chennai,PROD162,Monitor,Office,3,19326,,,18,,50,,Debit Card,Failed,TXN753308,,
+383,ORD00383,6/27/2022,6/21/2022,6,Cancelled,CUST405,Sneha Patil,9453024188,Kolkata,PROD921,Tablet,Gadgets,5,22411,,,18,,150,,Credit Card,Pending,TXN259757,,On time
+384,ORD00384,6/29/2022,6/21/2022,8,Delivered,CUST882,Priya Verma,9964220777,Kolkata,PROD141,Mobile,Office,18,12334,,,18,,0,,Debit Card,Paid,TXN382214,4,On time
+385,ORD00385,7/3/2022,6/23/2022,10,Delivered,CUST615,Pooja Nair,9566309772,Ahmedabad,PROD780,Mouse,Electronics,19,20142,,,18,,50,,Net Banking,Paid,TXN520733,5,Delayed
+386,ORD00386,7/6/2022,6/26/2022,10,Processing,CUST156,Priya Verma,9528397826,Bangalore,PROD205,Mouse,Electronics,4,876,,,18,,50,,Credit Card,Paid,TXN918166,,Excellent service
+387,ORD00387,7/6/2022,7/2/2022,4,Processing,CUST316,Rohan Mehta,9934140383,Chennai,PROD782,Mouse,Accessories,19,48453,,,18,,150,,Net Banking,Failed,TXN127351,,Average
+388,ORD00388,7/12/2022,7/10/2022,2,Delivered,CUST684,Rahul Singh,9361772486,Mumbai,PROD637,Keyboard,Accessories,2,46032,,,18,,100,,Net Banking,Paid,TXN454060,5,Delayed
+389,ORD00389,7/16/2022,7/13/2022,3,Delivered,CUST281,Rahul Singh,9379613615,Pune,PROD558,Keyboard,Office,5,23462,,,18,,100,,Cash,Paid,TXN687411,2,Excellent service
+390,ORD00390,7/16/2022,7/10/2022,6,Cancelled,CUST878,Amit Sharma,9819291448,Delhi,PROD887,Printer,Gadgets,19,9871,,,18,,100,,Credit Card,Paid,TXN845325,,Good product
+391,ORD00391,7/27/2022,7/21/2022,6,Delivered,CUST129,Neha Gupta,9657767556,Nagpur,PROD500,Printer,Office,4,25598,,,18,,100,,UPI,Paid,TXN719858,3,
+392,ORD00392,7/27/2022,7/18/2022,9,Cancelled,CUST693,Amit Sharma,9847859991,Pune,PROD707,Monitor,Office,10,8978,,,18,,50,,Cash,Pending,TXN185568,,
+393,ORD00393,7/29/2022,7/19/2022,10,Processing,CUST544,Rahul Singh,9437843281,Pune,PROD428,Keyboard,Gadgets,14,16368,,,18,,50,,UPI,Pending,TXN232751,,Average
+394,ORD00394,7/30/2022,7/23/2022,7,Delivered,CUST694,Rahul Singh,9814520890,Hyderabad,PROD651,Speaker,Accessories,15,25826,,,18,,50,,Cash,Paid,TXN479757,3,Excellent service
+395,ORD00395,7/31/2022,7/24/2022,7,Cancelled,CUST935,Neha Gupta,9804892584,Delhi,PROD590,Tablet,Electronics,9,12223,,,18,,0,,Credit Card,Pending,TXN596360,,Good product
+396,ORD00396,8/3/2022,7/31/2022,3,Shipped,CUST876,Anjali Deshmukh,9947168704,Pune,PROD725,Printer,Office,7,30324,,,18,,50,,UPI,Pending,TXN549717,,Excellent service
+397,ORD00397,8/4/2022,7/29/2022,6,Delivered,CUST851,Amit Sharma,9505432044,Ahmedabad,PROD870,Camera,Office,5,45901,,,18,,50,,Cash,Paid,TXN567340,5,On time
+398,ORD00398,8/6/2022,7/30/2022,7,Cancelled,CUST559,Rahul Singh,9380210691,Ahmedabad,PROD950,Laptop,Accessories,6,46079,,,18,,50,,Cash,Failed,TXN654169,,
+399,ORD00399,8/8/2022,7/29/2022,10,Shipped,CUST314,Neha Gupta,9678280451,Chennai,PROD224,Printer,Accessories,5,5119,,,18,,150,,Cash,Pending,TXN114339,,Good product
+400,ORD00400,8/10/2022,7/31/2022,10,Shipped,CUST573,Karan Malhotra,9669859414,Kolkata,PROD925,Headphones,Electronics,18,36151,,,18,,0,,Cash,Pending,TXN944673,,Delayed
+401,ORD00401,8/12/2022,8/7/2022,5,Cancelled,CUST600,Priya Verma,9337869988,Pune,PROD397,Headphones,Electronics,12,29594,,,18,,50,,Credit Card,Failed,TXN242010,,Average
+402,ORD00402,8/12/2022,8/10/2022,2,Shipped,CUST619,Vikram Joshi,9861892623,Kolkata,PROD220,Keyboard,Electronics,4,32428,,,18,,50,,Debit Card,Pending,TXN748206,,Average
+403,ORD00403,8/14/2022,8/7/2022,7,Delivered,CUST116,Pooja Nair,9950944704,Hyderabad,PROD641,Laptop,Office,4,22749,,,18,,150,,UPI,Paid,TXN416642,3,Good product
+404,ORD00404,8/14/2022,8/8/2022,6,Cancelled,CUST132,Karan Malhotra,9498617296,Bangalore,PROD739,Printer,Accessories,15,883,,,18,,0,,UPI,Pending,TXN319486,,Excellent service
+405,ORD00405,8/17/2022,8/14/2022,3,Delivered,CUST515,Sneha Patil,9379487902,Chennai,PROD601,Monitor,Electronics,10,36028,,,18,,50,,Net Banking,Paid,TXN515916,3,On time
+406,ORD00406,8/18/2022,8/16/2022,2,Delivered,CUST846,Sneha Patil,9306714482,Jaipur,PROD881,Mobile,Gadgets,6,37787,,,18,,50,,UPI,Paid,TXN436168,2,Delayed
+407,ORD00407,8/22/2022,8/19/2022,3,Delivered,CUST908,Rahul Singh,9148870576,Chennai,PROD702,Headphones,Office,4,48408,,,18,,150,,Net Banking,Paid,TXN961538,4,
+408,ORD00408,8/24/2022,8/15/2022,9,Cancelled,CUST378,Priya Verma,9236064454,Pune,PROD164,Speaker,Office,16,38822,,,18,,50,,UPI,Failed,TXN839132,,
+409,ORD00409,8/24/2022,8/14/2022,10,Delivered,CUST225,Rahul Singh,9938074983,Bangalore,PROD707,Mobile,Office,14,4844,,,18,,150,,UPI,Paid,TXN508800,2,Excellent service
+410,ORD00410,8/31/2022,8/28/2022,3,Shipped,CUST806,Rahul Singh,9823876224,Nagpur,PROD477,Laptop,Accessories,4,49598,,,18,,150,,Debit Card,Paid,TXN913618,,Delayed
+411,ORD00411,9/1/2022,8/29/2022,3,Processing,CUST449,Vikram Joshi,9582562145,Delhi,PROD434,Speaker,Electronics,12,8537,,,18,,150,,Credit Card,Failed,TXN489625,,Average
+412,ORD00412,9/5/2022,9/3/2022,2,Delivered,CUST116,Amit Sharma,9497983773,Kolkata,PROD795,Printer,Gadgets,14,22139,,,18,,0,,Net Banking,Paid,TXN697082,4,Delayed
+413,ORD00413,9/15/2022,9/13/2022,2,Processing,CUST721,Amit Sharma,9862684962,Nagpur,PROD473,Laptop,Office,10,4276,,,18,,150,,Net Banking,Failed,TXN725082,,Good product
+414,ORD00414,9/16/2022,9/11/2022,5,Processing,CUST672,Neha Gupta,9130653023,Delhi,PROD740,Mouse,Gadgets,10,31797,,,18,,0,,Debit Card,Pending,TXN820145,,Average
+415,ORD00415,9/19/2022,9/15/2022,4,Processing,CUST498,Pooja Nair,9464471822,Nagpur,PROD365,Tablet,Office,3,12606,,,18,,100,,UPI,Paid,TXN702464,,On time
+416,ORD00416,10/2/2022,9/24/2022,8,Delivered,CUST988,Karan Malhotra,9445327243,Kolkata,PROD162,Headphones,Office,7,4680,,,18,,0,,Cash,Paid,TXN597505,3,Good product
+417,ORD00417,10/3/2022,9/26/2022,7,Processing,CUST833,Pooja Nair,9538860404,Chennai,PROD683,Monitor,Accessories,20,11469,,,18,,0,,Net Banking,Paid,TXN686243,,Average
+418,ORD00418,10/8/2022,9/30/2022,8,Cancelled,CUST432,Karan Malhotra,9828362950,Bangalore,PROD786,Printer,Office,8,8279,,,18,,0,,Debit Card,Failed,TXN329274,,Average
+419,ORD00419,10/11/2022,10/6/2022,5,Shipped,CUST495,Rahul Singh,9420089079,Hyderabad,PROD246,Keyboard,Accessories,10,24068,,,18,,100,,Cash,Paid,TXN186416,,
+420,ORD00420,10/13/2022,10/5/2022,8,Processing,CUST192,Anjali Deshmukh,9959914470,Jaipur,PROD879,Printer,Accessories,15,4131,,,18,,100,,Debit Card,Pending,TXN627854,,
+421,ORD00421,10/14/2022,10/12/2022,2,Processing,CUST529,Pooja Nair,9505294604,Bangalore,PROD446,Mobile,Gadgets,10,37482,,,18,,50,,Cash,Failed,TXN773865,,Average
+422,ORD00422,10/17/2022,10/13/2022,4,Delivered,CUST174,Karan Malhotra,9488733906,Jaipur,PROD105,Tablet,Electronics,17,826,,,18,,0,,UPI,Paid,TXN934064,4,Excellent service
+423,ORD00423,10/18/2022,10/14/2022,4,Shipped,CUST208,Priya Verma,9622251463,Kolkata,PROD192,Keyboard,Gadgets,7,682,,,18,,100,,Debit Card,Failed,TXN344501,,Delayed
+424,ORD00424,10/19/2022,10/17/2022,2,Delivered,CUST162,Priya Verma,9713486790,Hyderabad,PROD114,Monitor,Electronics,16,20740,,,18,,150,,Credit Card,Paid,TXN457885,4,Excellent service
+425,ORD00425,10/23/2022,10/21/2022,2,Processing,CUST851,Rahul Singh,9955256046,Chennai,PROD159,Tablet,Office,11,28539,,,18,,0,,Net Banking,Pending,TXN726574,,
+426,ORD00426,10/23/2022,10/20/2022,3,Shipped,CUST897,Priya Verma,9233159041,Kolkata,PROD220,Keyboard,Gadgets,2,49019,,,18,,0,,Net Banking,Pending,TXN681286,,Average
+427,ORD00427,10/24/2022,10/22/2022,2,Processing,CUST905,Priya Verma,9598320932,Ahmedabad,PROD848,Camera,Office,16,34944,,,18,,150,,Cash,Pending,TXN923681,,Good product
+428,ORD00428,10/24/2022,10/16/2022,8,Processing,CUST283,Amit Sharma,9230210420,Mumbai,PROD155,Monitor,Office,16,3532,,,18,,150,,Cash,Failed,TXN515786,,
+429,ORD00429,10/31/2022,10/21/2022,10,Shipped,CUST983,Vikram Joshi,9428550597,Kolkata,PROD112,Laptop,Office,14,31288,,,18,,0,,Debit Card,Failed,TXN424765,,On time
+430,ORD00430,10/31/2022,10/28/2022,3,Cancelled,CUST497,Karan Malhotra,9426976160,Nagpur,PROD160,Camera,Gadgets,8,45336,,,18,,0,,Cash,Pending,TXN694480,,Delayed
+431,ORD00431,11/1/2022,10/25/2022,7,Shipped,CUST969,Vikram Joshi,9263672072,Kolkata,PROD651,Tablet,Accessories,18,21514,,,18,,50,,Net Banking,Paid,TXN421333,,
+432,ORD00432,11/1/2022,10/27/2022,5,Delivered,CUST188,Karan Malhotra,9264869447,Pune,PROD712,Keyboard,Electronics,15,16767,,,18,,0,,Net Banking,Paid,TXN517703,5,Excellent service
+433,ORD00433,11/6/2022,11/4/2022,2,Processing,CUST505,Amit Sharma,9581367084,Kolkata,PROD493,Tablet,Electronics,9,13474,,,18,,0,,Credit Card,Failed,TXN134323,,
+434,ORD00434,11/6/2022,11/3/2022,3,Processing,CUST697,Rahul Singh,9708404892,Chennai,PROD629,Camera,Gadgets,8,46878,,,18,,100,,UPI,Pending,TXN327142,,Delayed
+435,ORD00435,11/7/2022,10/28/2022,10,Cancelled,CUST471,Pooja Nair,9290564620,Delhi,PROD126,Keyboard,Office,10,17825,,,18,,100,,Debit Card,Pending,TXN988886,,Good product
+436,ORD00436,11/7/2022,11/2/2022,5,Cancelled,CUST320,Neha Gupta,9375757875,Mumbai,PROD572,Keyboard,Gadgets,16,19468,,,18,,100,,Net Banking,Failed,TXN528472,,Good product
+437,ORD00437,11/15/2022,11/6/2022,9,Shipped,CUST607,Vikram Joshi,9989241417,Kolkata,PROD839,Mobile,Electronics,12,13360,,,18,,100,,UPI,Failed,TXN240820,,On time
+438,ORD00438,11/17/2022,11/14/2022,3,Cancelled,CUST146,Amit Sharma,9728903733,Jaipur,PROD353,Keyboard,Electronics,18,3883,,,18,,150,,Debit Card,Failed,TXN432414,,
+439,ORD00439,11/21/2022,11/14/2022,7,Processing,CUST553,Amit Sharma,9532612365,Bangalore,PROD534,Printer,Office,19,28548,,,18,,50,,Net Banking,Paid,TXN201811,,Delayed
+440,ORD00440,11/22/2022,11/17/2022,5,Processing,CUST295,Neha Gupta,9818777433,Kolkata,PROD604,Keyboard,Accessories,10,17595,,,18,,150,,Net Banking,Paid,TXN741177,,
+441,ORD00441,11/23/2022,11/13/2022,10,Shipped,CUST569,Karan Malhotra,9532550679,Mumbai,PROD434,Mobile,Gadgets,19,31094,,,18,,100,,Cash,Failed,TXN947518,,On time
+442,ORD00442,11/25/2022,11/18/2022,7,Cancelled,CUST826,Amit Sharma,9362454820,Bangalore,PROD229,Camera,Accessories,6,32467,,,18,,150,,Cash,Pending,TXN954652,,Average
+443,ORD00443,11/27/2022,11/25/2022,2,Cancelled,CUST528,Rohan Mehta,9774927692,Mumbai,PROD478,Monitor,Office,10,37991,,,18,,100,,Net Banking,Paid,TXN916178,,Good product
+444,ORD00444,11/27/2022,11/24/2022,3,Processing,CUST829,Rahul Singh,9759702667,Chennai,PROD846,Headphones,Gadgets,2,47326,,,18,,50,,Cash,Failed,TXN199899,,Good product
+445,ORD00445,11/29/2022,11/26/2022,3,Cancelled,CUST410,Rahul Singh,9575736556,Chennai,PROD937,Mobile,Gadgets,12,3394,,,18,,100,,Credit Card,Failed,TXN841607,,Average
+446,ORD00446,11/30/2022,11/20/2022,10,Cancelled,CUST335,Amit Sharma,9434592322,Chennai,PROD855,Mobile,Electronics,5,22393,,,18,,0,,Debit Card,Failed,TXN675354,,On time
+447,ORD00447,12/1/2022,11/28/2022,3,Processing,CUST431,Neha Gupta,9908554664,Bangalore,PROD438,Printer,Gadgets,9,14614,,,18,,100,,Cash,Failed,TXN913921,,On time
+448,ORD00448,12/8/2022,12/5/2022,3,Shipped,CUST982,Rahul Singh,9288444323,Pune,PROD733,Headphones,Gadgets,5,13592,,,18,,50,,Net Banking,Failed,TXN562400,,Average
+449,ORD00449,12/9/2022,12/4/2022,5,Delivered,CUST674,Pooja Nair,9605840663,Jaipur,PROD304,Tablet,Accessories,2,28426,,,18,,50,,Cash,Paid,TXN248868,4,On time
+450,ORD00450,12/14/2022,12/4/2022,10,Cancelled,CUST992,Neha Gupta,9989105811,Nagpur,PROD872,Tablet,Office,7,29203,,,18,,150,,Cash,Pending,TXN969944,,
+451,ORD00451,12/15/2022,12/7/2022,8,Shipped,CUST464,Anjali Deshmukh,9869826573,Jaipur,PROD341,Headphones,Gadgets,8,3570,,,18,,150,,Cash,Paid,TXN901523,,On time
+452,ORD00452,12/16/2022,12/9/2022,7,Processing,CUST859,Anjali Deshmukh,9792965361,Chennai,PROD439,Laptop,Office,12,23642,,,18,,50,,Net Banking,Pending,TXN392800,,On time
+453,ORD00453,12/18/2022,12/11/2022,7,Shipped,CUST837,Vikram Joshi,9615405079,Hyderabad,PROD729,Camera,Office,9,22278,,,18,,50,,Cash,Failed,TXN437452,,Excellent service
+454,ORD00454,12/20/2022,12/11/2022,9,Delivered,CUST717,Rohan Mehta,9959472287,Jaipur,PROD550,Printer,Accessories,9,37475,,,18,,50,,Net Banking,Paid,TXN472925,3,On time
+455,ORD00455,12/21/2022,12/14/2022,7,Processing,CUST104,Rahul Singh,9181829067,Mumbai,PROD864,Headphones,Gadgets,5,45986,,,18,,150,,UPI,Paid,TXN795822,,Excellent service
+456,ORD00456,12/23/2022,12/15/2022,8,Cancelled,CUST923,Amit Sharma,9908303413,Ahmedabad,PROD282,Monitor,Electronics,11,48083,,,18,,150,,Cash,Pending,TXN590782,,Delayed
+457,ORD00457,12/24/2022,12/18/2022,6,Processing,CUST763,Anjali Deshmukh,9646586361,Nagpur,PROD771,Keyboard,Accessories,3,6799,,,18,,50,,Net Banking,Pending,TXN872245,,Average
+458,ORD00458,12/27/2022,12/19/2022,8,Shipped,CUST123,Rohan Mehta,9314499487,Bangalore,PROD754,Headphones,Gadgets,16,21799,,,18,,0,,Debit Card,Paid,TXN640510,,Excellent service
+459,ORD00459,12/27/2022,12/23/2022,4,Processing,CUST606,Neha Gupta,9601083797,Delhi,PROD290,Monitor,Gadgets,3,35731,,,18,,150,,Net Banking,Paid,TXN118390,,Average
+460,ORD00460,12/28/2022,12/21/2022,7,Shipped,CUST550,Rohan Mehta,9802213969,Chennai,PROD246,Keyboard,Gadgets,7,24192,,,18,,50,,Credit Card,Paid,TXN637406,,Delayed
+461,ORD00461,12/30/2022,12/28/2022,2,Cancelled,CUST814,Sneha Patil,9891766831,Nagpur,PROD755,Headphones,Electronics,6,19980,,,18,,150,,Debit Card,Pending,TXN919609,,Average
+462,ORD00462,12/30/2022,12/25/2022,5,Processing,CUST582,Vikram Joshi,9271005039,Chennai,PROD740,Printer,Electronics,13,45423,,,18,,50,,Credit Card,Paid,TXN110094,,Delayed
+463,ORD00463,1/1/2023,12/29/2022,3,Cancelled,CUST818,Karan Malhotra,9767225167,Bangalore,PROD177,Laptop,Gadgets,20,37744,,,18,,50,,Net Banking,Failed,TXN906757,,
+464,ORD00464,1/2/2023,12/23/2022,10,Delivered,CUST922,Amit Sharma,9933938533,Ahmedabad,PROD954,Keyboard,Electronics,20,3970,,,18,,150,,Debit Card,Paid,TXN440017,3,Excellent service
+465,ORD00465,1/7/2023,1/3/2023,4,Processing,CUST292,Pooja Nair,9905262555,Hyderabad,PROD121,Laptop,Gadgets,1,28649,,,18,,100,,Cash,Pending,TXN906156,,
+466,ORD00466,1/9/2023,12/31/2022,9,Processing,CUST643,Rahul Singh,9421643254,Kolkata,PROD450,Tablet,Accessories,2,29990,,,18,,100,,Credit Card,Paid,TXN377952,,Good product
+467,ORD00467,1/10/2023,12/31/2022,10,Processing,CUST701,Anjali Deshmukh,9199604587,Nagpur,PROD938,Tablet,Office,17,30568,,,18,,50,,Debit Card,Paid,TXN357447,,Average
+468,ORD00468,1/10/2023,1/4/2023,6,Shipped,CUST481,Rohan Mehta,9176022582,Delhi,PROD695,Headphones,Office,15,5080,,,18,,100,,Net Banking,Failed,TXN753934,,
+469,ORD00469,1/12/2023,1/8/2023,4,Cancelled,CUST621,Rohan Mehta,9748065408,Delhi,PROD410,Mouse,Accessories,3,28600,,,18,,100,,UPI,Paid,TXN693512,,On time
+470,ORD00470,1/16/2023,1/7/2023,9,Processing,CUST105,Rohan Mehta,9936048617,Nagpur,PROD329,Speaker,Office,5,29489,,,18,,150,,Credit Card,Paid,TXN277152,,Average
+471,ORD00471,1/18/2023,1/10/2023,8,Cancelled,CUST739,Neha Gupta,9537476527,Ahmedabad,PROD986,Speaker,Accessories,9,9418,,,18,,0,,Debit Card,Pending,TXN775691,,Good product
+472,ORD00472,1/19/2023,1/17/2023,2,Cancelled,CUST113,Priya Verma,9520029820,Hyderabad,PROD805,Keyboard,Electronics,3,25746,,,18,,100,,Net Banking,Pending,TXN492670,,
+473,ORD00473,1/20/2023,1/12/2023,8,Shipped,CUST450,Rohan Mehta,9449186773,Nagpur,PROD798,Headphones,Gadgets,13,5439,,,18,,50,,Net Banking,Paid,TXN818507,,Average
+474,ORD00474,1/22/2023,1/17/2023,5,Processing,CUST206,Karan Malhotra,9272987356,Delhi,PROD361,Camera,Office,11,44209,,,18,,100,,Credit Card,Failed,TXN966517,,Delayed
+475,ORD00475,1/23/2023,1/14/2023,9,Delivered,CUST185,Priya Verma,9702305245,Chennai,PROD827,Keyboard,Gadgets,6,17621,,,18,,100,,Credit Card,Paid,TXN167929,3,Average
+476,ORD00476,1/26/2023,1/20/2023,6,Cancelled,CUST791,Amit Sharma,9814271314,Bangalore,PROD151,Laptop,Office,8,39730,,,18,,50,,Debit Card,Failed,TXN889604,,Good product
+477,ORD00477,1/28/2023,1/24/2023,4,Shipped,CUST900,Anjali Deshmukh,9654212787,Kolkata,PROD462,Headphones,Office,10,28986,,,18,,0,,Net Banking,Failed,TXN932627,,Excellent service
+478,ORD00478,1/31/2023,1/24/2023,7,Processing,CUST478,Amit Sharma,9831873698,Pune,PROD358,Camera,Office,20,47720,,,18,,50,,Net Banking,Failed,TXN380093,,On time
+479,ORD00479,2/1/2023,1/28/2023,4,Cancelled,CUST167,Rahul Singh,9197624769,Chennai,PROD761,Camera,Gadgets,10,8971,,,18,,50,,Net Banking,Failed,TXN239678,,Excellent service
+480,ORD00480,2/5/2023,1/27/2023,9,Processing,CUST242,Rahul Singh,9133759461,Pune,PROD852,Mouse,Accessories,18,12861,,,18,,150,,UPI,Paid,TXN796366,,On time
+481,ORD00481,2/6/2023,2/3/2023,3,Processing,CUST252,Amit Sharma,9730279088,Bangalore,PROD132,Headphones,Accessories,17,20084,,,18,,150,,Net Banking,Pending,TXN676516,,On time
+482,ORD00482,2/6/2023,1/28/2023,9,Cancelled,CUST510,Amit Sharma,9696688765,Delhi,PROD352,Printer,Gadgets,20,25072,,,18,,150,,Debit Card,Failed,TXN606926,,Good product
+483,ORD00483,2/10/2023,2/7/2023,3,Delivered,CUST747,Sneha Patil,9934895302,Pune,PROD156,Speaker,Gadgets,5,14507,,,18,,100,,Credit Card,Paid,TXN460025,4,On time
+484,ORD00484,2/10/2023,2/8/2023,2,Delivered,CUST241,Sneha Patil,9457836446,Ahmedabad,PROD574,Mobile,Gadgets,2,34869,,,18,,50,,UPI,Paid,TXN247680,1,Delayed
+485,ORD00485,2/13/2023,2/8/2023,5,Processing,CUST778,Karan Malhotra,9667082823,Bangalore,PROD545,Camera,Accessories,3,14917,,,18,,100,,Net Banking,Pending,TXN734496,,Delayed
+486,ORD00486,2/16/2023,2/8/2023,8,Cancelled,CUST954,Anjali Deshmukh,9922297581,Ahmedabad,PROD438,Printer,Office,6,39827,,,18,,0,,Net Banking,Pending,TXN695315,,Good product
+487,ORD00487,2/17/2023,2/10/2023,7,Shipped,CUST808,Anjali Deshmukh,9660765992,Hyderabad,PROD574,Keyboard,Electronics,11,38505,,,18,,150,,Credit Card,Failed,TXN430035,,Good product
+488,ORD00488,2/19/2023,2/12/2023,7,Processing,CUST559,Rohan Mehta,9643898808,Mumbai,PROD536,Laptop,Electronics,6,3085,,,18,,150,,Debit Card,Failed,TXN314718,,Delayed
+489,ORD00489,2/20/2023,2/18/2023,2,Cancelled,CUST576,Amit Sharma,9135028839,Jaipur,PROD156,Keyboard,Accessories,17,30539,,,18,,150,,UPI,Paid,TXN144856,,Good product
+490,ORD00490,2/24/2023,2/19/2023,5,Delivered,CUST210,Pooja Nair,9142033565,Kolkata,PROD405,Camera,Electronics,13,32143,,,18,,0,,UPI,Paid,TXN462389,3,Average
+491,ORD00491,2/27/2023,2/18/2023,9,Processing,CUST186,Priya Verma,9984498723,Jaipur,PROD199,Keyboard,Accessories,2,37533,,,18,,50,,Debit Card,Paid,TXN317845,,Good product
+492,ORD00492,3/1/2023,2/21/2023,8,Delivered,CUST281,Neha Gupta,9630197110,Pune,PROD643,Keyboard,Accessories,14,16647,,,18,,150,,Credit Card,Paid,TXN292788,1,Excellent service
+493,ORD00493,3/2/2023,2/23/2023,7,Shipped,CUST696,Priya Verma,9218978650,Pune,PROD515,Camera,Office,9,16566,,,18,,0,,Cash,Paid,TXN915053,,Delayed
+494,ORD00494,3/4/2023,2/26/2023,6,Shipped,CUST131,Priya Verma,9310448446,Kolkata,PROD188,Keyboard,Electronics,6,36744,,,18,,0,,UPI,Failed,TXN937146,,On time
+495,ORD00495,3/12/2023,3/3/2023,9,Cancelled,CUST756,Karan Malhotra,9335630089,Kolkata,PROD224,Mouse,Electronics,12,35951,,,18,,150,,Debit Card,Paid,TXN854789,,On time
+496,ORD00496,3/17/2023,3/8/2023,9,Delivered,CUST845,Pooja Nair,9449632657,Chennai,PROD723,Keyboard,Electronics,12,29596,,,18,,50,,Cash,Paid,TXN709665,4,
+497,ORD00497,3/19/2023,3/17/2023,2,Shipped,CUST688,Amit Sharma,9742213720,Kolkata,PROD239,Printer,Office,1,41348,,,18,,0,,Debit Card,Failed,TXN864836,,On time
+498,ORD00498,3/20/2023,3/15/2023,5,Delivered,CUST496,Karan Malhotra,9719032793,Chennai,PROD689,Keyboard,Accessories,18,18649,,,18,,0,,Net Banking,Paid,TXN969871,1,Excellent service
+499,ORD00499,3/21/2023,3/15/2023,6,Delivered,CUST963,Priya Verma,9496043113,Jaipur,PROD374,Speaker,Electronics,2,11036,,,18,,50,,Credit Card,Paid,TXN707857,3,Delayed
+500,ORD00500,3/28/2023,3/26/2023,2,Shipped,CUST378,Pooja Nair,9351043340,Nagpur,PROD340,Headphones,Electronics,3,28473,,,18,,100,,Debit Card,Paid,TXN891197,,Average
+501,ORD00501,3/29/2023,3/24/2023,5,Cancelled,CUST965,Vikram Joshi,9176522113,Mumbai,PROD198,Camera,Accessories,14,7943,,,18,,0,,Cash,Paid,TXN792422,,On time
+502,ORD00502,3/29/2023,3/23/2023,6,Delivered,CUST215,Anjali Deshmukh,9480887030,Chennai,PROD412,Mouse,Electronics,8,44128,,,18,,100,,Cash,Paid,TXN450660,3,On time
+503,ORD00503,3/30/2023,3/28/2023,2,Processing,CUST219,Vikram Joshi,9668178676,Kolkata,PROD178,Speaker,Electronics,17,21258,,,18,,100,,Debit Card,Pending,TXN989484,,On time
+504,ORD00504,4/1/2023,3/30/2023,2,Shipped,CUST852,Anjali Deshmukh,9314097947,Kolkata,PROD923,Headphones,Accessories,14,33522,,,18,,50,,Credit Card,Pending,TXN595139,,Excellent service
+505,ORD00505,4/4/2023,4/2/2023,2,Processing,CUST293,Amit Sharma,9556021465,Jaipur,PROD889,Mouse,Electronics,8,1497,,,18,,150,,UPI,Pending,TXN273422,,Average
+506,ORD00506,4/5/2023,3/31/2023,5,Cancelled,CUST190,Neha Gupta,9119041987,Hyderabad,PROD958,Laptop,Office,15,8223,,,18,,0,,Debit Card,Paid,TXN865709,,Good product
+507,ORD00507,4/6/2023,3/28/2023,9,Cancelled,CUST657,Neha Gupta,9427733092,Pune,PROD377,Camera,Office,13,21919,,,18,,150,,Cash,Failed,TXN376106,,On time
+508,ORD00508,4/12/2023,4/9/2023,3,Cancelled,CUST450,Vikram Joshi,9454145791,Bangalore,PROD978,Headphones,Office,6,47129,,,18,,0,,UPI,Failed,TXN246935,,On time
+509,ORD00509,4/13/2023,4/10/2023,3,Delivered,CUST881,Neha Gupta,9118682411,Mumbai,PROD617,Mobile,Gadgets,4,1330,,,18,,150,,Cash,Paid,TXN511923,5,Average
+510,ORD00510,4/14/2023,4/10/2023,4,Delivered,CUST170,Sneha Patil,9130293752,Bangalore,PROD755,Speaker,Accessories,1,16019,,,18,,0,,Credit Card,Paid,TXN845136,5,Delayed
+511,ORD00511,4/17/2023,4/13/2023,4,Processing,CUST279,Neha Gupta,9499484102,Kolkata,PROD764,Headphones,Accessories,6,22896,,,18,,0,,Credit Card,Pending,TXN175050,,On time
+512,ORD00512,4/26/2023,4/18/2023,8,Cancelled,CUST529,Sneha Patil,9961377030,Bangalore,PROD427,Monitor,Office,6,20932,,,18,,50,,Credit Card,Paid,TXN202287,,Good product
+513,ORD00513,4/27/2023,4/18/2023,9,Delivered,CUST286,Vikram Joshi,9840418624,Delhi,PROD646,Headphones,Accessories,17,33510,,,18,,100,,Credit Card,Paid,TXN490461,4,Excellent service
+514,ORD00514,4/28/2023,4/26/2023,2,Shipped,CUST803,Pooja Nair,9947355014,Ahmedabad,PROD426,Mouse,Office,12,39271,,,18,,0,,Credit Card,Paid,TXN411468,,Average
+515,ORD00515,4/29/2023,4/24/2023,5,Processing,CUST484,Rohan Mehta,9248524368,Jaipur,PROD144,Mouse,Gadgets,5,34151,,,18,,150,,Debit Card,Pending,TXN887620,,Good product
+516,ORD00516,5/1/2023,4/26/2023,5,Shipped,CUST404,Pooja Nair,9153899987,Ahmedabad,PROD586,Headphones,Gadgets,5,37145,,,18,,150,,UPI,Failed,TXN461374,,Average
+517,ORD00517,5/3/2023,4/28/2023,5,Shipped,CUST580,Rohan Mehta,9259653255,Pune,PROD186,Monitor,Electronics,14,18486,,,18,,50,,Credit Card,Failed,TXN540639,,Good product
+518,ORD00518,5/3/2023,4/28/2023,5,Processing,CUST868,Rohan Mehta,9217963032,Delhi,PROD643,Keyboard,Electronics,7,3249,,,18,,150,,Cash,Paid,TXN726684,,Excellent service
+519,ORD00519,5/5/2023,4/26/2023,9,Delivered,CUST860,Neha Gupta,9488824292,Bangalore,PROD495,Laptop,Electronics,1,38111,,,18,,0,,Credit Card,Paid,TXN492927,2,Excellent service
+520,ORD00520,5/7/2023,5/3/2023,4,Shipped,CUST236,Pooja Nair,9519639486,Bangalore,PROD934,Mobile,Gadgets,4,28810,,,18,,50,,Cash,Failed,TXN931347,,On time
+521,ORD00521,5/8/2023,5/4/2023,4,Delivered,CUST509,Priya Verma,9832537663,Kolkata,PROD906,Laptop,Gadgets,16,6884,,,18,,150,,Net Banking,Paid,TXN530671,4,Delayed
+522,ORD00522,5/12/2023,5/4/2023,8,Delivered,CUST340,Sneha Patil,9118773906,Mumbai,PROD909,Headphones,Electronics,10,1742,,,18,,50,,UPI,Paid,TXN711558,5,Good product
+523,ORD00523,5/12/2023,5/2/2023,10,Delivered,CUST525,Karan Malhotra,9403900438,Mumbai,PROD785,Headphones,Office,1,29051,,,18,,0,,UPI,Paid,TXN603771,2,Good product
+524,ORD00524,5/14/2023,5/8/2023,6,Delivered,CUST309,Amit Sharma,9669310482,Chennai,PROD478,Keyboard,Electronics,20,14435,,,18,,50,,Debit Card,Paid,TXN359645,5,
+525,ORD00525,5/16/2023,5/14/2023,2,Delivered,CUST749,Rohan Mehta,9446015681,Chennai,PROD791,Tablet,Electronics,11,33085,,,18,,150,,UPI,Paid,TXN497196,5,On time
+526,ORD00526,5/21/2023,5/13/2023,8,Processing,CUST938,Pooja Nair,9324512522,Bangalore,PROD516,Camera,Accessories,8,14870,,,18,,50,,Debit Card,Pending,TXN712776,,Average
+527,ORD00527,5/25/2023,5/23/2023,2,Cancelled,CUST105,Pooja Nair,9529830585,Ahmedabad,PROD115,Mouse,Accessories,4,29935,,,18,,50,,Credit Card,Pending,TXN584435,,Average
+528,ORD00528,5/25/2023,5/15/2023,10,Shipped,CUST688,Anjali Deshmukh,9603567746,Bangalore,PROD455,Mobile,Accessories,16,4186,,,18,,100,,Net Banking,Paid,TXN932743,,Excellent service
+529,ORD00529,5/29/2023,5/24/2023,5,Processing,CUST506,Neha Gupta,9704475772,Jaipur,PROD129,Camera,Electronics,8,43670,,,18,,100,,Cash,Pending,TXN720231,,On time
+530,ORD00530,5/29/2023,5/25/2023,4,Shipped,CUST228,Neha Gupta,9655926699,Kolkata,PROD567,Monitor,Gadgets,11,8846,,,18,,50,,UPI,Paid,TXN290982,,Delayed
+531,ORD00531,5/31/2023,5/27/2023,4,Delivered,CUST283,Amit Sharma,9743073479,Delhi,PROD390,Camera,Gadgets,10,46968,,,18,,100,,Net Banking,Paid,TXN905938,1,Delayed
+532,ORD00532,6/1/2023,5/24/2023,8,Processing,CUST299,Neha Gupta,9852462571,Ahmedabad,PROD277,Mobile,Office,12,42588,,,18,,50,,UPI,Pending,TXN788449,,Good product
+533,ORD00533,6/3/2023,5/28/2023,6,Cancelled,CUST618,Rohan Mehta,9823262792,Chennai,PROD785,Printer,Accessories,4,9136,,,18,,150,,UPI,Failed,TXN236946,,Average
+534,ORD00534,6/3/2023,5/31/2023,3,Cancelled,CUST460,Priya Verma,9960298954,Kolkata,PROD268,Mouse,Accessories,3,9557,,,18,,150,,UPI,Failed,TXN941913,,
+535,ORD00535,6/4/2023,5/28/2023,7,Processing,CUST974,Rohan Mehta,9554154396,Kolkata,PROD776,Tablet,Gadgets,18,6649,,,18,,0,,UPI,Paid,TXN501638,,Excellent service
+536,ORD00536,6/6/2023,6/1/2023,5,Cancelled,CUST899,Rohan Mehta,9227141488,Bangalore,PROD281,Printer,Accessories,9,4557,,,18,,100,,Cash,Paid,TXN379230,,Excellent service
+537,ORD00537,6/7/2023,5/29/2023,9,Cancelled,CUST838,Rohan Mehta,9300529991,Mumbai,PROD733,Headphones,Accessories,1,16461,,,18,,0,,Net Banking,Failed,TXN298391,,Excellent service
+538,ORD00538,6/9/2023,6/7/2023,2,Processing,CUST168,Rahul Singh,9246771529,Bangalore,PROD239,Laptop,Gadgets,20,32395,,,18,,150,,Net Banking,Pending,TXN920787,,Good product
+539,ORD00539,6/13/2023,6/5/2023,8,Delivered,CUST857,Sneha Patil,9264370662,Hyderabad,PROD165,Printer,Office,14,12319,,,18,,100,,UPI,Paid,TXN850659,5,
+540,ORD00540,6/13/2023,6/3/2023,10,Processing,CUST409,Sneha Patil,9907614769,Pune,PROD933,Speaker,Accessories,6,11813,,,18,,100,,UPI,Paid,TXN176159,,Delayed
+541,ORD00541,6/14/2023,6/8/2023,6,Cancelled,CUST952,Pooja Nair,9417419107,Ahmedabad,PROD297,Camera,Gadgets,10,3235,,,18,,50,,UPI,Paid,TXN395593,,
+542,ORD00542,6/15/2023,6/13/2023,2,Shipped,CUST361,Rohan Mehta,9836432847,Chennai,PROD531,Mouse,Gadgets,17,24681,,,18,,0,,Cash,Paid,TXN514828,,Excellent service
+543,ORD00543,6/17/2023,6/10/2023,7,Processing,CUST463,Sneha Patil,9346531164,Mumbai,PROD812,Monitor,Electronics,1,19271,,,18,,150,,Credit Card,Failed,TXN904830,,Good product
+544,ORD00544,6/23/2023,6/21/2023,2,Delivered,CUST530,Anjali Deshmukh,9916996930,Mumbai,PROD440,Tablet,Office,18,7065,,,18,,150,,Cash,Paid,TXN294962,4,Excellent service
+545,ORD00545,6/24/2023,6/17/2023,7,Delivered,CUST241,Neha Gupta,9360641925,Mumbai,PROD698,Monitor,Accessories,15,28403,,,18,,50,,Credit Card,Paid,TXN954543,5,Excellent service
+546,ORD00546,6/24/2023,6/14/2023,10,Processing,CUST936,Neha Gupta,9390359005,Mumbai,PROD610,Speaker,Office,4,3301,,,18,,0,,UPI,Paid,TXN261543,,
+547,ORD00547,6/27/2023,6/25/2023,2,Cancelled,CUST133,Pooja Nair,9235467706,Bangalore,PROD939,Keyboard,Office,18,33584,,,18,,50,,Cash,Failed,TXN944273,,Excellent service
+548,ORD00548,7/7/2023,7/1/2023,6,Cancelled,CUST380,Anjali Deshmukh,9363054820,Kolkata,PROD866,Tablet,Office,17,21388,,,18,,100,,Credit Card,Failed,TXN292947,,Excellent service
+549,ORD00549,7/8/2023,6/29/2023,9,Shipped,CUST852,Rahul Singh,9370423505,Jaipur,PROD873,Monitor,Electronics,7,17625,,,18,,0,,Net Banking,Paid,TXN774863,,Good product
+550,ORD00550,7/11/2023,7/9/2023,2,Processing,CUST272,Priya Verma,9391154497,Delhi,PROD815,Headphones,Office,3,22736,,,18,,0,,UPI,Paid,TXN770068,,Average
+551,ORD00551,7/11/2023,7/6/2023,5,Processing,CUST930,Anjali Deshmukh,9849608047,Bangalore,PROD984,Printer,Accessories,14,30483,,,18,,0,,Debit Card,Paid,TXN290506,,Delayed
+552,ORD00552,7/14/2023,7/7/2023,7,Shipped,CUST606,Anjali Deshmukh,9246289493,Ahmedabad,PROD968,Headphones,Accessories,2,28172,,,18,,50,,Cash,Pending,TXN488769,,On time
+553,ORD00553,7/16/2023,7/14/2023,2,Processing,CUST993,Karan Malhotra,9894497490,Hyderabad,PROD660,Mobile,Office,17,13142,,,18,,50,,Credit Card,Failed,TXN944834,,Average
+554,ORD00554,7/17/2023,7/12/2023,5,Shipped,CUST652,Karan Malhotra,9248618554,Hyderabad,PROD783,Printer,Electronics,4,44159,,,18,,0,,UPI,Paid,TXN499289,,Delayed
+555,ORD00555,7/17/2023,7/14/2023,3,Cancelled,CUST184,Pooja Nair,9293120388,Delhi,PROD159,Laptop,Accessories,20,11076,,,18,,50,,Cash,Paid,TXN114356,,Good product
+556,ORD00556,7/18/2023,7/10/2023,8,Shipped,CUST719,Sneha Patil,9925523148,Hyderabad,PROD314,Printer,Gadgets,10,6187,,,18,,50,,UPI,Pending,TXN593876,,On time
+557,ORD00557,7/18/2023,7/16/2023,2,Processing,CUST281,Rohan Mehta,9144335412,Mumbai,PROD838,Laptop,Accessories,7,26526,,,18,,50,,UPI,Failed,TXN150040,,On time
+558,ORD00558,7/19/2023,7/13/2023,6,Delivered,CUST877,Sneha Patil,9628154098,Mumbai,PROD549,Mobile,Office,12,16400,,,18,,150,,UPI,Paid,TXN583607,4,Good product
+559,ORD00559,7/20/2023,7/14/2023,6,Cancelled,CUST605,Rahul Singh,9717333126,Pune,PROD328,Monitor,Accessories,3,11753,,,18,,50,,Credit Card,Failed,TXN267445,,Good product
+560,ORD00560,7/20/2023,7/15/2023,5,Delivered,CUST992,Karan Malhotra,9574832874,Kolkata,PROD560,Mouse,Gadgets,16,27941,,,18,,150,,Net Banking,Paid,TXN549351,2,On time
+561,ORD00561,7/20/2023,7/17/2023,3,Delivered,CUST922,Karan Malhotra,9496102617,Hyderabad,PROD811,Speaker,Accessories,11,16392,,,18,,150,,UPI,Paid,TXN896171,2,Good product
+562,ORD00562,7/25/2023,7/18/2023,7,Shipped,CUST813,Neha Gupta,9574238230,Ahmedabad,PROD242,Printer,Accessories,20,19429,,,18,,150,,Cash,Paid,TXN643791,,Average
+563,ORD00563,7/27/2023,7/21/2023,6,Processing,CUST318,Amit Sharma,9815494340,Chennai,PROD711,Mouse,Electronics,1,46958,,,18,,0,,Cash,Pending,TXN409753,,Good product
+564,ORD00564,7/28/2023,7/24/2023,4,Delivered,CUST527,Pooja Nair,9197538295,Delhi,PROD970,Camera,Gadgets,15,32151,,,18,,0,,Credit Card,Paid,TXN337630,5,Delayed
+565,ORD00565,7/29/2023,7/27/2023,2,Processing,CUST865,Amit Sharma,9726460469,Mumbai,PROD449,Tablet,Electronics,9,38256,,,18,,0,,Debit Card,Pending,TXN132718,,
+566,ORD00566,7/31/2023,7/25/2023,6,Delivered,CUST187,Priya Verma,9447140113,Pune,PROD106,Mobile,Office,1,16395,,,18,,150,,UPI,Paid,TXN576929,3,On time
+567,ORD00567,8/3/2023,7/25/2023,9,Shipped,CUST884,Priya Verma,9915415921,Chennai,PROD119,Keyboard,Office,20,31495,,,18,,100,,Net Banking,Paid,TXN669307,,Average
+568,ORD00568,8/4/2023,7/28/2023,7,Shipped,CUST344,Anjali Deshmukh,9155673086,Mumbai,PROD786,Printer,Electronics,2,11086,,,18,,50,,Net Banking,Failed,TXN847120,,Good product
+569,ORD00569,8/4/2023,7/25/2023,10,Shipped,CUST443,Pooja Nair,9406623778,Kolkata,PROD583,Keyboard,Office,14,15596,,,18,,100,,UPI,Pending,TXN422029,,On time
+570,ORD00570,8/7/2023,8/1/2023,6,Processing,CUST144,Neha Gupta,9986782725,Mumbai,PROD938,Printer,Office,19,6918,,,18,,0,,UPI,Pending,TXN161704,,Excellent service
+571,ORD00571,8/11/2023,8/7/2023,4,Processing,CUST273,Anjali Deshmukh,9458960406,Ahmedabad,PROD804,Speaker,Office,6,10842,,,18,,100,,UPI,Failed,TXN639012,,Average
+572,ORD00572,8/14/2023,8/8/2023,6,Processing,CUST551,Rohan Mehta,9542861137,Chennai,PROD775,Mobile,Office,16,47186,,,18,,150,,Credit Card,Pending,TXN623050,,Good product
+573,ORD00573,8/15/2023,8/9/2023,6,Delivered,CUST650,Vikram Joshi,9971225187,Pune,PROD706,Speaker,Gadgets,10,25130,,,18,,100,,Net Banking,Paid,TXN972796,3,Excellent service
+574,ORD00574,8/15/2023,8/13/2023,2,Processing,CUST333,Sneha Patil,9180361621,Jaipur,PROD831,Camera,Electronics,7,38367,,,18,,150,,Net Banking,Paid,TXN603727,,Excellent service
+575,ORD00575,8/19/2023,8/14/2023,5,Cancelled,CUST891,Amit Sharma,9143963522,Hyderabad,PROD454,Tablet,Accessories,1,28608,,,18,,0,,Credit Card,Paid,TXN770274,,Average
+576,ORD00576,8/22/2023,8/12/2023,10,Shipped,CUST490,Sneha Patil,9969686077,Mumbai,PROD965,Laptop,Gadgets,9,12609,,,18,,100,,Debit Card,Pending,TXN796723,,
+577,ORD00577,8/22/2023,8/20/2023,2,Shipped,CUST722,Rahul Singh,9526081482,Kolkata,PROD154,Monitor,Office,15,6672,,,18,,150,,UPI,Failed,TXN142166,,
+578,ORD00578,8/23/2023,8/14/2023,9,Processing,CUST960,Pooja Nair,9748124479,Delhi,PROD604,Speaker,Accessories,17,15049,,,18,,50,,UPI,Failed,TXN314486,,Average
+579,ORD00579,8/30/2023,8/26/2023,4,Delivered,CUST314,Amit Sharma,9583356434,Pune,PROD871,Monitor,Office,1,6083,,,18,,0,,Cash,Paid,TXN125331,2,Average
+580,ORD00580,8/31/2023,8/28/2023,3,Processing,CUST766,Vikram Joshi,9516141944,Chennai,PROD920,Laptop,Office,11,45216,,,18,,50,,Cash,Pending,TXN387863,,Average
+581,ORD00581,8/31/2023,8/24/2023,7,Shipped,CUST629,Priya Verma,9878052594,Hyderabad,PROD342,Mouse,Electronics,9,40253,,,18,,50,,Cash,Failed,TXN380398,,Good product
+582,ORD00582,8/31/2023,8/24/2023,7,Shipped,CUST931,Anjali Deshmukh,9472401738,Nagpur,PROD262,Mouse,Accessories,18,3395,,,18,,150,,UPI,Pending,TXN255023,,On time
+583,ORD00583,9/3/2023,8/28/2023,6,Shipped,CUST446,Amit Sharma,9876646296,Ahmedabad,PROD606,Keyboard,Electronics,19,8628,,,18,,50,,Net Banking,Pending,TXN742950,,Average
+584,ORD00584,9/5/2023,8/31/2023,5,Shipped,CUST482,Rahul Singh,9191290965,Pune,PROD663,Camera,Accessories,6,11834,,,18,,150,,Net Banking,Failed,TXN460800,,Excellent service
+585,ORD00585,9/12/2023,9/8/2023,4,Delivered,CUST322,Karan Malhotra,9300527040,Kolkata,PROD673,Keyboard,Accessories,12,3461,,,18,,0,,Cash,Paid,TXN581907,3,Good product
+586,ORD00586,9/15/2023,9/12/2023,3,Cancelled,CUST193,Rahul Singh,9138927703,Mumbai,PROD298,Monitor,Accessories,16,5310,,,18,,50,,Net Banking,Pending,TXN159164,,Excellent service
+587,ORD00587,9/19/2023,9/12/2023,7,Cancelled,CUST437,Priya Verma,9408796087,Nagpur,PROD291,Camera,Office,19,18761,,,18,,50,,Net Banking,Paid,TXN652445,,Delayed
+588,ORD00588,9/21/2023,9/18/2023,3,Shipped,CUST296,Neha Gupta,9832233677,Chennai,PROD353,Printer,Accessories,5,33259,,,18,,150,,UPI,Pending,TXN673390,,Delayed
+589,ORD00589,9/26/2023,9/21/2023,5,Cancelled,CUST808,Priya Verma,9786202403,Ahmedabad,PROD566,Monitor,Office,13,38417,,,18,,100,,Cash,Failed,TXN925446,,Delayed
+590,ORD00590,10/1/2023,9/26/2023,5,Shipped,CUST694,Pooja Nair,9322416608,Delhi,PROD409,Keyboard,Accessories,5,3172,,,18,,100,,Debit Card,Pending,TXN836013,,
+591,ORD00591,10/2/2023,9/28/2023,4,Delivered,CUST681,Anjali Deshmukh,9324856045,Jaipur,PROD325,Camera,Electronics,11,19593,,,18,,50,,Credit Card,Paid,TXN597758,1,Good product
+592,ORD00592,10/3/2023,10/1/2023,2,Delivered,CUST881,Rahul Singh,9908517273,Hyderabad,PROD610,Camera,Accessories,18,8831,,,18,,50,,Cash,Paid,TXN814056,1,
+593,ORD00593,10/14/2023,10/12/2023,2,Cancelled,CUST826,Neha Gupta,9889795214,Jaipur,PROD808,Keyboard,Electronics,16,46479,,,18,,100,,UPI,Failed,TXN470405,,Excellent service
+594,ORD00594,10/17/2023,10/11/2023,6,Processing,CUST181,Sneha Patil,9203352264,Delhi,PROD328,Tablet,Electronics,20,9418,,,18,,0,,Credit Card,Failed,TXN163638,,Excellent service
+595,ORD00595,10/18/2023,10/12/2023,6,Processing,CUST328,Anjali Deshmukh,9172707215,Hyderabad,PROD170,Tablet,Gadgets,16,25252,,,18,,50,,Credit Card,Failed,TXN681405,,Average
+596,ORD00596,10/20/2023,10/15/2023,5,Delivered,CUST770,Rohan Mehta,9115730347,Chennai,PROD929,Mobile,Accessories,3,15540,,,18,,100,,Cash,Paid,TXN576944,4,Average
+597,ORD00597,10/23/2023,10/14/2023,9,Delivered,CUST446,Neha Gupta,9754575391,Delhi,PROD573,Keyboard,Gadgets,15,38267,,,18,,100,,Debit Card,Paid,TXN587168,3,Delayed
+598,ORD00598,10/24/2023,10/14/2023,10,Delivered,CUST934,Sneha Patil,9231305131,Hyderabad,PROD168,Mobile,Gadgets,2,47905,,,18,,0,,Cash,Paid,TXN691995,3,
+599,ORD00599,10/26/2023,10/21/2023,5,Cancelled,CUST975,Pooja Nair,9200415583,Bangalore,PROD233,Tablet,Office,7,23206,,,18,,0,,UPI,Paid,TXN975572,,Good product
+600,ORD00600,10/29/2023,10/22/2023,7,Delivered,CUST519,Pooja Nair,9997170392,Delhi,PROD260,Monitor,Accessories,2,33889,,,18,,50,,Credit Card,Paid,TXN233179,2,Good product
+601,ORD00601,11/2/2023,10/30/2023,3,Delivered,CUST957,Priya Verma,9469388877,Kolkata,PROD982,Tablet,Electronics,17,3007,,,18,,0,,Cash,Paid,TXN381935,5,On time
+602,ORD00602,11/5/2023,10/29/2023,7,Delivered,CUST575,Anjali Deshmukh,9586515170,Jaipur,PROD544,Laptop,Gadgets,14,23402,,,18,,100,,Credit Card,Paid,TXN644888,1,Average
+603,ORD00603,11/5/2023,10/27/2023,9,Delivered,CUST398,Vikram Joshi,9811130102,Nagpur,PROD313,Laptop,Office,11,4840,,,18,,0,,UPI,Paid,TXN860320,5,
+604,ORD00604,11/5/2023,11/2/2023,3,Processing,CUST518,Neha Gupta,9420591725,Kolkata,PROD382,Monitor,Electronics,12,26235,,,18,,100,,Credit Card,Pending,TXN852414,,Average
+605,ORD00605,11/8/2023,10/30/2023,9,Cancelled,CUST434,Rohan Mehta,9511533139,Mumbai,PROD722,Headphones,Accessories,8,28776,,,18,,150,,UPI,Failed,TXN686346,,
+606,ORD00606,11/15/2023,11/5/2023,10,Processing,CUST437,Karan Malhotra,9496165025,Hyderabad,PROD393,Camera,Accessories,6,16025,,,18,,50,,Cash,Pending,TXN860079,,On time
+607,ORD00607,11/17/2023,11/15/2023,2,Processing,CUST743,Rahul Singh,9846831388,Pune,PROD425,Printer,Electronics,13,2741,,,18,,100,,UPI,Failed,TXN663310,,Good product
+608,ORD00608,11/19/2023,11/10/2023,9,Cancelled,CUST302,Rahul Singh,9776860166,Nagpur,PROD358,Speaker,Accessories,12,4866,,,18,,100,,UPI,Paid,TXN214211,,Good product
+609,ORD00609,11/19/2023,11/17/2023,2,Delivered,CUST183,Pooja Nair,9397190856,Hyderabad,PROD774,Tablet,Accessories,13,38265,,,18,,100,,UPI,Paid,TXN169186,5,
+610,ORD00610,11/21/2023,11/16/2023,5,Shipped,CUST146,Neha Gupta,9489326128,Delhi,PROD405,Monitor,Electronics,20,47783,,,18,,150,,UPI,Pending,TXN174192,,
+611,ORD00611,11/21/2023,11/11/2023,10,Cancelled,CUST638,Rohan Mehta,9515864560,Kolkata,PROD764,Tablet,Gadgets,20,17254,,,18,,150,,Debit Card,Paid,TXN873082,,Average
+612,ORD00612,11/23/2023,11/14/2023,9,Shipped,CUST982,Rohan Mehta,9190578217,Chennai,PROD520,Tablet,Gadgets,9,17709,,,18,,50,,Debit Card,Pending,TXN665002,,Good product
+613,ORD00613,11/25/2023,11/21/2023,4,Cancelled,CUST612,Pooja Nair,9498360492,Kolkata,PROD582,Mobile,Accessories,5,3778,,,18,,100,,Debit Card,Paid,TXN902587,,Average
+614,ORD00614,11/27/2023,11/22/2023,5,Shipped,CUST687,Priya Verma,9516793369,Pune,PROD700,Speaker,Office,14,1125,,,18,,150,,UPI,Pending,TXN748406,,
+615,ORD00615,12/1/2023,11/21/2023,10,Shipped,CUST957,Pooja Nair,9719724681,Delhi,PROD989,Camera,Electronics,5,36679,,,18,,0,,Debit Card,Pending,TXN510461,,Excellent service
+616,ORD00616,12/4/2023,11/26/2023,8,Cancelled,CUST433,Vikram Joshi,9853554584,Delhi,PROD563,Printer,Office,6,4075,,,18,,50,,UPI,Pending,TXN303538,,Good product
+617,ORD00617,12/5/2023,11/26/2023,9,Processing,CUST377,Pooja Nair,9507275995,Ahmedabad,PROD887,Laptop,Office,13,7851,,,18,,150,,Debit Card,Pending,TXN865259,,Excellent service
+618,ORD00618,12/10/2023,11/30/2023,10,Shipped,CUST690,Neha Gupta,9581365065,Nagpur,PROD174,Speaker,Accessories,3,19847,,,18,,100,,UPI,Paid,TXN474759,,
+619,ORD00619,12/13/2023,12/10/2023,3,Cancelled,CUST366,Rohan Mehta,9152241678,Jaipur,PROD871,Camera,Accessories,11,29631,,,18,,50,,Credit Card,Paid,TXN987079,,Delayed
+620,ORD00620,12/15/2023,12/10/2023,5,Shipped,CUST365,Amit Sharma,9300743148,Hyderabad,PROD424,Mobile,Gadgets,7,37872,,,18,,100,,Cash,Paid,TXN869885,,Good product
+621,ORD00621,12/15/2023,12/9/2023,6,Cancelled,CUST867,Priya Verma,9138707865,Bangalore,PROD210,Tablet,Accessories,3,869,,,18,,50,,Net Banking,Pending,TXN645903,,Average
+622,ORD00622,12/18/2023,12/16/2023,2,Processing,CUST989,Pooja Nair,9620268126,Pune,PROD542,Tablet,Office,2,46419,,,18,,150,,Cash,Failed,TXN152290,,Delayed
+623,ORD00623,12/20/2023,12/15/2023,5,Processing,CUST259,Anjali Deshmukh,9686701972,Bangalore,PROD981,Tablet,Office,13,24920,,,18,,150,,Cash,Failed,TXN795884,,On time
+624,ORD00624,12/20/2023,12/13/2023,7,Cancelled,CUST622,Amit Sharma,9807304905,Delhi,PROD968,Monitor,Office,5,30328,,,18,,50,,UPI,Failed,TXN333110,,
+625,ORD00625,12/20/2023,12/14/2023,6,Processing,CUST688,Karan Malhotra,9365170014,Bangalore,PROD689,Mouse,Accessories,13,4984,,,18,,50,,Debit Card,Failed,TXN919781,,Good product
+626,ORD00626,12/21/2023,12/14/2023,7,Cancelled,CUST839,Rohan Mehta,9469985104,Hyderabad,PROD171,Mouse,Electronics,8,34934,,,18,,0,,UPI,Pending,TXN129059,,Excellent service
+627,ORD00627,12/25/2023,12/21/2023,4,Cancelled,CUST274,Vikram Joshi,9268089443,Jaipur,PROD352,Keyboard,Electronics,3,30675,,,18,,0,,Credit Card,Paid,TXN103061,,Good product
+628,ORD00628,12/26/2023,12/16/2023,10,Delivered,CUST310,Rohan Mehta,9801211426,Ahmedabad,PROD862,Tablet,Electronics,20,11493,,,18,,150,,Cash,Paid,TXN936964,4,Average
+629,ORD00629,12/26/2023,12/16/2023,10,Delivered,CUST166,Pooja Nair,9721561348,Hyderabad,PROD725,Laptop,Office,11,27565,,,18,,150,,Credit Card,Paid,TXN895516,2,
+630,ORD00630,12/29/2023,12/27/2023,2,Delivered,CUST451,Vikram Joshi,9722438098,Mumbai,PROD854,Mouse,Electronics,18,23991,,,18,,0,,Debit Card,Paid,TXN774868,2,Average
+631,ORD00631,12/31/2023,12/24/2023,7,Shipped,CUST781,Priya Verma,9517638869,Pune,PROD638,Tablet,Electronics,20,42619,,,18,,50,,UPI,Pending,TXN177925,,Good product
+632,ORD00632,1/3/2024,12/29/2023,5,Shipped,CUST371,Karan Malhotra,9771066012,Chennai,PROD531,Mobile,Office,12,34339,,,18,,100,,UPI,Paid,TXN406108,,Good product
+633,ORD00633,1/8/2024,1/3/2024,5,Cancelled,CUST407,Rohan Mehta,9585183141,Delhi,PROD975,Camera,Electronics,12,40427,,,18,,150,,Net Banking,Pending,TXN611104,,Good product
+634,ORD00634,1/15/2024,1/5/2024,10,Cancelled,CUST666,Neha Gupta,9861526696,Nagpur,PROD730,Camera,Accessories,11,40929,,,18,,100,,Debit Card,Failed,TXN144824,,
+635,ORD00635,1/15/2024,1/5/2024,10,Cancelled,CUST406,Vikram Joshi,9625323972,Hyderabad,PROD513,Laptop,Office,5,31075,,,18,,0,,UPI,Pending,TXN313235,,Average
+636,ORD00636,1/18/2024,1/15/2024,3,Processing,CUST984,Pooja Nair,9613093669,Bangalore,PROD337,Printer,Office,4,42045,,,18,,150,,Net Banking,Failed,TXN178397,,Excellent service
+637,ORD00637,1/21/2024,1/17/2024,4,Processing,CUST541,Karan Malhotra,9292939266,Jaipur,PROD297,Tablet,Accessories,3,30076,,,18,,0,,Debit Card,Pending,TXN888824,,
+638,ORD00638,1/22/2024,1/18/2024,4,Delivered,CUST221,Vikram Joshi,9131662941,Kolkata,PROD526,Speaker,Electronics,5,44586,,,18,,150,,Net Banking,Paid,TXN611268,4,On time
+639,ORD00639,1/23/2024,1/17/2024,6,Delivered,CUST324,Priya Verma,9269725921,Pune,PROD245,Speaker,Accessories,6,16756,,,18,,150,,Cash,Paid,TXN764401,2,Delayed
+640,ORD00640,1/24/2024,1/15/2024,9,Delivered,CUST757,Amit Sharma,9182725061,Jaipur,PROD639,Printer,Gadgets,17,43756,,,18,,0,,Credit Card,Paid,TXN118952,5,On time
+641,ORD00641,1/25/2024,1/19/2024,6,Cancelled,CUST705,Pooja Nair,9221949426,Ahmedabad,PROD600,Camera,Electronics,6,1302,,,18,,0,,Credit Card,Paid,TXN723458,,On time
+642,ORD00642,1/26/2024,1/19/2024,7,Shipped,CUST315,Karan Malhotra,9223121300,Nagpur,PROD784,Keyboard,Electronics,4,14109,,,18,,150,,Net Banking,Pending,TXN955531,,Average
+643,ORD00643,1/31/2024,1/21/2024,10,Delivered,CUST213,Rohan Mehta,9448974505,Mumbai,PROD943,Monitor,Electronics,4,17885,,,18,,50,,Cash,Paid,TXN141926,5,Average
+644,ORD00644,2/3/2024,1/26/2024,8,Shipped,CUST717,Sneha Patil,9427211950,Chennai,PROD861,Headphones,Gadgets,20,18851,,,18,,150,,UPI,Failed,TXN575491,,On time
+645,ORD00645,2/4/2024,2/1/2024,3,Cancelled,CUST166,Anjali Deshmukh,9307596104,Delhi,PROD952,Tablet,Electronics,8,42729,,,18,,50,,Debit Card,Failed,TXN533845,,Average
+646,ORD00646,2/4/2024,1/27/2024,8,Cancelled,CUST638,Sneha Patil,9874959343,Chennai,PROD213,Mouse,Gadgets,3,33865,,,18,,0,,UPI,Pending,TXN225434,,Average
+647,ORD00647,2/5/2024,2/3/2024,2,Delivered,CUST558,Pooja Nair,9560046651,Ahmedabad,PROD125,Mobile,Office,7,13990,,,18,,50,,Credit Card,Paid,TXN630825,5,Good product
+648,ORD00648,2/9/2024,2/7/2024,2,Cancelled,CUST833,Vikram Joshi,9549540093,Hyderabad,PROD532,Keyboard,Electronics,17,10279,,,18,,100,,Net Banking,Failed,TXN590179,,Average
+649,ORD00649,2/11/2024,2/6/2024,5,Delivered,CUST902,Vikram Joshi,9698437021,Delhi,PROD209,Headphones,Office,9,36683,,,18,,150,,UPI,Paid,TXN981756,2,Excellent service
+650,ORD00650,2/13/2024,2/4/2024,9,Delivered,CUST212,Amit Sharma,9498700743,Pune,PROD597,Keyboard,Accessories,17,10278,,,18,,0,,Debit Card,Paid,TXN513884,2,
+651,ORD00651,2/16/2024,2/14/2024,2,Cancelled,CUST854,Rahul Singh,9386451300,Bangalore,PROD989,Printer,Gadgets,18,29488,,,18,,150,,UPI,Pending,TXN617493,,On time
+652,ORD00652,2/18/2024,2/16/2024,2,Processing,CUST134,Neha Gupta,9433702102,Hyderabad,PROD942,Keyboard,Accessories,15,17418,,,18,,0,,Credit Card,Paid,TXN843193,,Average
+653,ORD00653,2/25/2024,2/19/2024,6,Processing,CUST571,Priya Verma,9560677848,Hyderabad,PROD780,Tablet,Office,14,6452,,,18,,150,,Debit Card,Pending,TXN952247,,Good product
+654,ORD00654,2/29/2024,2/21/2024,8,Cancelled,CUST913,Priya Verma,9519933955,Nagpur,PROD666,Mouse,Accessories,16,16771,,,18,,0,,UPI,Paid,TXN659359,,Average
+655,ORD00655,3/4/2024,2/28/2024,5,Cancelled,CUST679,Pooja Nair,9846084226,Mumbai,PROD173,Camera,Office,2,21015,,,18,,50,,Cash,Failed,TXN848025,,
+656,ORD00656,3/6/2024,3/1/2024,5,Processing,CUST573,Anjali Deshmukh,9690795419,Jaipur,PROD984,Mouse,Electronics,5,17101,,,18,,0,,UPI,Pending,TXN809248,,Average
+657,ORD00657,3/7/2024,3/3/2024,4,Shipped,CUST755,Anjali Deshmukh,9682801241,Pune,PROD260,Tablet,Electronics,19,10897,,,18,,100,,UPI,Pending,TXN122613,,Average
+658,ORD00658,3/8/2024,3/5/2024,3,Processing,CUST828,Karan Malhotra,9373333631,Delhi,PROD615,Camera,Electronics,9,29497,,,18,,100,,UPI,Paid,TXN995308,,Delayed
+659,ORD00659,3/14/2024,3/10/2024,4,Cancelled,CUST167,Vikram Joshi,9118585121,Mumbai,PROD553,Camera,Accessories,16,36218,,,18,,100,,Cash,Paid,TXN901573,,Excellent service
+660,ORD00660,3/17/2024,3/7/2024,10,Processing,CUST854,Anjali Deshmukh,9303723806,Ahmedabad,PROD206,Mouse,Office,13,44442,,,18,,100,,Cash,Pending,TXN544493,,
+661,ORD00661,3/22/2024,3/13/2024,9,Processing,CUST289,Anjali Deshmukh,9291109644,Bangalore,PROD170,Speaker,Gadgets,7,17243,,,18,,0,,Net Banking,Paid,TXN318234,,Good product
+662,ORD00662,3/23/2024,3/14/2024,9,Delivered,CUST315,Anjali Deshmukh,9255939170,Jaipur,PROD792,Printer,Gadgets,19,25228,,,18,,50,,Cash,Paid,TXN268223,2,On time
+663,ORD00663,3/24/2024,3/15/2024,9,Cancelled,CUST102,Rohan Mehta,9349592302,Jaipur,PROD520,Speaker,Gadgets,6,23533,,,18,,150,,Debit Card,Pending,TXN757035,,Excellent service
+664,ORD00664,3/26/2024,3/22/2024,4,Processing,CUST712,Anjali Deshmukh,9571678874,Hyderabad,PROD524,Mouse,Gadgets,5,6355,,,18,,0,,Cash,Pending,TXN818851,,Average
+665,ORD00665,3/27/2024,3/18/2024,9,Delivered,CUST279,Rahul Singh,9506092118,Kolkata,PROD952,Printer,Electronics,1,8449,,,18,,100,,Debit Card,Paid,TXN249686,3,Delayed
+666,ORD00666,3/27/2024,3/25/2024,2,Shipped,CUST200,Amit Sharma,9480471124,Nagpur,PROD386,Speaker,Office,16,31758,,,18,,0,,Credit Card,Failed,TXN788988,,On time
+667,ORD00667,3/27/2024,3/19/2024,8,Shipped,CUST878,Amit Sharma,9967919583,Chennai,PROD273,Laptop,Accessories,11,47753,,,18,,50,,UPI,Failed,TXN100263,,Good product
+668,ORD00668,3/29/2024,3/25/2024,4,Cancelled,CUST198,Karan Malhotra,9938235668,Bangalore,PROD649,Tablet,Office,8,6189,,,18,,0,,Debit Card,Failed,TXN556378,,Average
+669,ORD00669,4/2/2024,3/28/2024,5,Cancelled,CUST342,Anjali Deshmukh,9895464336,Hyderabad,PROD595,Mouse,Office,18,19110,,,18,,50,,UPI,Pending,TXN241737,,Delayed
+670,ORD00670,4/5/2024,3/29/2024,7,Shipped,CUST310,Anjali Deshmukh,9350169049,Delhi,PROD694,Mouse,Accessories,16,12449,,,18,,150,,UPI,Pending,TXN652410,,Average
+671,ORD00671,4/7/2024,4/3/2024,4,Cancelled,CUST735,Rohan Mehta,9878240087,Jaipur,PROD660,Camera,Accessories,7,48455,,,18,,50,,Cash,Paid,TXN182117,,Average
+672,ORD00672,4/10/2024,4/7/2024,3,Delivered,CUST498,Anjali Deshmukh,9317353348,Delhi,PROD171,Mouse,Accessories,8,45078,,,18,,50,,Debit Card,Paid,TXN960970,1,Good product
+673,ORD00673,4/11/2024,4/7/2024,4,Shipped,CUST928,Sneha Patil,9218352555,Delhi,PROD174,Mouse,Office,18,24732,,,18,,0,,Net Banking,Paid,TXN776210,,Average
+674,ORD00674,4/12/2024,4/7/2024,5,Processing,CUST152,Rahul Singh,9832654539,Jaipur,PROD788,Mouse,Electronics,1,40733,,,18,,50,,UPI,Pending,TXN149708,,Good product
+675,ORD00675,4/14/2024,4/6/2024,8,Shipped,CUST900,Anjali Deshmukh,9487338460,Delhi,PROD278,Camera,Gadgets,19,28611,,,18,,0,,Debit Card,Failed,TXN382063,,Delayed
+676,ORD00676,4/14/2024,4/6/2024,8,Processing,CUST891,Sneha Patil,9858536170,Pune,PROD924,Keyboard,Gadgets,7,24823,,,18,,150,,Cash,Paid,TXN854903,,Good product
+677,ORD00677,4/15/2024,4/9/2024,6,Processing,CUST842,Vikram Joshi,9273874904,Kolkata,PROD747,Keyboard,Electronics,9,9216,,,18,,150,,UPI,Failed,TXN915537,,Delayed
+678,ORD00678,4/16/2024,4/13/2024,3,Shipped,CUST796,Rohan Mehta,9262342141,Kolkata,PROD459,Camera,Electronics,15,20118,,,18,,150,,UPI,Pending,TXN592616,,
+679,ORD00679,4/17/2024,4/8/2024,9,Processing,CUST214,Vikram Joshi,9352102486,Pune,PROD509,Keyboard,Office,4,18388,,,18,,100,,Net Banking,Paid,TXN415641,,Excellent service
+680,ORD00680,4/18/2024,4/10/2024,8,Shipped,CUST234,Neha Gupta,9147497474,Pune,PROD678,Camera,Gadgets,16,12768,,,18,,50,,Net Banking,Pending,TXN151145,,On time
+681,ORD00681,4/19/2024,4/12/2024,7,Delivered,CUST869,Anjali Deshmukh,9913016822,Hyderabad,PROD624,Tablet,Gadgets,17,34513,,,18,,0,,Debit Card,Paid,TXN834845,1,Excellent service
+682,ORD00682,4/28/2024,4/22/2024,6,Shipped,CUST801,Priya Verma,9605533965,Jaipur,PROD821,Laptop,Electronics,11,44222,,,18,,0,,Net Banking,Failed,TXN271478,,Average
+683,ORD00683,4/28/2024,4/20/2024,8,Processing,CUST888,Anjali Deshmukh,9418167760,Mumbai,PROD410,Speaker,Office,17,4426,,,18,,50,,Debit Card,Paid,TXN693465,,On time
+684,ORD00684,5/7/2024,5/5/2024,2,Delivered,CUST727,Rahul Singh,9685763752,Chennai,PROD214,Keyboard,Office,2,4630,,,18,,100,,Cash,Paid,TXN120341,5,Average
+685,ORD00685,5/11/2024,5/2/2024,9,Shipped,CUST894,Anjali Deshmukh,9669725263,Mumbai,PROD622,Tablet,Gadgets,8,24192,,,18,,0,,Debit Card,Paid,TXN381404,,On time
+686,ORD00686,5/11/2024,5/2/2024,9,Shipped,CUST528,Karan Malhotra,9818437501,Kolkata,PROD317,Headphones,Electronics,17,42016,,,18,,50,,UPI,Pending,TXN547426,,Average
+687,ORD00687,5/11/2024,5/4/2024,7,Processing,CUST209,Anjali Deshmukh,9800971458,Nagpur,PROD257,Monitor,Accessories,6,26143,,,18,,100,,UPI,Paid,TXN273786,,Good product
+688,ORD00688,5/12/2024,5/5/2024,7,Cancelled,CUST132,Karan Malhotra,9731769874,Ahmedabad,PROD129,Laptop,Accessories,19,3107,,,18,,150,,Credit Card,Pending,TXN557701,,Delayed
+689,ORD00689,5/21/2024,5/16/2024,5,Cancelled,CUST885,Amit Sharma,9505260447,Pune,PROD416,Mobile,Electronics,7,42062,,,18,,0,,Net Banking,Paid,TXN991642,,
+690,ORD00690,5/21/2024,5/15/2024,6,Cancelled,CUST888,Rohan Mehta,9651164588,Chennai,PROD454,Headphones,Gadgets,5,28003,,,18,,100,,Net Banking,Failed,TXN754154,,On time
+691,ORD00691,5/24/2024,5/20/2024,4,Shipped,CUST249,Karan Malhotra,9424503957,Nagpur,PROD865,Camera,Electronics,13,30283,,,18,,0,,UPI,Paid,TXN251141,,Good product
+692,ORD00692,5/24/2024,5/19/2024,5,Shipped,CUST164,Sneha Patil,9146219426,Jaipur,PROD512,Camera,Gadgets,6,28871,,,18,,150,,Net Banking,Paid,TXN723248,,Good product
+693,ORD00693,5/24/2024,5/18/2024,6,Shipped,CUST224,Pooja Nair,9342796226,Mumbai,PROD500,Laptop,Accessories,18,42672,,,18,,150,,Cash,Failed,TXN765207,,On time
+694,ORD00694,5/29/2024,5/23/2024,6,Delivered,CUST832,Sneha Patil,9386058489,Delhi,PROD147,Speaker,Office,9,21842,,,18,,100,,UPI,Paid,TXN612828,1,Good product
+695,ORD00695,5/30/2024,5/28/2024,2,Delivered,CUST717,Anjali Deshmukh,9964992142,Pune,PROD213,Speaker,Electronics,5,31364,,,18,,0,,Cash,Paid,TXN409754,2,Good product
+696,ORD00696,6/1/2024,5/30/2024,2,Shipped,CUST327,Amit Sharma,9671928985,Nagpur,PROD655,Camera,Accessories,12,1806,,,18,,100,,Net Banking,Pending,TXN554444,,Average
+697,ORD00697,6/1/2024,5/22/2024,10,Delivered,CUST953,Pooja Nair,9562282968,Bangalore,PROD709,Mouse,Gadgets,5,3029,,,18,,150,,Credit Card,Paid,TXN293249,3,Average
+698,ORD00698,6/1/2024,5/30/2024,2,Processing,CUST444,Neha Gupta,9304928464,Ahmedabad,PROD446,Keyboard,Accessories,14,27739,,,18,,150,,Credit Card,Paid,TXN748014,,Excellent service
+699,ORD00699,6/3/2024,5/31/2024,3,Processing,CUST816,Anjali Deshmukh,9870954506,Ahmedabad,PROD583,Laptop,Office,8,23150,,,18,,150,,Credit Card,Paid,TXN364639,,Excellent service
+700,ORD00700,6/7/2024,6/3/2024,4,Shipped,CUST982,Sneha Patil,9342886102,Delhi,PROD583,Mouse,Electronics,11,13818,,,18,,100,,Cash,Paid,TXN983273,,On time
+701,ORD00701,6/8/2024,6/1/2024,7,Delivered,CUST606,Neha Gupta,9759074684,Chennai,PROD341,Keyboard,Office,12,29595,,,18,,150,,Cash,Paid,TXN509027,5,On time
+702,ORD00702,6/14/2024,6/4/2024,10,Delivered,CUST271,Sneha Patil,9296788484,Ahmedabad,PROD441,Mobile,Gadgets,3,22419,,,18,,100,,UPI,Paid,TXN909186,5,
+703,ORD00703,6/14/2024,6/8/2024,6,Shipped,CUST744,Pooja Nair,9225530553,Mumbai,PROD713,Headphones,Accessories,14,789,,,18,,100,,Cash,Pending,TXN571135,,Delayed
+704,ORD00704,6/16/2024,6/11/2024,5,Shipped,CUST344,Rohan Mehta,9531191554,Jaipur,PROD734,Speaker,Office,6,35584,,,18,,50,,Credit Card,Paid,TXN823271,,Excellent service
+705,ORD00705,6/16/2024,6/14/2024,2,Delivered,CUST647,Sneha Patil,9729398743,Delhi,PROD831,Printer,Office,16,25904,,,18,,100,,UPI,Paid,TXN882744,3,Average
+706,ORD00706,6/17/2024,6/7/2024,10,Cancelled,CUST976,Rohan Mehta,9403032904,Kolkata,PROD656,Laptop,Gadgets,13,47348,,,18,,50,,Cash,Paid,TXN387592,,On time
+707,ORD00707,6/18/2024,6/14/2024,4,Shipped,CUST767,Rahul Singh,9812403329,Pune,PROD979,Tablet,Office,8,41201,,,18,,50,,Debit Card,Paid,TXN398005,,Good product
+708,ORD00708,6/19/2024,6/10/2024,9,Shipped,CUST667,Pooja Nair,9762009303,Chennai,PROD119,Laptop,Electronics,7,14950,,,18,,100,,Net Banking,Failed,TXN152218,,Good product
+709,ORD00709,6/19/2024,6/14/2024,5,Shipped,CUST179,Sneha Patil,9625954987,Bangalore,PROD765,Laptop,Electronics,4,9034,,,18,,0,,Cash,Pending,TXN409615,,Good product
+710,ORD00710,6/28/2024,6/19/2024,9,Shipped,CUST824,Rohan Mehta,9372616300,Kolkata,PROD381,Keyboard,Accessories,16,13242,,,18,,150,,Credit Card,Failed,TXN371945,,Average
+711,ORD00711,6/30/2024,6/21/2024,9,Delivered,CUST939,Priya Verma,9625650917,Pune,PROD945,Headphones,Accessories,8,38166,,,18,,0,,Credit Card,Paid,TXN206931,2,Good product
+712,ORD00712,6/30/2024,6/25/2024,5,Processing,CUST613,Amit Sharma,9151837986,Kolkata,PROD204,Keyboard,Accessories,9,9050,,,18,,50,,Credit Card,Pending,TXN235517,,On time
+713,ORD00713,7/3/2024,6/27/2024,6,Shipped,CUST204,Vikram Joshi,9573057325,Bangalore,PROD658,Camera,Office,6,40121,,,18,,50,,UPI,Failed,TXN446284,,Excellent service
+714,ORD00714,7/4/2024,6/26/2024,8,Delivered,CUST281,Sneha Patil,9156199335,Nagpur,PROD269,Monitor,Office,4,8817,,,18,,100,,UPI,Paid,TXN569290,3,On time
+715,ORD00715,7/5/2024,7/3/2024,2,Processing,CUST871,Neha Gupta,9901845785,Nagpur,PROD422,Monitor,Electronics,18,20470,,,18,,100,,UPI,Paid,TXN159827,,Good product
+716,ORD00716,7/8/2024,7/3/2024,5,Cancelled,CUST567,Sneha Patil,9177021785,Mumbai,PROD975,Mouse,Office,18,32632,,,18,,150,,Debit Card,Pending,TXN829626,,Delayed
+717,ORD00717,7/12/2024,7/3/2024,9,Cancelled,CUST620,Karan Malhotra,9894178468,Mumbai,PROD705,Camera,Electronics,6,35872,,,18,,0,,Debit Card,Pending,TXN494626,,Delayed
+718,ORD00718,7/12/2024,7/10/2024,2,Shipped,CUST311,Karan Malhotra,9812617334,Jaipur,PROD535,Monitor,Accessories,5,32738,,,18,,50,,Net Banking,Paid,TXN806730,,Average
+719,ORD00719,7/15/2024,7/5/2024,10,Processing,CUST343,Karan Malhotra,9972503315,Hyderabad,PROD847,Laptop,Electronics,20,47941,,,18,,0,,Debit Card,Failed,TXN583086,,Average
+720,ORD00720,7/16/2024,7/12/2024,4,Processing,CUST373,Rohan Mehta,9473399595,Chennai,PROD296,Headphones,Gadgets,15,4524,,,18,,50,,Credit Card,Failed,TXN710316,,Good product
+721,ORD00721,7/17/2024,7/8/2024,9,Processing,CUST423,Anjali Deshmukh,9347202785,Nagpur,PROD292,Mouse,Electronics,17,10657,,,18,,100,,UPI,Pending,TXN840343,,Good product
+722,ORD00722,7/17/2024,7/13/2024,4,Shipped,CUST320,Pooja Nair,9702391976,Mumbai,PROD718,Printer,Office,18,18820,,,18,,150,,Debit Card,Paid,TXN753918,,Delayed
+723,ORD00723,7/19/2024,7/16/2024,3,Processing,CUST484,Karan Malhotra,9681594781,Jaipur,PROD449,Monitor,Office,1,19907,,,18,,100,,Credit Card,Pending,TXN816803,,Good product
+724,ORD00724,7/22/2024,7/17/2024,5,Shipped,CUST812,Rohan Mehta,9545160772,Mumbai,PROD607,Keyboard,Electronics,1,24441,,,18,,0,,Cash,Paid,TXN160546,,On time
+725,ORD00725,7/24/2024,7/18/2024,6,Delivered,CUST816,Vikram Joshi,9912447733,Bangalore,PROD893,Printer,Electronics,18,47329,,,18,,150,,Net Banking,Paid,TXN885216,2,
+726,ORD00726,7/27/2024,7/24/2024,3,Cancelled,CUST894,Rahul Singh,9587402739,Pune,PROD476,Mouse,Electronics,10,36082,,,18,,150,,Cash,Paid,TXN688867,,On time
+727,ORD00727,7/29/2024,7/21/2024,8,Cancelled,CUST341,Karan Malhotra,9172678321,Chennai,PROD930,Laptop,Office,8,20439,,,18,,0,,Debit Card,Failed,TXN379428,,On time
+728,ORD00728,7/30/2024,7/24/2024,6,Cancelled,CUST574,Amit Sharma,9768928734,Kolkata,PROD163,Printer,Electronics,6,36662,,,18,,0,,Credit Card,Failed,TXN738470,,Good product
+729,ORD00729,8/8/2024,8/3/2024,5,Delivered,CUST180,Rahul Singh,9495267858,Chennai,PROD952,Monitor,Office,19,15957,,,18,,0,,Debit Card,Paid,TXN372328,4,Delayed
+730,ORD00730,8/12/2024,8/4/2024,8,Shipped,CUST146,Vikram Joshi,9172665032,Ahmedabad,PROD561,Headphones,Gadgets,9,14915,,,18,,150,,Net Banking,Paid,TXN375167,,Excellent service
+731,ORD00731,8/23/2024,8/16/2024,7,Delivered,CUST755,Rahul Singh,9788489478,Jaipur,PROD701,Headphones,Gadgets,14,1706,,,18,,100,,Cash,Paid,TXN835127,3,On time
+732,ORD00732,8/31/2024,8/25/2024,6,Shipped,CUST855,Rahul Singh,9785908237,Mumbai,PROD929,Keyboard,Office,10,6146,,,18,,50,,Cash,Pending,TXN129328,,On time
+733,ORD00733,9/1/2024,8/26/2024,6,Cancelled,CUST709,Vikram Joshi,9262772199,Ahmedabad,PROD352,Mouse,Gadgets,13,25021,,,18,,150,,Net Banking,Pending,TXN995127,,Delayed
+734,ORD00734,9/7/2024,9/5/2024,2,Processing,CUST845,Vikram Joshi,9448918163,Jaipur,PROD540,Tablet,Accessories,10,21773,,,18,,50,,Cash,Pending,TXN650415,,Delayed
+735,ORD00735,9/11/2024,9/6/2024,5,Processing,CUST957,Sneha Patil,9538757041,Mumbai,PROD481,Keyboard,Gadgets,7,39806,,,18,,100,,UPI,Pending,TXN636372,,Good product
+736,ORD00736,9/12/2024,9/3/2024,9,Delivered,CUST458,Karan Malhotra,9225853985,Mumbai,PROD286,Printer,Electronics,4,3851,,,18,,150,,Credit Card,Paid,TXN520494,2,Excellent service
+737,ORD00737,9/13/2024,9/11/2024,2,Cancelled,CUST886,Sneha Patil,9459475319,Pune,PROD481,Speaker,Accessories,14,34403,,,18,,0,,Net Banking,Failed,TXN397501,,
+738,ORD00738,9/15/2024,9/13/2024,2,Shipped,CUST492,Rahul Singh,9787617019,Bangalore,PROD452,Mouse,Electronics,9,39845,,,18,,150,,Net Banking,Failed,TXN333468,,Good product
+739,ORD00739,9/16/2024,9/9/2024,7,Delivered,CUST550,Pooja Nair,9471937700,Pune,PROD506,Monitor,Accessories,1,14115,,,18,,0,,Net Banking,Paid,TXN720728,5,Excellent service
+740,ORD00740,9/18/2024,9/15/2024,3,Shipped,CUST390,Amit Sharma,9625288730,Delhi,PROD553,Keyboard,Electronics,6,12145,,,18,,100,,Net Banking,Paid,TXN342371,,Average
+741,ORD00741,9/26/2024,9/17/2024,9,Processing,CUST337,Rohan Mehta,9520172061,Mumbai,PROD535,Mobile,Gadgets,1,4134,,,18,,50,,Debit Card,Pending,TXN660560,,Good product
+742,ORD00742,9/26/2024,9/21/2024,5,Shipped,CUST869,Sneha Patil,9756857870,Jaipur,PROD830,Speaker,Accessories,10,10190,,,18,,100,,Cash,Pending,TXN227341,,
+743,ORD00743,9/27/2024,9/24/2024,3,Processing,CUST342,Priya Verma,9697404446,Mumbai,PROD984,Mouse,Gadgets,6,49805,,,18,,0,,Credit Card,Failed,TXN713235,,Good product
+744,ORD00744,9/27/2024,9/22/2024,5,Shipped,CUST171,Karan Malhotra,9194106434,Chennai,PROD325,Headphones,Electronics,16,23965,,,18,,50,,UPI,Failed,TXN312909,,Excellent service
+745,ORD00745,9/30/2024,9/27/2024,3,Cancelled,CUST856,Anjali Deshmukh,9172771924,Chennai,PROD803,Camera,Office,12,36641,,,18,,50,,Net Banking,Paid,TXN197831,,
+746,ORD00746,10/3/2024,9/23/2024,10,Shipped,CUST674,Priya Verma,9663536967,Chennai,PROD536,Camera,Gadgets,16,42415,,,18,,100,,Credit Card,Pending,TXN950429,,On time
+747,ORD00747,10/4/2024,9/24/2024,10,Cancelled,CUST379,Rahul Singh,9485498206,Delhi,PROD637,Tablet,Office,18,32177,,,18,,100,,Credit Card,Failed,TXN667121,,
+748,ORD00748,10/6/2024,10/4/2024,2,Delivered,CUST512,Rohan Mehta,9578863473,Bangalore,PROD455,Speaker,Accessories,17,26955,,,18,,50,,Debit Card,Paid,TXN501581,2,On time
+749,ORD00749,10/7/2024,10/2/2024,5,Shipped,CUST627,Anjali Deshmukh,9819558222,Nagpur,PROD204,Headphones,Gadgets,6,11289,,,18,,100,,Cash,Pending,TXN351676,,Average
+750,ORD00750,10/7/2024,10/1/2024,6,Delivered,CUST502,Karan Malhotra,9855923462,Delhi,PROD769,Speaker,Office,2,39101,,,18,,150,,UPI,Paid,TXN675111,5,
+751,ORD00751,10/10/2024,10/3/2024,7,Processing,CUST808,Pooja Nair,9636993394,Bangalore,PROD646,Headphones,Accessories,14,37692,,,18,,100,,Net Banking,Pending,TXN793832,,
+752,ORD00752,10/11/2024,10/1/2024,10,Shipped,CUST766,Priya Verma,9769305528,Pune,PROD441,Mouse,Electronics,14,19609,,,18,,0,,UPI,Paid,TXN177275,,
+753,ORD00753,10/13/2024,10/10/2024,3,Shipped,CUST486,Sneha Patil,9905824340,Mumbai,PROD112,Headphones,Accessories,13,6268,,,18,,0,,Credit Card,Pending,TXN542789,,Average
+754,ORD00754,10/14/2024,10/9/2024,5,Delivered,CUST266,Anjali Deshmukh,9276970630,Delhi,PROD162,Laptop,Accessories,13,22611,,,18,,50,,Credit Card,Paid,TXN543136,2,On time
+755,ORD00755,10/16/2024,10/14/2024,2,Cancelled,CUST852,Rahul Singh,9707656084,Mumbai,PROD162,Mouse,Electronics,18,22253,,,18,,0,,Credit Card,Pending,TXN106761,,Average
+756,ORD00756,10/24/2024,10/20/2024,4,Processing,CUST833,Priya Verma,9133610075,Mumbai,PROD515,Tablet,Electronics,14,1526,,,18,,150,,Cash,Failed,TXN137449,,Delayed
+757,ORD00757,10/25/2024,10/20/2024,5,Delivered,CUST582,Rahul Singh,9281576355,Bangalore,PROD638,Tablet,Electronics,14,4463,,,18,,100,,UPI,Paid,TXN378409,2,On time
+758,ORD00758,10/26/2024,10/24/2024,2,Cancelled,CUST817,Vikram Joshi,9907384880,Delhi,PROD765,Camera,Electronics,19,11275,,,18,,150,,Cash,Paid,TXN313114,,Excellent service
+759,ORD00759,10/28/2024,10/22/2024,6,Cancelled,CUST689,Anjali Deshmukh,9398032653,Kolkata,PROD733,Mobile,Office,9,15881,,,18,,50,,UPI,Failed,TXN421508,,Good product
+760,ORD00760,10/29/2024,10/19/2024,10,Delivered,CUST302,Priya Verma,9639404580,Mumbai,PROD559,Monitor,Gadgets,1,35232,,,18,,100,,Debit Card,Paid,TXN292721,3,Average
+761,ORD00761,10/31/2024,10/28/2024,3,Processing,CUST434,Karan Malhotra,9169008732,Jaipur,PROD924,Laptop,Accessories,4,13115,,,18,,50,,Net Banking,Pending,TXN700675,,Excellent service
+762,ORD00762,11/1/2024,10/27/2024,5,Cancelled,CUST214,Neha Gupta,9111956058,Ahmedabad,PROD410,Speaker,Gadgets,9,17218,,,18,,0,,Net Banking,Pending,TXN150114,,Excellent service
+763,ORD00763,11/3/2024,10/29/2024,5,Delivered,CUST452,Anjali Deshmukh,9300561652,Delhi,PROD362,Headphones,Electronics,4,30562,,,18,,150,,Net Banking,Paid,TXN229496,5,On time
+764,ORD00764,11/6/2024,10/30/2024,7,Shipped,CUST252,Sneha Patil,9269119800,Delhi,PROD985,Keyboard,Gadgets,19,5375,,,18,,0,,Net Banking,Pending,TXN522103,,On time
+765,ORD00765,11/12/2024,11/4/2024,8,Cancelled,CUST161,Karan Malhotra,9557304625,Ahmedabad,PROD950,Laptop,Accessories,3,17963,,,18,,100,,Credit Card,Pending,TXN884521,,
+766,ORD00766,11/13/2024,11/3/2024,10,Shipped,CUST295,Rahul Singh,9566498735,Pune,PROD717,Mouse,Gadgets,17,31947,,,18,,150,,UPI,Pending,TXN319143,,Excellent service
+767,ORD00767,11/13/2024,11/10/2024,3,Cancelled,CUST148,Anjali Deshmukh,9641563078,Delhi,PROD999,Keyboard,Gadgets,17,45918,,,18,,100,,Debit Card,Paid,TXN525272,,
+768,ORD00768,11/14/2024,11/5/2024,9,Delivered,CUST428,Anjali Deshmukh,9458399026,Delhi,PROD373,Speaker,Office,12,38364,,,18,,50,,Net Banking,Paid,TXN474194,4,
+769,ORD00769,11/16/2024,11/13/2024,3,Delivered,CUST512,Neha Gupta,9207501005,Ahmedabad,PROD119,Camera,Gadgets,14,49063,,,18,,50,,Cash,Paid,TXN893485,1,Excellent service
+770,ORD00770,11/19/2024,11/12/2024,7,Shipped,CUST327,Anjali Deshmukh,9919212653,Nagpur,PROD957,Printer,Office,17,26445,,,18,,0,,Net Banking,Pending,TXN917688,,Good product
+771,ORD00771,11/20/2024,11/16/2024,4,Processing,CUST344,Anjali Deshmukh,9623088710,Ahmedabad,PROD583,Monitor,Accessories,15,35927,,,18,,150,,Net Banking,Paid,TXN595509,,Excellent service
+772,ORD00772,11/23/2024,11/21/2024,2,Cancelled,CUST907,Sneha Patil,9279883533,Delhi,PROD415,Monitor,Electronics,8,23009,,,18,,0,,Debit Card,Failed,TXN209315,,On time
+773,ORD00773,11/24/2024,11/21/2024,3,Cancelled,CUST437,Neha Gupta,9553763418,Chennai,PROD679,Headphones,Electronics,10,5158,,,18,,0,,Cash,Failed,TXN660864,,Excellent service
+774,ORD00774,11/29/2024,11/26/2024,3,Cancelled,CUST418,Priya Verma,9170889771,Jaipur,PROD654,Printer,Electronics,13,27308,,,18,,150,,Net Banking,Failed,TXN600491,,Average
+775,ORD00775,11/29/2024,11/27/2024,2,Shipped,CUST330,Vikram Joshi,9983936082,Bangalore,PROD934,Camera,Office,6,9881,,,18,,50,,Credit Card,Paid,TXN608007,,
+776,ORD00776,11/29/2024,11/22/2024,7,Cancelled,CUST241,Anjali Deshmukh,9865961233,Delhi,PROD286,Camera,Electronics,7,1901,,,18,,150,,Net Banking,Paid,TXN898151,,Excellent service
+777,ORD00777,11/30/2024,11/28/2024,2,Processing,CUST379,Pooja Nair,9963623913,Jaipur,PROD557,Mouse,Accessories,13,49900,,,18,,150,,UPI,Failed,TXN690403,,On time
+778,ORD00778,12/1/2024,11/29/2024,2,Processing,CUST894,Pooja Nair,9455354544,Kolkata,PROD128,Keyboard,Office,3,28696,,,18,,100,,UPI,Paid,TXN135002,,Good product
+779,ORD00779,12/2/2024,11/24/2024,8,Shipped,CUST129,Rahul Singh,9898460049,Ahmedabad,PROD366,Monitor,Office,1,34022,,,18,,50,,Cash,Pending,TXN248711,,Delayed
+780,ORD00780,12/6/2024,11/30/2024,6,Processing,CUST946,Rahul Singh,9676269733,Pune,PROD127,Laptop,Electronics,10,49920,,,18,,100,,Credit Card,Failed,TXN765693,,
+781,ORD00781,12/9/2024,12/6/2024,3,Shipped,CUST216,Sneha Patil,9167980529,Mumbai,PROD550,Laptop,Accessories,5,20608,,,18,,50,,Net Banking,Failed,TXN370716,,Good product
+782,ORD00782,12/12/2024,12/9/2024,3,Processing,CUST761,Vikram Joshi,9435841186,Bangalore,PROD231,Tablet,Electronics,16,38376,,,18,,100,,UPI,Paid,TXN343844,,Average
+783,ORD00783,12/12/2024,12/3/2024,9,Delivered,CUST211,Vikram Joshi,9554367512,Bangalore,PROD845,Printer,Gadgets,6,2158,,,18,,100,,Credit Card,Paid,TXN529442,3,Good product
+784,ORD00784,12/13/2024,12/7/2024,6,Processing,CUST842,Anjali Deshmukh,9981997872,Pune,PROD547,Laptop,Office,19,10924,,,18,,50,,UPI,Failed,TXN638163,,Average
+785,ORD00785,12/16/2024,12/9/2024,7,Shipped,CUST929,Amit Sharma,9542656564,Nagpur,PROD988,Camera,Electronics,3,17323,,,18,,150,,Debit Card,Failed,TXN198765,,Average
+786,ORD00786,12/20/2024,12/16/2024,4,Cancelled,CUST312,Rahul Singh,9895727789,Ahmedabad,PROD669,Printer,Gadgets,11,5837,,,18,,50,,Net Banking,Failed,TXN158144,,Delayed
+787,ORD00787,12/22/2024,12/17/2024,5,Cancelled,CUST414,Amit Sharma,9361513481,Ahmedabad,PROD673,Keyboard,Electronics,13,40063,,,18,,0,,UPI,Paid,TXN593694,,On time
+788,ORD00788,12/28/2024,12/19/2024,9,Cancelled,CUST669,Rohan Mehta,9175072484,Delhi,PROD945,Monitor,Electronics,5,45858,,,18,,150,,Debit Card,Paid,TXN658674,,Average
+789,ORD00789,1/2/2025,12/31/2024,2,Processing,CUST991,Priya Verma,9132859724,Kolkata,PROD822,Camera,Office,9,35221,,,18,,100,,Credit Card,Paid,TXN401834,,On time
+790,ORD00790,1/6/2025,12/28/2024,9,Shipped,CUST544,Priya Verma,9830607875,Hyderabad,PROD909,Monitor,Accessories,18,28687,,,18,,100,,Net Banking,Pending,TXN212164,,Average
+791,ORD00791,1/9/2025,1/4/2025,5,Cancelled,CUST158,Neha Gupta,9712887711,Hyderabad,PROD285,Tablet,Gadgets,11,49904,,,18,,150,,Cash,Pending,TXN688683,,Good product
+792,ORD00792,1/10/2025,1/4/2025,6,Delivered,CUST426,Priya Verma,9125768819,Mumbai,PROD418,Mobile,Office,3,11283,,,18,,150,,Credit Card,Paid,TXN469271,1,Good product
+793,ORD00793,1/12/2025,1/7/2025,5,Shipped,CUST542,Karan Malhotra,9324351389,Bangalore,PROD690,Headphones,Electronics,10,7345,,,18,,100,,Credit Card,Paid,TXN684291,,
+794,ORD00794,1/14/2025,1/5/2025,9,Delivered,CUST615,Neha Gupta,9715251783,Pune,PROD406,Mobile,Office,4,19929,,,18,,0,,Debit Card,Paid,TXN508241,3,Good product
+795,ORD00795,1/20/2025,1/10/2025,10,Delivered,CUST764,Vikram Joshi,9474203548,Ahmedabad,PROD842,Tablet,Office,4,45942,,,18,,100,,UPI,Paid,TXN273755,1,On time
+796,ORD00796,1/22/2025,1/20/2025,2,Delivered,CUST292,Vikram Joshi,9148129089,Chennai,PROD445,Mouse,Gadgets,11,31300,,,18,,0,,Net Banking,Paid,TXN311784,5,Average
+797,ORD00797,1/29/2025,1/23/2025,6,Shipped,CUST730,Karan Malhotra,9853030462,Pune,PROD782,Monitor,Accessories,12,28798,,,18,,50,,Net Banking,Pending,TXN948810,,
+798,ORD00798,1/29/2025,1/24/2025,5,Delivered,CUST615,Vikram Joshi,9809745705,Pune,PROD995,Mouse,Office,18,6671,,,18,,150,,Debit Card,Paid,TXN832717,4,Delayed
+799,ORD00799,2/2/2025,1/31/2025,2,Cancelled,CUST191,Amit Sharma,9724368105,Hyderabad,PROD223,Laptop,Gadgets,17,15511,,,18,,0,,Credit Card,Paid,TXN220608,,Good product
+800,ORD00800,2/4/2025,1/29/2025,6,Processing,CUST216,Rohan Mehta,9572804792,Kolkata,PROD683,Camera,Gadgets,10,16170,,,18,,0,,UPI,Failed,TXN617895,,
+801,ORD00801,2/7/2025,1/28/2025,10,Delivered,CUST579,Sneha Patil,9608010562,Hyderabad,PROD477,Tablet,Office,5,16321,,,18,,100,,Cash,Paid,TXN167312,3,Delayed
+802,ORD00802,2/9/2025,2/1/2025,8,Cancelled,CUST344,Pooja Nair,9469587553,Hyderabad,PROD306,Tablet,Electronics,2,43879,,,18,,0,,Debit Card,Paid,TXN361901,,Excellent service
+803,ORD00803,2/9/2025,2/5/2025,4,Delivered,CUST482,Pooja Nair,9998773497,Nagpur,PROD651,Speaker,Office,2,5197,,,18,,50,,Credit Card,Paid,TXN223027,1,Excellent service
+804,ORD00804,2/12/2025,2/9/2025,3,Processing,CUST562,Rahul Singh,9208293762,Jaipur,PROD992,Printer,Accessories,7,45283,,,18,,0,,Credit Card,Failed,TXN731988,,Delayed
+805,ORD00805,2/20/2025,2/18/2025,2,Shipped,CUST799,Anjali Deshmukh,9249697514,Mumbai,PROD263,Mobile,Office,15,12085,,,18,,100,,Net Banking,Failed,TXN824449,,Delayed
+806,ORD00806,2/20/2025,2/10/2025,10,Processing,CUST218,Rahul Singh,9252103295,Kolkata,PROD395,Keyboard,Office,11,10698,,,18,,50,,Cash,Failed,TXN575821,,Excellent service
+807,ORD00807,2/21/2025,2/14/2025,7,Processing,CUST737,Neha Gupta,9900196701,Ahmedabad,PROD530,Camera,Office,9,42226,,,18,,150,,Credit Card,Pending,TXN523780,,Delayed
+808,ORD00808,2/23/2025,2/16/2025,7,Delivered,CUST725,Karan Malhotra,9560221147,Pune,PROD175,Tablet,Gadgets,12,1846,,,18,,100,,Net Banking,Paid,TXN270565,5,
+809,ORD00809,2/25/2025,2/17/2025,8,Processing,CUST972,Amit Sharma,9886725519,Bangalore,PROD241,Printer,Electronics,2,23764,,,18,,0,,Credit Card,Paid,TXN703298,,On time
+810,ORD00810,2/27/2025,2/22/2025,5,Delivered,CUST990,Rahul Singh,9382903239,Nagpur,PROD332,Printer,Electronics,16,832,,,18,,100,,Credit Card,Paid,TXN297706,4,Average
+811,ORD00811,3/2/2025,2/25/2025,5,Delivered,CUST462,Pooja Nair,9177893858,Nagpur,PROD956,Headphones,Accessories,14,37701,,,18,,0,,Debit Card,Paid,TXN388151,5,
+812,ORD00812,3/3/2025,2/24/2025,7,Shipped,CUST393,Amit Sharma,9355153730,Bangalore,PROD229,Speaker,Electronics,4,2798,,,18,,150,,Credit Card,Failed,TXN828331,,Average
+813,ORD00813,3/4/2025,2/26/2025,6,Cancelled,CUST277,Rohan Mehta,9437613497,Kolkata,PROD137,Tablet,Office,1,17142,,,18,,50,,Debit Card,Pending,TXN683312,,Good product
+814,ORD00814,3/4/2025,2/24/2025,8,Delivered,CUST381,Pooja Nair,9798802641,Delhi,PROD415,Keyboard,Accessories,12,24526,,,18,,100,,Net Banking,Paid,TXN745425,3,Excellent service
+815,ORD00815,3/6/2025,2/26/2025,8,Processing,CUST477,Sneha Patil,9551062397,Kolkata,PROD383,Monitor,Office,6,31830,,,18,,50,,UPI,Pending,TXN674264,,Good product
+816,ORD00816,3/7/2025,3/4/2025,3,Cancelled,CUST756,Rohan Mehta,9407366821,Jaipur,PROD593,Printer,Accessories,7,34200,,,18,,100,,Credit Card,Failed,TXN859817,,Excellent service
+817,ORD00817,3/8/2025,3/4/2025,4,Processing,CUST741,Karan Malhotra,9654580570,Pune,PROD234,Camera,Gadgets,14,39570,,,18,,150,,Cash,Failed,TXN801670,,On time
+818,ORD00818,3/10/2025,3/4/2025,6,Shipped,CUST877,Priya Verma,9933458135,Kolkata,PROD868,Laptop,Office,6,43310,,,18,,0,,Credit Card,Paid,TXN396070,,
+819,ORD00819,3/10/2025,3/6/2025,4,Cancelled,CUST206,Rohan Mehta,9879342484,Chennai,PROD542,Mouse,Office,6,1873,,,18,,100,,UPI,Pending,TXN446668,,Good product
+820,ORD00820,3/13/2025,3/3/2025,10,Processing,CUST400,Amit Sharma,9629734697,Mumbai,PROD675,Keyboard,Office,11,21509,,,18,,150,,Credit Card,Paid,TXN533860,,
+821,ORD00821,3/16/2025,3/7/2025,9,Processing,CUST805,Priya Verma,9369497990,Chennai,PROD812,Printer,Accessories,11,40444,,,18,,150,,UPI,Paid,TXN224516,,Excellent service
+822,ORD00822,3/19/2025,3/14/2025,5,Delivered,CUST818,Rohan Mehta,9242953237,Nagpur,PROD629,Headphones,Gadgets,16,4019,,,18,,150,,Net Banking,Paid,TXN721413,5,Good product
+823,ORD00823,3/20/2025,3/18/2025,2,Cancelled,CUST359,Priya Verma,9251812254,Pune,PROD854,Tablet,Electronics,1,627,,,18,,50,,Credit Card,Pending,TXN437760,,Good product
+824,ORD00824,3/23/2025,3/15/2025,8,Delivered,CUST606,Rohan Mehta,9878066493,Nagpur,PROD949,Printer,Office,9,34502,,,18,,150,,Debit Card,Paid,TXN678815,4,On time
+825,ORD00825,3/24/2025,3/15/2025,9,Cancelled,CUST339,Karan Malhotra,9582268019,Ahmedabad,PROD390,Printer,Electronics,14,509,,,18,,100,,Credit Card,Paid,TXN671876,,On time
+826,ORD00826,3/27/2025,3/25/2025,2,Delivered,CUST767,Karan Malhotra,9762885192,Delhi,PROD296,Monitor,Accessories,9,46604,,,18,,150,,UPI,Paid,TXN799771,4,
+827,ORD00827,3/28/2025,3/24/2025,4,Processing,CUST100,Rahul Singh,9733100878,Kolkata,PROD151,Speaker,Electronics,13,29619,,,18,,100,,Debit Card,Pending,TXN286139,,
+828,ORD00828,3/29/2025,3/24/2025,5,Cancelled,CUST275,Rahul Singh,9895321164,Ahmedabad,PROD174,Monitor,Office,14,20067,,,18,,0,,Cash,Pending,TXN577448,,On time
+829,ORD00829,3/29/2025,3/24/2025,5,Delivered,CUST164,Rahul Singh,9698490301,Chennai,PROD810,Keyboard,Gadgets,1,35886,,,18,,50,,Net Banking,Paid,TXN640949,5,Excellent service
+830,ORD00830,3/29/2025,3/24/2025,5,Delivered,CUST974,Rahul Singh,9291893207,Chennai,PROD949,Keyboard,Gadgets,9,29939,,,18,,150,,Debit Card,Paid,TXN493288,1,Excellent service
+831,ORD00831,4/8/2025,4/5/2025,3,Cancelled,CUST309,Karan Malhotra,9127955943,Hyderabad,PROD538,Laptop,Office,4,18738,,,18,,150,,Debit Card,Paid,TXN716000,,Excellent service
+832,ORD00832,4/8/2025,4/1/2025,7,Cancelled,CUST747,Pooja Nair,9972831760,Ahmedabad,PROD939,Keyboard,Office,16,28666,,,18,,100,,Credit Card,Paid,TXN714453,,Average
+833,ORD00833,4/10/2025,4/7/2025,3,Shipped,CUST695,Amit Sharma,9380654044,Hyderabad,PROD758,Laptop,Gadgets,11,46847,,,18,,150,,Credit Card,Failed,TXN896093,,Delayed
+834,ORD00834,4/11/2025,4/1/2025,10,Cancelled,CUST425,Sneha Patil,9261911021,Delhi,PROD618,Printer,Office,6,45200,,,18,,100,,UPI,Failed,TXN648058,,Good product
+835,ORD00835,4/12/2025,4/10/2025,2,Cancelled,CUST615,Pooja Nair,9389537026,Pune,PROD589,Tablet,Accessories,6,12016,,,18,,50,,Debit Card,Paid,TXN244752,,On time
+836,ORD00836,4/24/2025,4/16/2025,8,Processing,CUST948,Rahul Singh,9183002960,Kolkata,PROD554,Speaker,Gadgets,16,4907,,,18,,100,,Cash,Failed,TXN281834,,Delayed
+837,ORD00837,4/25/2025,4/16/2025,9,Cancelled,CUST972,Amit Sharma,9908394829,Kolkata,PROD550,Laptop,Office,6,49243,,,18,,0,,Cash,Failed,TXN962435,,
+838,ORD00838,4/25/2025,4/15/2025,10,Delivered,CUST532,Vikram Joshi,9788852153,Kolkata,PROD819,Headphones,Accessories,5,3115,,,18,,0,,Credit Card,Paid,TXN985766,4,
+839,ORD00839,4/25/2025,4/20/2025,5,Processing,CUST647,Karan Malhotra,9640827925,Hyderabad,PROD825,Mobile,Electronics,8,15296,,,18,,100,,Debit Card,Pending,TXN454006,,Good product
+840,ORD00840,4/27/2025,4/19/2025,8,Cancelled,CUST108,Pooja Nair,9187225506,Kolkata,PROD725,Laptop,Office,10,25845,,,18,,100,,Debit Card,Pending,TXN977330,,Average
+841,ORD00841,4/27/2025,4/25/2025,2,Shipped,CUST768,Karan Malhotra,9962195536,Kolkata,PROD253,Tablet,Electronics,1,20307,,,18,,50,,Debit Card,Pending,TXN978440,,Excellent service
+842,ORD00842,4/28/2025,4/18/2025,10,Shipped,CUST341,Rahul Singh,9584048651,Ahmedabad,PROD844,Mouse,Office,8,22276,,,18,,50,,Net Banking,Paid,TXN387372,,Average
+843,ORD00843,4/29/2025,4/25/2025,4,Cancelled,CUST669,Rahul Singh,9664129330,Chennai,PROD197,Mouse,Gadgets,8,19647,,,18,,100,,UPI,Pending,TXN641340,,
+844,ORD00844,5/3/2025,4/29/2025,4,Delivered,CUST426,Amit Sharma,9220729217,Bangalore,PROD493,Headphones,Electronics,17,30959,,,18,,100,,Cash,Paid,TXN144234,4,Average
+845,ORD00845,5/7/2025,5/2/2025,5,Cancelled,CUST892,Vikram Joshi,9948944899,Bangalore,PROD158,Speaker,Office,3,21621,,,18,,150,,Debit Card,Paid,TXN111977,,Average
+846,ORD00846,5/22/2025,5/19/2025,3,Delivered,CUST231,Neha Gupta,9215974020,Kolkata,PROD604,Keyboard,Electronics,1,20037,,,18,,50,,Cash,Paid,TXN150781,2,Good product
+847,ORD00847,5/22/2025,5/12/2025,10,Shipped,CUST258,Priya Verma,9127368328,Kolkata,PROD222,Headphones,Office,3,37221,,,18,,100,,Cash,Pending,TXN159170,,On time
+848,ORD00848,5/23/2025,5/15/2025,8,Cancelled,CUST855,Sneha Patil,9917529554,Jaipur,PROD680,Headphones,Office,15,42865,,,18,,150,,Cash,Paid,TXN160040,,Average
+849,ORD00849,5/24/2025,5/14/2025,10,Cancelled,CUST983,Rohan Mehta,9445990962,Pune,PROD625,Speaker,Gadgets,19,41175,,,18,,0,,Credit Card,Paid,TXN776925,,
+850,ORD00850,5/31/2025,5/21/2025,10,Shipped,CUST758,Pooja Nair,9404653039,Pune,PROD578,Camera,Office,4,20542,,,18,,0,,Debit Card,Paid,TXN163779,,Delayed
+851,ORD00851,6/6/2025,5/29/2025,8,Cancelled,CUST388,Anjali Deshmukh,9724660536,Hyderabad,PROD851,Camera,Electronics,12,28019,,,18,,100,,Net Banking,Paid,TXN105934,,Good product
+852,ORD00852,6/9/2025,6/3/2025,6,Processing,CUST744,Anjali Deshmukh,9305268002,Hyderabad,PROD865,Mouse,Electronics,4,9092,,,18,,150,,Cash,Failed,TXN165453,,Good product
+853,ORD00853,6/9/2025,6/7/2025,2,Delivered,CUST540,Neha Gupta,9840194835,Chennai,PROD243,Speaker,Office,4,45794,,,18,,100,,Cash,Paid,TXN277263,3,Delayed
+854,ORD00854,6/10/2025,6/2/2025,8,Delivered,CUST940,Neha Gupta,9890023075,Chennai,PROD314,Laptop,Gadgets,15,22352,,,18,,50,,Debit Card,Paid,TXN632721,3,Delayed
+855,ORD00855,6/12/2025,6/9/2025,3,Cancelled,CUST295,Vikram Joshi,9313538154,Delhi,PROD512,Camera,Accessories,17,42169,,,18,,50,,Cash,Paid,TXN209701,,Good product
+856,ORD00856,6/14/2025,6/5/2025,9,Delivered,CUST726,Amit Sharma,9156820271,Ahmedabad,PROD733,Tablet,Electronics,7,45701,,,18,,150,,Debit Card,Paid,TXN367997,3,Delayed
+857,ORD00857,6/15/2025,6/11/2025,4,Processing,CUST120,Pooja Nair,9454664867,Pune,PROD946,Speaker,Accessories,17,47483,,,18,,0,,Credit Card,Paid,TXN289648,,Excellent service
+858,ORD00858,6/16/2025,6/11/2025,5,Processing,CUST952,Pooja Nair,9868516094,Hyderabad,PROD230,Monitor,Office,2,17003,,,18,,100,,Net Banking,Paid,TXN985613,,Excellent service
+859,ORD00859,6/20/2025,6/10/2025,10,Processing,CUST111,Amit Sharma,9396049137,Delhi,PROD327,Speaker,Accessories,3,49986,,,18,,150,,Credit Card,Paid,TXN148137,,Average
+860,ORD00860,6/20/2025,6/14/2025,6,Shipped,CUST525,Karan Malhotra,9971605412,Jaipur,PROD878,Monitor,Office,13,47641,,,18,,50,,UPI,Paid,TXN899361,,On time
+861,ORD00861,6/21/2025,6/12/2025,9,Cancelled,CUST866,Anjali Deshmukh,9158221719,Nagpur,PROD483,Laptop,Gadgets,7,32288,,,18,,0,,Cash,Failed,TXN249858,,Average
+862,ORD00862,6/21/2025,6/17/2025,4,Shipped,CUST450,Anjali Deshmukh,9431270651,Hyderabad,PROD106,Mouse,Gadgets,6,5594,,,18,,0,,Cash,Pending,TXN727585,,Delayed
+863,ORD00863,6/24/2025,6/17/2025,7,Delivered,CUST896,Rohan Mehta,9901444209,Pune,PROD529,Mouse,Electronics,14,809,,,18,,50,,Debit Card,Paid,TXN933767,5,On time
+864,ORD00864,6/25/2025,6/23/2025,2,Shipped,CUST249,Rohan Mehta,9721423152,Mumbai,PROD613,Keyboard,Office,13,1570,,,18,,100,,UPI,Paid,TXN272975,,Delayed
+865,ORD00865,6/25/2025,6/17/2025,8,Shipped,CUST945,Neha Gupta,9163095602,Kolkata,PROD426,Mouse,Office,1,15815,,,18,,50,,Net Banking,Pending,TXN549920,,
+866,ORD00866,6/28/2025,6/26/2025,2,Processing,CUST116,Sneha Patil,9843637641,Delhi,PROD465,Keyboard,Electronics,18,23779,,,18,,100,,UPI,Failed,TXN611859,,On time
+867,ORD00867,6/29/2025,6/24/2025,5,Cancelled,CUST807,Anjali Deshmukh,9547556176,Kolkata,PROD378,Camera,Gadgets,11,46995,,,18,,150,,UPI,Pending,TXN800857,,Delayed
+868,ORD00868,6/30/2025,6/28/2025,2,Delivered,CUST236,Sneha Patil,9306952854,Bangalore,PROD543,Monitor,Accessories,11,34783,,,18,,50,,Debit Card,Paid,TXN768383,2,Good product
+869,ORD00869,7/2/2025,6/27/2025,5,Shipped,CUST695,Pooja Nair,9839134535,Nagpur,PROD938,Mobile,Office,9,38698,,,18,,0,,Debit Card,Pending,TXN112527,,Delayed
+870,ORD00870,7/2/2025,6/26/2025,6,Processing,CUST326,Sneha Patil,9539024999,Bangalore,PROD746,Laptop,Office,16,17832,,,18,,150,,UPI,Pending,TXN555102,,Average
+871,ORD00871,7/4/2025,6/28/2025,6,Processing,CUST206,Amit Sharma,9560010363,Pune,PROD196,Monitor,Accessories,1,7034,,,18,,0,,Credit Card,Paid,TXN762305,,Delayed
+872,ORD00872,7/6/2025,6/30/2025,6,Cancelled,CUST839,Amit Sharma,9519358585,Bangalore,PROD257,Keyboard,Electronics,14,30642,,,18,,100,,UPI,Failed,TXN153082,,Excellent service
+873,ORD00873,7/12/2025,7/5/2025,7,Processing,CUST406,Amit Sharma,9837144498,Ahmedabad,PROD919,Laptop,Gadgets,18,26845,,,18,,100,,Cash,Failed,TXN537082,,
+874,ORD00874,7/14/2025,7/6/2025,8,Cancelled,CUST368,Karan Malhotra,9759261200,Mumbai,PROD847,Mouse,Electronics,20,42010,,,18,,0,,Debit Card,Pending,TXN950746,,Average
+875,ORD00875,7/14/2025,7/7/2025,7,Delivered,CUST130,Pooja Nair,9308176352,Jaipur,PROD706,Tablet,Accessories,15,11468,,,18,,50,,Net Banking,Paid,TXN654545,1,Average
+876,ORD00876,7/15/2025,7/12/2025,3,Processing,CUST781,Pooja Nair,9183462461,Pune,PROD541,Keyboard,Gadgets,15,6996,,,18,,100,,Net Banking,Failed,TXN368783,,Delayed
+877,ORD00877,7/16/2025,7/11/2025,5,Processing,CUST532,Amit Sharma,9116671030,Bangalore,PROD801,Monitor,Office,6,3877,,,18,,0,,Credit Card,Pending,TXN370765,,Good product
+878,ORD00878,7/18/2025,7/9/2025,9,Shipped,CUST879,Sneha Patil,9915626606,Hyderabad,PROD255,Speaker,Gadgets,6,20164,,,18,,50,,Credit Card,Failed,TXN358049,,Average
+879,ORD00879,7/19/2025,7/14/2025,5,Processing,CUST280,Priya Verma,9915636297,Mumbai,PROD857,Mobile,Office,14,3327,,,18,,0,,Net Banking,Failed,TXN377331,,On time
+880,ORD00880,7/20/2025,7/12/2025,8,Shipped,CUST716,Pooja Nair,9282723457,Ahmedabad,PROD712,Mobile,Gadgets,11,11543,,,18,,150,,Net Banking,Paid,TXN282114,,On time
+881,ORD00881,7/23/2025,7/16/2025,7,Shipped,CUST472,Neha Gupta,9848973158,Hyderabad,PROD980,Headphones,Office,14,17081,,,18,,150,,Debit Card,Paid,TXN118649,,Average
+882,ORD00882,7/24/2025,7/16/2025,8,Delivered,CUST709,Karan Malhotra,9248116059,Jaipur,PROD783,Keyboard,Gadgets,19,33716,,,18,,50,,Credit Card,Paid,TXN272918,5,Good product
+883,ORD00883,7/25/2025,7/19/2025,6,Cancelled,CUST565,Neha Gupta,9553689277,Kolkata,PROD455,Mouse,Office,12,30093,,,18,,150,,Cash,Pending,TXN619529,,Delayed
+884,ORD00884,7/27/2025,7/20/2025,7,Delivered,CUST697,Karan Malhotra,9644196930,Mumbai,PROD382,Laptop,Accessories,14,41801,,,18,,0,,Cash,Paid,TXN177860,5,
+885,ORD00885,7/31/2025,7/22/2025,9,Cancelled,CUST384,Pooja Nair,9522747081,Jaipur,PROD718,Laptop,Gadgets,10,753,,,18,,100,,Cash,Pending,TXN421843,,Average
+886,ORD00886,7/31/2025,7/25/2025,6,Cancelled,CUST435,Sneha Patil,9375554864,Jaipur,PROD867,Laptop,Office,6,28645,,,18,,0,,Net Banking,Failed,TXN660450,,On time
+887,ORD00887,8/1/2025,7/28/2025,4,Shipped,CUST334,Neha Gupta,9109922312,Hyderabad,PROD456,Monitor,Accessories,8,17490,,,18,,50,,Credit Card,Pending,TXN191498,,Average
+888,ORD00888,8/3/2025,8/1/2025,2,Delivered,CUST955,Pooja Nair,9169751505,Kolkata,PROD552,Tablet,Accessories,1,25584,,,18,,100,,Credit Card,Paid,TXN310758,3,On time
+889,ORD00889,8/7/2025,7/28/2025,10,Delivered,CUST733,Sneha Patil,9742340430,Chennai,PROD764,Monitor,Accessories,13,49979,,,18,,100,,Net Banking,Paid,TXN259820,2,Good product
+890,ORD00890,8/9/2025,8/7/2025,2,Delivered,CUST492,Sneha Patil,9699437404,Delhi,PROD572,Monitor,Electronics,2,27094,,,18,,50,,Cash,Paid,TXN391483,1,On time
+891,ORD00891,8/10/2025,8/5/2025,5,Delivered,CUST514,Karan Malhotra,9396253588,Bangalore,PROD137,Camera,Gadgets,2,31308,,,18,,0,,Net Banking,Paid,TXN729430,2,Delayed
+892,ORD00892,8/16/2025,8/8/2025,8,Shipped,CUST414,Pooja Nair,9276487187,Nagpur,PROD564,Printer,Gadgets,2,40057,,,18,,0,,Debit Card,Pending,TXN660173,,Average
+893,ORD00893,8/18/2025,8/14/2025,4,Shipped,CUST697,Rohan Mehta,9573045064,Bangalore,PROD463,Camera,Gadgets,1,3922,,,18,,0,,Cash,Failed,TXN372089,,Excellent service
+894,ORD00894,8/19/2025,8/9/2025,10,Delivered,CUST128,Neha Gupta,9925151419,Ahmedabad,PROD788,Camera,Accessories,7,25423,,,18,,50,,Cash,Paid,TXN878921,2,
+895,ORD00895,8/20/2025,8/18/2025,2,Shipped,CUST178,Karan Malhotra,9755506089,Ahmedabad,PROD766,Headphones,Electronics,12,6045,,,18,,50,,UPI,Pending,TXN803931,,Delayed
+896,ORD00896,8/23/2025,8/16/2025,7,Delivered,CUST484,Amit Sharma,9710464170,Chennai,PROD481,Mobile,Office,11,36216,,,18,,100,,UPI,Paid,TXN167383,4,Good product
+897,ORD00897,8/26/2025,8/24/2025,2,Delivered,CUST114,Rohan Mehta,9589744748,Ahmedabad,PROD272,Printer,Electronics,6,33126,,,18,,0,,Credit Card,Paid,TXN476380,5,Average
+898,ORD00898,8/27/2025,8/24/2025,3,Cancelled,CUST600,Rohan Mehta,9100795808,Kolkata,PROD182,Keyboard,Electronics,18,28702,,,18,,150,,Net Banking,Pending,TXN449569,,Excellent service
+899,ORD00899,8/27/2025,8/17/2025,10,Processing,CUST985,Priya Verma,9601858298,Nagpur,PROD982,Headphones,Office,3,30277,,,18,,100,,UPI,Paid,TXN217555,,
+900,ORD00900,8/27/2025,8/21/2025,6,Processing,CUST647,Neha Gupta,9146354133,Bangalore,PROD478,Camera,Electronics,13,11748,,,18,,150,,Debit Card,Paid,TXN944530,,On time
+901,ORD00901,8/29/2025,8/25/2025,4,Cancelled,CUST665,Amit Sharma,9582318521,Pune,PROD872,Monitor,Electronics,6,15625,,,18,,50,,Debit Card,Pending,TXN350285,,On time
+902,ORD00902,9/4/2025,8/27/2025,8,Processing,CUST226,Rohan Mehta,9840630852,Nagpur,PROD189,Headphones,Gadgets,15,10558,,,18,,150,,Credit Card,Failed,TXN116963,,Delayed
+903,ORD00903,9/5/2025,8/29/2025,7,Processing,CUST174,Rahul Singh,9917413939,Jaipur,PROD723,Camera,Electronics,8,38487,,,18,,50,,Cash,Paid,TXN751173,,
+904,ORD00904,9/7/2025,9/2/2025,5,Cancelled,CUST605,Rahul Singh,9645667474,Kolkata,PROD967,Monitor,Gadgets,1,7908,,,18,,100,,Cash,Pending,TXN400852,,Excellent service
+905,ORD00905,9/9/2025,8/31/2025,9,Processing,CUST552,Neha Gupta,9967445137,Bangalore,PROD105,Tablet,Electronics,13,43587,,,18,,150,,UPI,Paid,TXN223013,,Delayed
+906,ORD00906,9/12/2025,9/9/2025,3,Cancelled,CUST159,Amit Sharma,9798631475,Kolkata,PROD326,Keyboard,Gadgets,19,11242,,,18,,100,,Debit Card,Paid,TXN478197,,Delayed
+907,ORD00907,9/12/2025,9/10/2025,2,Delivered,CUST995,Vikram Joshi,9344706919,Chennai,PROD376,Speaker,Accessories,4,42910,,,18,,0,,Net Banking,Paid,TXN438651,4,Average
+908,ORD00908,9/18/2025,9/8/2025,10,Delivered,CUST861,Karan Malhotra,9601959587,Nagpur,PROD425,Speaker,Gadgets,1,40553,,,18,,100,,UPI,Paid,TXN187116,1,Average
+909,ORD00909,9/19/2025,9/17/2025,2,Shipped,CUST239,Vikram Joshi,9910079023,Delhi,PROD889,Camera,Electronics,20,17402,,,18,,50,,Cash,Paid,TXN602319,,Delayed
+910,ORD00910,9/20/2025,9/11/2025,9,Shipped,CUST725,Anjali Deshmukh,9682522565,Delhi,PROD771,Headphones,Gadgets,6,14780,,,18,,50,,Credit Card,Failed,TXN715269,,Average
+911,ORD00911,9/21/2025,9/13/2025,8,Processing,CUST245,Vikram Joshi,9493885424,Delhi,PROD593,Speaker,Electronics,2,2434,,,18,,100,,Debit Card,Pending,TXN329885,,Average
+912,ORD00912,9/22/2025,9/17/2025,5,Cancelled,CUST858,Priya Verma,9816701359,Nagpur,PROD511,Tablet,Office,16,24235,,,18,,0,,UPI,Failed,TXN113047,,Average
+913,ORD00913,9/23/2025,9/17/2025,6,Processing,CUST596,Amit Sharma,9575355897,Nagpur,PROD840,Tablet,Office,11,1152,,,18,,50,,Debit Card,Pending,TXN538073,,Average
+914,ORD00914,9/24/2025,9/15/2025,9,Shipped,CUST415,Rahul Singh,9847058180,Bangalore,PROD196,Speaker,Accessories,2,22418,,,18,,0,,Cash,Paid,TXN361084,,
+915,ORD00915,9/25/2025,9/16/2025,9,Delivered,CUST977,Pooja Nair,9518159128,Delhi,PROD387,Mouse,Gadgets,17,18154,,,18,,0,,Cash,Paid,TXN262516,2,Average
+916,ORD00916,9/28/2025,9/18/2025,10,Cancelled,CUST647,Rahul Singh,9792413815,Pune,PROD450,Speaker,Electronics,19,47273,,,18,,100,,Debit Card,Failed,TXN342082,,On time
+917,ORD00917,10/1/2025,9/25/2025,6,Processing,CUST462,Rohan Mehta,9995365579,Kolkata,PROD674,Mobile,Electronics,16,2642,,,18,,0,,Net Banking,Failed,TXN104859,,Delayed
+918,ORD00918,10/3/2025,9/29/2025,4,Shipped,CUST610,Neha Gupta,9699106872,Hyderabad,PROD553,Camera,Gadgets,8,32699,,,18,,150,,Credit Card,Pending,TXN630841,,Good product
+919,ORD00919,10/3/2025,10/1/2025,2,Cancelled,CUST435,Rohan Mehta,9384949485,Delhi,PROD158,Mobile,Office,17,955,,,18,,0,,Net Banking,Paid,TXN207477,,Good product
+920,ORD00920,10/3/2025,9/25/2025,8,Processing,CUST438,Rahul Singh,9340972120,Bangalore,PROD447,Keyboard,Gadgets,14,43937,,,18,,0,,Net Banking,Pending,TXN733279,,On time
+921,ORD00921,10/4/2025,9/24/2025,10,Cancelled,CUST948,Neha Gupta,9731774176,Bangalore,PROD533,Mobile,Gadgets,16,17915,,,18,,50,,Net Banking,Pending,TXN938142,,
+922,ORD00922,10/6/2025,10/2/2025,4,Cancelled,CUST539,Vikram Joshi,9329627205,Chennai,PROD489,Monitor,Electronics,11,48898,,,18,,0,,Debit Card,Failed,TXN397525,,Good product
+923,ORD00923,10/9/2025,10/1/2025,8,Processing,CUST233,Pooja Nair,9679626652,Mumbai,PROD184,Laptop,Office,6,9155,,,18,,100,,Debit Card,Paid,TXN208989,,
+924,ORD00924,10/12/2025,10/9/2025,3,Cancelled,CUST421,Rahul Singh,9793522271,Bangalore,PROD180,Mouse,Electronics,12,42651,,,18,,0,,Credit Card,Pending,TXN822048,,
+925,ORD00925,10/13/2025,10/6/2025,7,Delivered,CUST723,Rohan Mehta,9129289186,Pune,PROD600,Speaker,Office,17,48676,,,18,,150,,Credit Card,Paid,TXN390991,1,
+926,ORD00926,10/22/2025,10/19/2025,3,Cancelled,CUST561,Sneha Patil,9624531037,Bangalore,PROD869,Monitor,Gadgets,5,37571,,,18,,150,,Credit Card,Paid,TXN573347,,Excellent service
+927,ORD00927,10/24/2025,10/17/2025,7,Processing,CUST888,Anjali Deshmukh,9432630122,Mumbai,PROD144,Tablet,Gadgets,1,44820,,,18,,150,,Cash,Paid,TXN703937,,Delayed
+928,ORD00928,10/26/2025,10/22/2025,4,Shipped,CUST812,Rohan Mehta,9803587911,Kolkata,PROD363,Monitor,Accessories,2,43758,,,18,,150,,Net Banking,Pending,TXN213825,,Excellent service
+929,ORD00929,10/29/2025,10/21/2025,8,Cancelled,CUST551,Karan Malhotra,9413015107,Kolkata,PROD507,Monitor,Electronics,10,34371,,,18,,0,,Cash,Pending,TXN340624,,Average
+930,ORD00930,10/31/2025,10/23/2025,8,Shipped,CUST117,Amit Sharma,9123815240,Delhi,PROD280,Laptop,Gadgets,7,41877,,,18,,0,,Debit Card,Pending,TXN977792,,Delayed
+931,ORD00931,11/8/2025,11/1/2025,7,Delivered,CUST170,Anjali Deshmukh,9225773824,Hyderabad,PROD192,Monitor,Office,19,49855,,,18,,0,,Cash,Paid,TXN770877,5,
+932,ORD00932,11/11/2025,11/7/2025,4,Delivered,CUST433,Sneha Patil,9636675576,Nagpur,PROD495,Speaker,Office,4,11460,,,18,,100,,Cash,Paid,TXN293596,5,Average
+933,ORD00933,11/11/2025,11/3/2025,8,Shipped,CUST606,Karan Malhotra,9714721117,Delhi,PROD188,Mobile,Office,14,25297,,,18,,150,,Debit Card,Paid,TXN987595,,Average
+934,ORD00934,11/12/2025,11/8/2025,4,Shipped,CUST542,Rohan Mehta,9451819749,Mumbai,PROD465,Camera,Gadgets,5,30473,,,18,,0,,Cash,Paid,TXN303419,,On time
+935,ORD00935,11/14/2025,11/12/2025,2,Shipped,CUST403,Priya Verma,9732076657,Nagpur,PROD187,Keyboard,Accessories,16,42446,,,18,,150,,Net Banking,Failed,TXN432727,,On time
+936,ORD00936,11/15/2025,11/11/2025,4,Cancelled,CUST418,Pooja Nair,9642390540,Ahmedabad,PROD282,Laptop,Office,15,7852,,,18,,50,,Net Banking,Pending,TXN480358,,On time
+937,ORD00937,11/17/2025,11/15/2025,2,Delivered,CUST447,Priya Verma,9994787192,Ahmedabad,PROD798,Mouse,Gadgets,8,8327,,,18,,0,,Debit Card,Paid,TXN127991,3,Excellent service
+938,ORD00938,11/18/2025,11/13/2025,5,Cancelled,CUST928,Vikram Joshi,9510213934,Pune,PROD353,Speaker,Accessories,16,1957,,,18,,100,,UPI,Paid,TXN836271,,Average
+939,ORD00939,11/21/2025,11/16/2025,5,Delivered,CUST565,Rohan Mehta,9835606989,Chennai,PROD708,Keyboard,Electronics,13,40800,,,18,,50,,Debit Card,Paid,TXN667234,3,Delayed
+940,ORD00940,11/22/2025,11/13/2025,9,Delivered,CUST140,Rohan Mehta,9564106939,Delhi,PROD697,Headphones,Accessories,19,25322,,,18,,150,,Cash,Paid,TXN549999,4,Delayed
+941,ORD00941,11/24/2025,11/15/2025,9,Processing,CUST312,Karan Malhotra,9737530118,Pune,PROD706,Speaker,Electronics,1,11608,,,18,,0,,Net Banking,Paid,TXN355448,,
+942,ORD00942,11/27/2025,11/22/2025,5,Shipped,CUST803,Rahul Singh,9481826345,Nagpur,PROD130,Mobile,Electronics,1,7311,,,18,,150,,UPI,Failed,TXN101623,,Average
+943,ORD00943,12/1/2025,11/22/2025,9,Cancelled,CUST838,Sneha Patil,9865965280,Bangalore,PROD942,Tablet,Office,19,43854,,,18,,150,,Credit Card,Pending,TXN561304,,Good product
+944,ORD00944,12/2/2025,11/27/2025,5,Shipped,CUST177,Vikram Joshi,9560643040,Chennai,PROD339,Keyboard,Electronics,9,7704,,,18,,50,,UPI,Paid,TXN776667,,Excellent service
+945,ORD00945,12/2/2025,11/26/2025,6,Delivered,CUST898,Anjali Deshmukh,9171645272,Hyderabad,PROD123,Monitor,Electronics,19,29028,,,18,,100,,UPI,Paid,TXN607619,4,Delayed
+946,ORD00946,12/3/2025,11/28/2025,5,Processing,CUST576,Neha Gupta,9668693260,Kolkata,PROD222,Printer,Gadgets,14,46356,,,18,,100,,Debit Card,Failed,TXN227818,,Average
+947,ORD00947,12/14/2025,12/7/2025,7,Cancelled,CUST267,Rahul Singh,9850528257,Hyderabad,PROD690,Keyboard,Office,20,30673,,,18,,50,,Credit Card,Paid,TXN201325,,Excellent service
+948,ORD00948,12/18/2025,12/16/2025,2,Shipped,CUST219,Priya Verma,9913053823,Pune,PROD651,Speaker,Gadgets,9,16365,,,18,,50,,UPI,Paid,TXN634790,,Delayed
+949,ORD00949,12/22/2025,12/20/2025,2,Processing,CUST595,Anjali Deshmukh,9806615517,Nagpur,PROD718,Keyboard,Gadgets,2,24549,,,18,,150,,UPI,Failed,TXN406691,,Good product
+950,ORD00950,12/23/2025,12/17/2025,6,Delivered,CUST351,Karan Malhotra,9797875614,Pune,PROD798,Mobile,Electronics,13,22942,,,18,,50,,UPI,Paid,TXN572193,2,
+951,ORD00951,12/24/2025,12/16/2025,8,Cancelled,CUST127,Sneha Patil,9545630376,Kolkata,PROD974,Printer,Gadgets,1,4114,,,18,,0,,Cash,Paid,TXN867295,,On time
+952,ORD00952,12/28/2025,12/23/2025,5,Delivered,CUST782,Sneha Patil,9471342648,Kolkata,PROD849,Mobile,Gadgets,7,32667,,,18,,0,,Debit Card,Paid,TXN120266,2,On time
+953,ORD00953,12/29/2025,12/25/2025,4,Delivered,CUST481,Amit Sharma,9672686958,Mumbai,PROD400,Camera,Gadgets,12,9702,,,18,,50,,Cash,Paid,TXN926041,5,Excellent service
+954,ORD00954,12/30/2025,12/22/2025,8,Shipped,CUST986,Neha Gupta,9758753586,Delhi,PROD176,Mobile,Accessories,19,38422,,,18,,100,,UPI,Failed,TXN163807,,Delayed
+955,ORD00955,1/1/2026,12/23/2025,9,Delivered,CUST481,Karan Malhotra,9933858837,Mumbai,PROD694,Tablet,Electronics,6,23832,,,18,,50,,Cash,Paid,TXN285791,1,Good product
+956,ORD00956,1/3/2026,12/27/2025,7,Processing,CUST848,Karan Malhotra,9427760950,Jaipur,PROD449,Mobile,Office,13,4407,,,18,,150,,Debit Card,Failed,TXN216761,,
+957,ORD00957,1/5/2026,1/2/2026,3,Shipped,CUST250,Rahul Singh,9297049127,Ahmedabad,PROD571,Keyboard,Office,2,47287,,,18,,50,,UPI,Pending,TXN404969,,Excellent service
+958,ORD00958,1/7/2026,1/5/2026,2,Shipped,CUST349,Rahul Singh,9352393455,Nagpur,PROD689,Mobile,Electronics,7,46588,,,18,,150,,Cash,Paid,TXN513098,,Average
+959,ORD00959,1/9/2026,1/7/2026,2,Shipped,CUST601,Rohan Mehta,9249015000,Delhi,PROD917,Mouse,Accessories,13,38302,,,18,,100,,Credit Card,Paid,TXN355468,,
+960,ORD00960,1/14/2026,1/12/2026,2,Shipped,CUST384,Sneha Patil,9224440652,Hyderabad,PROD583,Keyboard,Accessories,2,44461,,,18,,50,,Net Banking,Paid,TXN309898,,Average
+961,ORD00961,1/17/2026,1/12/2026,5,Processing,CUST414,Neha Gupta,9839890377,Hyderabad,PROD638,Mobile,Office,1,21560,,,18,,150,,Debit Card,Failed,TXN945853,,Average
+962,ORD00962,1/19/2026,1/10/2026,9,Processing,CUST334,Rohan Mehta,9492267307,Delhi,PROD970,Mobile,Electronics,17,12746,,,18,,50,,Debit Card,Paid,TXN401520,,
+963,ORD00963,1/20/2026,1/12/2026,8,Cancelled,CUST565,Priya Verma,9362921624,Pune,PROD370,Printer,Accessories,19,45367,,,18,,100,,Debit Card,Pending,TXN609512,,Good product
+964,ORD00964,1/22/2026,1/15/2026,7,Shipped,CUST721,Vikram Joshi,9877478988,Ahmedabad,PROD458,Keyboard,Electronics,12,31704,,,18,,150,,Cash,Pending,TXN450584,,Delayed
+965,ORD00965,1/23/2026,1/16/2026,7,Shipped,CUST872,Pooja Nair,9468559174,Nagpur,PROD954,Keyboard,Accessories,4,42307,,,18,,100,,Net Banking,Paid,TXN685833,,
+966,ORD00966,1/23/2026,1/20/2026,3,Processing,CUST494,Rohan Mehta,9430301393,Mumbai,PROD120,Headphones,Electronics,18,12293,,,18,,150,,UPI,Failed,TXN578968,,Average
+967,ORD00967,1/23/2026,1/13/2026,10,Shipped,CUST113,Sneha Patil,9290218945,Hyderabad,PROD517,Printer,Office,2,24476,,,18,,0,,UPI,Failed,TXN782624,,Delayed
+968,ORD00968,1/30/2026,1/27/2026,3,Processing,CUST545,Anjali Deshmukh,9421210943,Kolkata,PROD578,Camera,Accessories,11,24491,,,18,,50,,Cash,Paid,TXN387493,,
+969,ORD00969,1/30/2026,1/27/2026,3,Cancelled,CUST525,Priya Verma,9220625023,Bangalore,PROD221,Headphones,Office,4,1858,,,18,,50,,Cash,Paid,TXN401421,,
+970,ORD00970,1/31/2026,1/25/2026,6,Processing,CUST690,Rahul Singh,9909370708,Ahmedabad,PROD463,Printer,Office,20,30551,,,18,,150,,Debit Card,Pending,TXN165046,,Average
+971,ORD00971,2/1/2026,1/22/2026,10,Shipped,CUST746,Karan Malhotra,9918533020,Nagpur,PROD454,Monitor,Electronics,4,38356,,,18,,50,,Debit Card,Paid,TXN660008,,Excellent service
+972,ORD00972,2/2/2026,1/31/2026,2,Delivered,CUST573,Priya Verma,9195023627,Chennai,PROD196,Laptop,Electronics,19,28459,,,18,,50,,Net Banking,Paid,TXN338325,1,Average
+973,ORD00973,2/2/2026,1/30/2026,3,Delivered,CUST855,Sneha Patil,9253508432,Kolkata,PROD698,Headphones,Office,16,22727,,,18,,50,,Credit Card,Paid,TXN523879,2,On time
+974,ORD00974,2/9/2026,2/1/2026,8,Shipped,CUST868,Neha Gupta,9922899151,Nagpur,PROD563,Keyboard,Accessories,9,34203,,,18,,0,,Credit Card,Paid,TXN812393,,Average
+975,ORD00975,2/12/2026,2/3/2026,9,Delivered,CUST863,Sneha Patil,9598778171,Chennai,PROD850,Printer,Office,18,26346,,,18,,0,,Cash,Paid,TXN714243,3,On time
+976,ORD00976,2/13/2026,2/9/2026,4,Cancelled,CUST691,Karan Malhotra,9106064574,Bangalore,PROD665,Tablet,Office,7,18407,,,18,,50,,Cash,Failed,TXN979092,,Average
+977,ORD00977,2/16/2026,2/14/2026,2,Processing,CUST996,Karan Malhotra,9604828777,Chennai,PROD405,Mobile,Gadgets,8,35347,,,18,,50,,UPI,Failed,TXN338650,,
+978,ORD00978,2/16/2026,2/13/2026,3,Shipped,CUST682,Neha Gupta,9873168670,Hyderabad,PROD568,Laptop,Accessories,14,6454,,,18,,0,,UPI,Paid,TXN588763,,Excellent service
+979,ORD00979,2/20/2026,2/12/2026,8,Processing,CUST107,Priya Verma,9231226483,Hyderabad,PROD931,Keyboard,Gadgets,11,26763,,,18,,50,,Debit Card,Paid,TXN437910,,Delayed
+980,ORD00980,2/21/2026,2/19/2026,2,Delivered,CUST875,Vikram Joshi,9678242041,Hyderabad,PROD193,Speaker,Office,16,1455,,,18,,0,,Credit Card,Paid,TXN750969,1,Good product
+981,ORD00981,2/21/2026,2/18/2026,3,Cancelled,CUST514,Anjali Deshmukh,9119169285,Delhi,PROD729,Headphones,Accessories,7,20955,,,18,,50,,Net Banking,Pending,TXN740228,,Delayed
+982,ORD00982,2/21/2026,2/13/2026,8,Delivered,CUST690,Rohan Mehta,9983234792,Delhi,PROD222,Headphones,Electronics,11,43516,,,18,,150,,UPI,Paid,TXN280699,3,
+983,ORD00983,2/26/2026,2/16/2026,10,Delivered,CUST805,Anjali Deshmukh,9474468111,Delhi,PROD178,Printer,Accessories,18,27873,,,18,,150,,Debit Card,Paid,TXN209144,2,Good product
+984,ORD00984,3/1/2026,2/27/2026,2,Shipped,CUST409,Vikram Joshi,9653947505,Delhi,PROD340,Headphones,Accessories,4,38192,,,18,,100,,UPI,Pending,TXN812582,,Delayed
+985,ORD00985,3/6/2026,2/27/2026,7,Shipped,CUST835,Karan Malhotra,9821551960,Nagpur,PROD903,Mouse,Gadgets,15,21761,,,18,,100,,UPI,Paid,TXN715553,,Excellent service
+986,ORD00986,3/7/2026,2/26/2026,9,Cancelled,CUST434,Vikram Joshi,9791176166,Kolkata,PROD103,Speaker,Office,19,12935,,,18,,150,,Net Banking,Paid,TXN600547,,
+987,ORD00987,3/8/2026,2/28/2026,8,Shipped,CUST617,Karan Malhotra,9490927426,Chennai,PROD763,Mobile,Office,7,44703,,,18,,100,,Credit Card,Paid,TXN697804,,On time
+988,ORD00988,3/11/2026,3/4/2026,7,Shipped,CUST497,Vikram Joshi,9809107686,Pune,PROD757,Monitor,Electronics,9,15673,,,18,,50,,Credit Card,Failed,TXN498598,,Average
+989,ORD00989,3/13/2026,3/10/2026,3,Processing,CUST620,Neha Gupta,9850910484,Pune,PROD702,Laptop,Gadgets,20,907,,,18,,150,,Net Banking,Paid,TXN506964,,Delayed
+990,ORD00990,3/14/2026,3/12/2026,2,Cancelled,CUST400,Rahul Singh,9649128499,Delhi,PROD832,Tablet,Office,18,39273,,,18,,50,,Net Banking,Paid,TXN692324,,
+991,ORD00991,3/20/2026,3/16/2026,4,Delivered,CUST172,Karan Malhotra,9897657837,Pune,PROD147,Tablet,Gadgets,15,12966,,,18,,100,,Net Banking,Paid,TXN434220,2,Delayed
+992,ORD00992,3/20/2026,3/14/2026,6,Shipped,CUST880,Pooja Nair,9247975303,Chennai,PROD827,Speaker,Electronics,16,15437,,,18,,50,,Net Banking,Pending,TXN607451,,Excellent service
+993,ORD00993,3/21/2026,3/13/2026,8,Shipped,CUST941,Pooja Nair,9414287113,Delhi,PROD467,Mobile,Electronics,17,13719,,,18,,50,,Net Banking,Paid,TXN939058,,Average
+994,ORD00994,3/26/2026,3/18/2026,8,Shipped,CUST162,Anjali Deshmukh,9569182738,Bangalore,PROD437,Speaker,Gadgets,7,15731,,,18,,0,,UPI,Paid,TXN227406,,Average
+995,ORD00995,3/27/2026,3/21/2026,6,Delivered,CUST920,Anjali Deshmukh,9866929092,Chennai,PROD799,Mobile,Accessories,9,38142,,,18,,100,,Debit Card,Paid,TXN396220,1,On time
+996,ORD00996,4/7/2026,4/1/2026,6,Delivered,CUST302,Priya Verma,9990658444,Bangalore,PROD448,Laptop,Office,12,49218,,,18,,100,,Debit Card,Paid,TXN487534,2,Good product
+997,ORD00997,4/10/2026,4/3/2026,7,Shipped,CUST353,Rahul Singh,9540199449,Chennai,PROD479,Mobile,Office,4,11578,,,18,,50,,Net Banking,Paid,TXN502686,,Good product
+998,ORD00998,4/12/2026,4/9/2026,3,Delivered,CUST427,Vikram Joshi,9321630442,Pune,PROD276,Mouse,Accessories,11,24106,,,18,,50,,Cash,Paid,TXN182866,2,Delayed
+999,ORD00999,4/23/2026,4/15/2026,8,Processing,CUST352,Priya Verma,9352759164,Delhi,PROD643,Monitor,Accessories,11,28299,,,18,,0,,UPI,Failed,TXN697201,,Excellent service
+1000,ORD01000,5/3/2026,4/24/2026,9,Shipped,CUST805,Rahul Singh,9604204551,Kolkata,PROD809,Headphones,Office,17,32531,,,18,,50,,Net Banking,Paid,TXN507689,,Excellent service
